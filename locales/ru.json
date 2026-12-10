@@ -317,7 +317,7 @@
     "locations": {
       "shenzhen": {
         "title": "Штаб-квартира (Шэньчжэнь)",
-        "company": "AIMORELOGY Технологическая компания, ООО",
+        "company": "Shenzhen Coremorelogy Co., Ltd.",
         "address": "Комната 603-12, зона А, здание Т2, площадь Ланцзюнь, Баоань, Шэньчжэнь"
       },
       "hk": {
@@ -410,7 +410,7 @@
       "shenzhen": {
         "title": "Шэньчжэнь",
         "tag": "Глобальная штаб-квартира",
-        "company": "Шэньчжэнь AIMORELOGY Technology Co., Ltd.",
+        "company": "Shenzhen Coremorelogy Co., Ltd.",
         "addressLine1": "Комната 603-12, зона А, здание Т2, площадь Ланцзюнь,",
         "addressLine2": "Дорога Тиезай, улица Сисян, район Баоань, Шэньчжэнь",
         "contactName": "Йиран Ке"

@@ -4,7 +4,7 @@ import { useLang } from '../i18n-routing';
 
 const BASE_URL = 'https://aimorelogy.com';
 const DEFAULT_IMAGE = `${BASE_URL}/icon.webp`;
-const LEGAL_NAME = 'AIMORELOGY Technology Co., Ltd.';
+const LEGAL_NAME = 'Shenzhen Coremorelogy Co., Ltd.';
 const DEFAULT_KEYWORDS = [
   'AIMORELOGY',
   'AIMORELOGY Technology',
