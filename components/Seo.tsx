@@ -3,11 +3,14 @@ import { useLocation } from 'react-router-dom';
 import { useLang } from '../i18n-routing';
 
 const BASE_URL = 'https://aimorelogy.com';
-const DEFAULT_IMAGE = `${BASE_URL}/icon.webp`;
+const DEFAULT_IMAGE = `${BASE_URL}/coremorelogy/mark.png`;
 const LEGAL_NAME = 'Shenzhen Coremorelogy Co., Ltd.';
 const DEFAULT_KEYWORDS = [
-  'AIMORELOGY',
-  'AIMORELOGY Technology',
+  'Coremorelogy',
+  'F4A',
+  'OVIS',
+  'SM9',
+  'AI development boards',
   'FPV',
   'UAV',
   'drone',
@@ -146,11 +149,9 @@ const mergeKeywords = (base: string, extra?: string) => {
 const getSiteName = (lang: string) => {
   switch (lang) {
     case 'zh':
-      return '爱谋科技 AIMORELOGY';
-    case 'ar':
-      return 'AIMORELOGY الشرق الأوسط';
+      return '芯谋科技 Coremorelogy';
     default:
-      return 'AIMORELOGY';
+      return 'Coremorelogy';
   }
 };
 
@@ -158,9 +159,9 @@ const getSiteAlternateName = (lang: string) => {
   switch (lang) {
     case 'zh':
     case 'ar':
-      return 'AIMORELOGY';
+      return 'Coremorelogy';
     default:
-      return '爱谋科技 AIMORELOGY';
+      return '芯谋科技 Coremorelogy';
   }
 };
 
@@ -226,10 +227,6 @@ const Seo: FC<SeoProps> = ({
         legalName: LEGAL_NAME,
         url: BASE_URL,
         logo: DEFAULT_IMAGE,
-        sameAs: [
-          'https://www.instagram.com/aimorelogy/',
-          'https://www.tiktok.com/@aimorelogy'
-        ],
         contactPoint: [
           {
             '@type': 'ContactPoint',

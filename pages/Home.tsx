@@ -1,521 +1,106 @@
-
-import React, { useState, useEffect, useRef } from 'react';
-import { ChevronRight, ChevronLeft, Cpu, Wifi, Activity, Eye, Zap, Sliders, CheckCircle } from 'lucide-react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import BlogCard from '../components/BlogCard';
-import Seo from '../components/Seo';
-import { OvisHero, OvisSpotlight } from '../components/OvisHero';
-import { RoutePath, BlogPost } from '../types';
-import { BLOG_POSTS } from '../constants';
 import { useTranslation } from 'react-i18next';
+import {
+  ArrowRight,
+  ArrowUpRight,
+  BookOpen,
+  Github,
+  MessagesSquare,
+  SlidersHorizontal,
+} from 'lucide-react';
+import { siArm, siLinux, siRaspberrypi, siRiscv } from 'simple-icons';
+import { hardware, developer } from '../data/catalog';
+import { OVIS_ASSETS } from '../data/ovisData';
 import { useLang, withLang } from '../i18n-routing';
+import { RoutePath } from '../types';
+import Seo from '../components/Seo';
+import { HardwareStage } from '../components/HardwareStage';
 
-interface SlideData {
-  id: number;
-  category: string;
-  title: string;
-  description: string;
-  navTitle: string;
-  navDesc: string;
-  buttonText: string;
-  link: string;
-  bgImage: string;
-}
+const links = [developer.docs, developer.sdk, developer.manager, developer.forum];
+const films = ['street', 'people', 'ai-isp'];
 
-// Reuseable Carousel Component
-interface CarouselSectionProps {
-  title: string;
-  children: React.ReactNode;
-}
-
-const CarouselSection: React.FC<CarouselSectionProps> = ({ title, children }) => {
-  const scrollRef = useRef<HTMLDivElement>(null);
-  const [scrollProgress, setScrollProgress] = useState(0);
-  const [thumbWidth, setThumbWidth] = useState(0);
-
-  const updateProgress = () => {
-    if (scrollRef.current) {
-      const { scrollLeft, scrollWidth, clientWidth } = scrollRef.current;
-      const maxScroll = scrollWidth - clientWidth;
-      
-      // Calculate thumb width percentage (visible area / total width)
-      const visibleRatio = clientWidth / scrollWidth;
-      setThumbWidth(Math.min(100, visibleRatio * 100));
-
-      // Calculate position
-      if (maxScroll > 0) {
-        setScrollProgress((scrollLeft / maxScroll) * 100);
-      } else {
-        setScrollProgress(0);
-      }
-    }
-  };
-
-  useEffect(() => {
-    updateProgress();
-    window.addEventListener('resize', updateProgress);
-    return () => window.removeEventListener('resize', updateProgress);
-  }, [children]);
-
-  // Enable horizontal scrolling with mouse wheel
-  useEffect(() => {
-    const el = scrollRef.current;
-    if (el) {
-      const onWheel = (e: WheelEvent) => {
-        if (e.deltaY === 0) return;
-        e.preventDefault();
-        el.scrollLeft += e.deltaY;
-      };
-      // Passive: false is required to preventDefault
-      el.addEventListener('wheel', onWheel, { passive: false });
-      return () => el.removeEventListener('wheel', onWheel);
-    }
-  }, []);
-
-  const scroll = (direction: 'left' | 'right') => {
-    if (scrollRef.current) {
-      const scrollAmount = scrollRef.current.clientWidth / 2; // Scroll half screen
-      scrollRef.current.scrollBy({
-        left: direction === 'left' ? -scrollAmount : scrollAmount,
-        behavior: 'smooth'
-      });
-    }
-  };
-
+function Demos() {
+  const [film, select] = useState(0);
+  const { t } = useTranslation();
+  const lang = useLang();
   return (
-    <div className="py-12">
-      <div className="container mx-auto px-6">
-        {/* Header: Title + Controls */}
-        <div className="flex justify-between items-center mb-8">
-          <h2 className="text-3xl font-bold text-gray-900">{title}</h2>
-          
-          {/* Desktop Controls */}
-          <div className="hidden md:flex gap-2">
-            <button 
-              onClick={() => scroll('left')}
-              className="w-8 h-8 flex items-center justify-center bg-[#4f4398] text-white hover:bg-[#3e3479] transition-colors"
-              aria-label="Scroll Left"
-            >
-              <ChevronLeft size={20} />
-            </button>
-            <button 
-              onClick={() => scroll('right')}
-              className="w-8 h-8 flex items-center justify-center bg-[#4f4398] text-white hover:bg-[#3e3479] transition-colors"
-              aria-label="Scroll Right"
-            >
-              <ChevronRight size={20} />
-            </button>
+    <section className="cm-demos" id="demos">
+      <div className="cm-bound">
+        <div className="cm-section-heading">
+          <h2>{t('brand.look')}</h2>
+          <Link to={withLang(lang, RoutePath.PRODUCT_OVIS) + '#demos'} className="cm-link">
+            {t('ovis.explore')}
+            <ArrowUpRight size={18} />
+          </Link>
+        </div>
+        <div className="cm-lab">
+          <div className="cm-feed">
+            <video
+              key={film}
+              controls
+              preload="none"
+              playsInline
+              poster={OVIS_ASSETS + films[film] + '.webp'}
+              aria-label={t('brand.films.' + film)}
+              src={OVIS_ASSETS + films[film] + '.mp4'}
+            />
+            <div role="group" aria-label={t('brand.case')}>
+              {films.map((f, i) => (
+                <button type="button" key={f} onClick={() => select(i)} aria-pressed={film === i}>
+                  {t('brand.films.' + i)}
+                </button>
+              ))}
+            </div>
           </div>
+          <Link className="cm-kit" to={withLang(lang, RoutePath.PRODUCT_OVIS) + '#interfaces'}>
+            <h3>{t('ovis.sections.modular.title')}</h3>
+            <p>{t('brand.hdk')}</p>
+            <img loading="lazy" src={OVIS_ASSETS + 'kit-triple.webp'} alt={t('brand.expanded')} />
+            <span className="cm-link">
+              {t('brand.hardware')}
+              <ArrowRight size={17} />
+            </span>
+          </Link>
         </div>
+      </div>
+    </section>
+  );
+}
 
-        {/* Scrollable Container */}
-        <div 
-          ref={scrollRef}
-          onScroll={updateProgress}
-          className="flex overflow-x-auto gap-6 pb-4 snap-x snap-mandatory scrollbar-hide -mx-6 px-6 md:mx-0 md:px-0"
-          style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
-        >
-          {children}
+export default function Home() {
+  const { t } = useTranslation();
+  return (
+    <div className="cm-home" id="hardware">
+      <Seo title={t('brand.title')} description={t('brand.intro')} image={hardware[0].views[0].src} />
+      {hardware.map(({ id }, i) => (
+        <HardwareStage key={id} product={id} home next={hardware[i + 1]?.id ?? 'demos'} />
+      ))}
+      <Demos />
+      <section className="cm-bound cm-dev" id="developers">
+        <h2>{t('brand.start')}</h2>
+        <div>
+          {[BookOpen, Github, SlidersHorizontal, MessagesSquare].map((Icon, i) => (
+            <a key={links[i]} href={links[i]} rel="noopener noreferrer" target="_blank">
+              <Icon size={24} strokeWidth={1.65} />
+              <h3>{[t('brand.docs'), 'GitHub', 'Web Manager', t('header.menu.forum')][i]}</h3>
+              <p>{t('brand.links.' + i)}</p>
+              <ArrowUpRight size={20} />
+            </a>
+          ))}
         </div>
-
-        {/* Custom Progress Bar - Sharp Corners */}
-        <div className="w-full h-1 bg-gray-200 mt-4 relative overflow-hidden">
-           {/* The Thumb */}
-           <div 
-             className="absolute top-0 h-full bg-[#4f4398] transition-all duration-100 ease-out"
-             style={{ 
-               width: `${thumbWidth}%`,
-               left: `calc(${scrollProgress}% * ${(100 - thumbWidth) / 100})`
-             }}
-           ></div>
-        </div>
+      </section>
+      <div className="cm-bound cm-platform">
+        <p>{t('brand.ecosystem')}</p>
+        {[siArm, siRiscv, siLinux, siRaspberrypi].map((icon) => (
+          <div key={icon.title} dir="ltr">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+              <path d={icon.path} />
+            </svg>
+            {icon === siArm ? <span className="sr-only">Arm</span> : icon.title}
+          </div>
+        ))}
       </div>
     </div>
   );
-};
-
-const PartnerLogo = ({ name, image, sizeClass }: { name: string, image: string, sizeClass?: string }) => {
-  const [error, setError] = useState(false);
-
-  if (error) {
-    return (
-      <span className="font-bold text-gray-400 text-lg uppercase text-center tracking-wider">
-        {name}
-      </span>
-    );
-  }
-
-  // Default height is h-8 md:h-12 if sizeClass not provided
-  const className = sizeClass || "h-8 md:h-12";
-
-  return (
-    <img
-      src={image}
-      alt={name}
-      title={name}
-      // Uniform height control, brightness-0 for silhouette, opacity transition
-      className={`${className} w-auto object-contain brightness-0 opacity-40 hover:opacity-100 transition-all duration-500 grayscale`}
-      onError={() => setError(true)}
-    />
-  );
-};
-
-const Home: React.FC = () => {
-  const { t } = useTranslation();
-  const lang = useLang();
-  const [currentSlide, setCurrentSlide] = useState(0);
-  const slideDuration = 8000;
-  const [carouselPaused, setCarouselPaused] = useState(false);
-  const seoTitle = t('home.metaTitle');
-  const seoDescription = t('home.metaDescription');
-  const seoKeywords = 'AIMORELOGY, 爱谋科技, FPV, UAV, drone, gimbal, flight controller, OVIS, AI Tracking, Adaptive DShot, Cloud AI Camera, edge AI, AI vision, system integration, SOPHGO, RT-Thread, RISC-V';
-  
-  // Use BLOG_POSTS directly for the carousel
-  const carouselPosts = t('blog.posts', { returnObjects: true, defaultValue: BLOG_POSTS }) as BlogPost[];
-
-  const PARTNERS = [
-    {
-      name: "SOPHGO",
-      image: "https://cdn.brandfetch.io/idP8bYf9zp/w/160/h/56/theme/dark/logo.png?c=1dxbfHSJFAPEGdCLU4o5B"
-    },
-    {
-      name: "RT-Thread",
-      image: "https://cdn.brandfetch.io/idQfv7Ovzy/w/160/h/60/theme/light/logo.png?c=1bxid64Mup7aczewSAYMX&t=1764556814610"
-    },
-     {
-      name: "RISC-V",
-      image: "https://cdn.brandfetch.io/idGm5lRj_H/theme/dark/logo.svg?c=1bxid64Mup7aczewSAYMX&t=1761288532881",
-      sizeClass: "h-6 md:h-8" // Custom size for RISC-V to match visual weight
-    }
-  ];
-
-  const slides: SlideData[] = [
-    {
-      id: 0,
-      category: t('home.hero.slides.0.category'),
-      title: t('home.hero.slides.0.title'),
-      description: t('home.hero.slides.0.description'),
-      navTitle: t('home.hero.slides.0.navTitle'),
-      navDesc: t('home.hero.slides.0.navDesc'),
-      buttonText: t('home.hero.slides.0.buttonText'),
-      link: withLang(lang, RoutePath.PRODUCT_OVIS),
-      bgImage: '/products/ovis/banner.webp'
-    },
-    {
-      id: 4,
-      category: t('home.hero.slides.4.category'),
-      title: t('home.hero.slides.4.title'),
-      description: t('home.hero.slides.4.description'),
-      navTitle: t('home.hero.slides.4.navTitle'),
-      navDesc: t('home.hero.slides.4.navDesc'),
-      buttonText: t('home.hero.slides.4.buttonText'),
-      link: '#', 
-      bgImage: '/Cam/Cam_post.webp'
-    },
-    {
-      id: 3,
-      category: t('home.hero.slides.3.category'),
-      title: t('home.hero.slides.3.title'),
-      description: t('home.hero.slides.3.description'),
-      navTitle: t('home.hero.slides.3.navTitle'),
-      navDesc: t('home.hero.slides.3.navDesc'),
-      buttonText: t('home.hero.slides.3.buttonText'),
-      link: withLang(lang, RoutePath.PRODUCT_SM9),
-      bgImage: '/products/SM9/banner-sm.webp'
-    },
-    {
-      id: 1,
-      category: t('home.hero.slides.1.category'),
-      title: t('home.hero.slides.1.title'),
-      description: t('home.hero.slides.1.description'),
-      navTitle: t('home.hero.slides.1.navTitle'),
-      navDesc: t('home.hero.slides.1.navDesc'),
-      buttonText: t('home.hero.slides.1.buttonText'),
-      link: withLang(lang, RoutePath.TECHNOLOGY_AI_TRACKING),
-      bgImage: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2000&auto=format&fit=crop'
-    },
-    {
-      id: 2,
-      category: t('home.hero.slides.2.category'),
-      title: t('home.hero.slides.2.title'),
-      description: t('home.hero.slides.2.description'),
-      navTitle: t('home.hero.slides.2.navTitle'),
-      navDesc: t('home.hero.slides.2.navDesc'),
-      buttonText: t('home.hero.slides.2.buttonText'),
-      link: withLang(lang, RoutePath.TECHNOLOGY_DSHOT),
-      bgImage: 'https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2000&auto=format&fit=crop'
-    }
-  ];
-
-  useEffect(() => {
-    if (carouselPaused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const timer = setInterval(() => {
-      setCurrentSlide((prev) => (prev + 1) % slides.length);
-    }, slideDuration);
-    return () => clearInterval(timer);
-  }, [carouselPaused]);
-
-  useEffect(() => {
-    if (window.location.hash === '#ovis') {
-      document.getElementById('ovis')?.scrollIntoView();
-    }
-  }, []);
-
-  const handleManualSelect = (index: number) => {
-    setCurrentSlide(index);
-  };
-
-  return (
-    <div className="bg-white">
-      <Seo title={seoTitle} description={seoDescription} keywords={seoKeywords} />
-      
-      {/* Hero Carousel Section - Full Screen (h-screen) */}
-      <section className="relative h-[100svh] min-h-[740px] overflow-hidden bg-gray-900" aria-label={t('ovis.featured')}
-        onMouseEnter={() => setCarouselPaused(true)} onMouseLeave={() => setCarouselPaused(false)}
-        onFocusCapture={() => setCarouselPaused(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) setCarouselPaused(false); }}>
-        {slides.map((slide, index) => {
-          const HeadingTag = index === 0 ? 'h1' : 'h2';
-          return (
-            <div 
-              key={slide.id}
-              aria-hidden={index !== currentSlide}
-              inert={index !== currentSlide}
-              className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${
-                index === currentSlide ? 'opacity-100 z-10' : 'opacity-0 z-0'
-              }`}
-            >
-            {slide.id === 0 ? <OvisHero home /> : <>
-            {/* Background Image */}
-            <div 
-              className="absolute inset-0 bg-cover bg-center"
-              style={{ backgroundImage: `url(${slide.bgImage})` }}
-            >
-              <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent"></div>
-            </div>
-
-            {/* Content Container */}
-            <div className="container mx-auto px-6 relative h-full flex flex-col justify-center">
-              <div className="max-w-3xl animate-fadeIn pb-24">
-                <span className="font-bold text-[#a094e3] mb-3 block uppercase text-sm tracking-widest">{slide.category}</span>
-                <HeadingTag className="text-4xl md:text-6xl font-black text-white mb-6 leading-tight tracking-tight shadow-black drop-shadow-lg">
-                  {slide.title}
-                </HeadingTag>
-                <p className="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl leading-relaxed drop-shadow-md">
-                  {slide.description}
-                </p>
-                
-                {slide.link === '#' ? (
-                  <button 
-                    disabled
-                    className="inline-block bg-[#4f4398] text-white opacity-80 cursor-default px-8 py-3.5 font-bold text-sm uppercase tracking-wide"
-                  >
-                    {slide.buttonText}
-                  </button>
-                ) : (
-                  <Link 
-                    to={slide.link} 
-                    className="inline-block bg-[#4f4398] text-white hover:bg-[#6a5cc2] px-8 py-3.5 font-bold text-sm uppercase tracking-wide transition-colors duration-300"
-                  >
-                    {slide.buttonText}
-                  </Link>
-                )}
-              </div>
-            </div>
-            </>}
-            </div>
-          );
-        })}
-
-        {/* Navigation Strip - Included WITHIN the Full Screen Hero */}
-        <div className="absolute bottom-0 left-0 right-0 z-20 bg-gradient-to-t from-black/80 to-transparent pt-12 pointer-events-none">
-            <div className="container mx-auto px-6 pointer-events-auto">
-                <div className="flex flex-row gap-1 md:gap-0 md:grid md:grid-cols-5 py-0">
-                    {slides.map((slide, index) => (
-                    <button
-                        type="button"
-                        aria-label={slide.navTitle}
-                        aria-pressed={index === currentSlide}
-                        key={slide.id} 
-                        onClick={() => handleManualSelect(index)}
-                        className="flex-1 md:flex-none relative group cursor-pointer min-h-6 md:min-h-0 md:pt-4 md:pb-6 md:pr-4 text-start"
-                    >
-                        {/* Progress Line Base */}
-                        <div className="absolute top-0 left-0 w-full h-full md:h-1 bg-white/20 group-hover:bg-white/40 transition-colors"></div>
-                        
-                        {/* Active Progress Line */}
-                        {index === currentSlide && (
-                        <div 
-                            className="absolute top-0 left-0 h-full md:h-1 bg-[#4f4398] z-10"
-                            style={{ animation: `fillBar ${slideDuration}ms linear forwards` }}
-                        ></div>
-                        )}
-                        <style>{`
-                        @keyframes fillBar {
-                            from { width: 0%; }
-                            to { width: 100%; }
-                        }
-                        `}</style>
-
-                        {/* Text Content (White for visibility on dark BG) */}
-                        <div className="hidden md:block">
-                            <h4 className={`font-bold text-xs uppercase mb-1 transition-colors ${index === currentSlide ? 'text-white' : 'text-gray-400 group-hover:text-white'}`}>
-                                {slide.navTitle}
-                            </h4>
-                            <p className={`text-sm font-medium leading-snug transition-colors line-clamp-2 ${index === currentSlide ? 'text-gray-200' : 'text-gray-500 group-hover:text-gray-300'}`}>
-                                {slide.navDesc}
-                            </p>
-                        </div>
-                    </button>
-                    ))}
-                </div>
-            </div>
-        </div>
-      </section>
-
-      <OvisSpotlight />
-
-      {/* Technology Spotlight: AI Tracking (3 Step Visual) */}
-      <section className="bg-white text-gray-900 py-24">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto text-center mb-16">
-             <h4 className="text-[#4f4398] font-bold uppercase tracking-widest mb-3">{t('home.tracking.kicker')}</h4>
-             <h2 className="text-5xl font-black text-gray-900 mb-6 uppercase leading-none">{t('home.tracking.title')}</h2>
-             <p className="text-xl text-gray-600 font-light mt-4">
-               {t('home.tracking.tagline')}
-             </p>
-          </div>
-
-          {/* 3-Step Visualization Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-              {/* Step 1 */}
-              <div>
-                  <div className="relative aspect-video bg-gray-100 mb-6 overflow-hidden border border-gray-200 shadow-sm">
-                      <img src="/AI-TRACKING/image0.webp" alt="Precision Locking" className="w-full h-full object-cover" />
-                      <div className="absolute top-2 left-2 bg-black/50 text-white text-[10px] px-2 py-1 font-mono uppercase">{t('home.tracking.status.tracking')}</div>
-                  </div>
-                  <h4 className="font-bold text-gray-900 uppercase text-center mb-2">{t('home.tracking.steps.0.title')}</h4>
-                  <p className="text-xs text-gray-500 text-center leading-relaxed px-4">{t('home.tracking.steps.0.desc')}</p>
-              </div>
-
-              {/* Step 2 */}
-              <div>
-                  <div className="relative aspect-video bg-gray-100 mb-6 overflow-hidden border border-gray-200 shadow-sm">
-                      <img src="/AI-TRACKING/image1.webp" alt="Complex Background" className="w-full h-full object-cover" />
-                      <div className="absolute top-2 left-2 bg-black/50 text-white text-[10px] px-2 py-1 font-mono uppercase">{t('home.tracking.status.stable')}</div>
-                  </div>
-                  <h4 className="font-bold text-gray-900 uppercase text-center mb-2">{t('home.tracking.steps.1.title')}</h4>
-                  <p className="text-xs text-gray-500 text-center leading-relaxed px-4">{t('home.tracking.steps.1.desc')}</p>
-              </div>
-
-              {/* Step 3 */}
-              <div>
-                  <div className="relative aspect-video bg-gray-100 mb-6 overflow-hidden border border-gray-200 shadow-sm">
-                      <img src="/AI-TRACKING/image2.webp" alt="Long Range" className="w-full h-full object-cover" />
-                      <div className="absolute top-2 left-2 bg-[#00ff00] text-black text-[10px] px-2 py-1 font-mono uppercase">{t('home.tracking.status.locked')}</div>
-                  </div>
-                  <h4 className="font-bold text-gray-900 uppercase text-center mb-2">{t('home.tracking.steps.2.title')}</h4>
-                  <p className="text-xs text-gray-500 text-center leading-relaxed px-4">{t('home.tracking.steps.2.desc')}</p>
-              </div>
-          </div>
-
-          <div className="text-center">
-             <Link 
-                to={withLang(lang, RoutePath.TECHNOLOGY_AI_TRACKING)} 
-                className="inline-block bg-[#4f4398] text-white px-10 py-4 font-bold text-sm uppercase hover:bg-[#3e3479] transition-colors shadow-sm"
-             >
-                {t('home.tracking.cta')}
-             </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Technology Spotlight: Next-Gen Control Protocol (NO DIVIDERS) */}
-      <section className="bg-white text-gray-900 py-24">
-        <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row items-center gap-16">
-            <div className="lg:w-1/2">
-                <h4 className="text-[#4f4398] font-bold uppercase tracking-widest mb-3">{t('home.dshot.kicker')}</h4>
-                <h2 className="text-4xl md:text-5xl font-black text-gray-900 mb-6 uppercase leading-none">
-                  {t('home.dshot.title')}
-                </h2>
-                <p className="text-xl text-gray-600 mb-8 max-w-lg leading-relaxed">
-                  {t('home.dshot.subtitle')}
-                </p>
-                <div className="flex flex-col gap-4">
-                    <div className="flex items-start gap-4">
-                       <Cpu className="text-[#4f4398] shrink-0 mt-1" size={20} />
-                       <div>
-                         <h4 className="font-bold text-gray-900 uppercase text-sm">{t('home.dshot.features.0.title')}</h4>
-                         <p className="text-sm text-gray-600">{t('home.dshot.features.0.desc')}</p>
-                       </div>
-                    </div>
-                    <div className="flex items-start gap-4">
-                       <Sliders className="text-[#4f4398] shrink-0 mt-1" size={20} />
-                       <div>
-                         <h4 className="font-bold text-gray-900 uppercase text-sm">{t('home.dshot.features.1.title')}</h4>
-                         <p className="text-sm text-gray-600">{t('home.dshot.features.1.desc')}</p>
-                       </div>
-                    </div>
-                    <div className="flex items-start gap-4">
-                       <CheckCircle className="text-[#4f4398] shrink-0 mt-1" size={20} />
-                       <div>
-                         <h4 className="font-bold text-gray-900 uppercase text-sm">{t('home.dshot.features.2.title')}</h4>
-                         <p className="text-sm text-gray-600">{t('home.dshot.features.2.desc')}</p>
-                       </div>
-                    </div>
-                </div>
-                <div className="mt-10">
-                   <Link 
-                      to={withLang(lang, RoutePath.TECHNOLOGY_DSHOT)}
-                      className="inline-flex items-center gap-2 text-[#4f4398] font-bold uppercase text-sm hover:gap-3 transition-all"
-                   >
-                     {t('home.dshot.cta')} <ChevronRight size={16} />
-                   </Link>
-                </div>
-            </div>
-
-            <div className="lg:w-1/2 w-full">
-                {/* DSHOT VISUALIZATION - DIRECT IMAGE */}
-                <div className="w-full flex justify-center lg:justify-end">
-                     <img 
-                       src="/DSHOT-WAVE.webp" 
-                       alt="DShot Signal Diagram" 
-                       className="w-full h-auto object-contain max-w-2xl" 
-                     />
-                </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Industry News */}
-      <CarouselSection title={t('home.industryNews')}>
-        {carouselPosts.map((post, idx) => (
-          <div key={`news-${idx}`} className="flex-none w-[85vw] md:w-[350px] lg:w-[400px] h-full snap-start">
-             <BlogCard post={post} hideImage={true} />
-          </div>
-        ))}
-      </CarouselSection>
-
-      {/* PARTNERS SECTION - Redesigned for 3 items */}
-      <div className="bg-gray-50 py-24 border-t border-gray-100">
-           <div className="container mx-auto px-6">
-               <div className="text-center mb-12">
-                  <h2 className="text-xs font-bold text-gray-400 uppercase tracking-[0.3em]">{t('home.partners')}</h2>
-               </div>
-               
-               <div className="flex flex-col md:flex-row justify-center items-center gap-16 md:gap-32">
-                   {PARTNERS.map((partner) => (
-                       <div key={partner.name} className="flex-shrink-0 hover:scale-105 transition-transform duration-300">
-                           <PartnerLogo name={partner.name} image={partner.image} sizeClass={partner.sizeClass} />
-                       </div>
-                   ))}
-               </div>
-           </div>
-       </div>
-
-    </div>
-  );
-};
-
-export default Home;
+}

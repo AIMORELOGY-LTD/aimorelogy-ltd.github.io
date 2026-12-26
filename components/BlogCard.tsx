@@ -1,49 +1,57 @@
-
-import React from 'react';
-import { Calendar } from 'lucide-react';
-import { Link } from 'react-router-dom';
-import { BlogPost, RoutePath } from '../types';
+import { useRef } from 'react';
+import { ArrowUpRight, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { useLang, withLang } from '../i18n-routing';
+import type { BlogPost } from '../types';
 
-interface BlogCardProps {
-  post: BlogPost;
-  hideImage?: boolean;
-}
-
-const BlogCard: React.FC<BlogCardProps> = ({ post, hideImage = false }) => {
+export default function BlogCard({ post }: { post: BlogPost }) {
   const { t } = useTranslation();
-  const lang = useLang();
+  const dialog = useRef<HTMLDialogElement>(null);
   return (
-    <div className="group bg-white flex flex-col h-full border border-gray-200 hover:shadow-xl hover:border-[#4f4398] transition-all duration-300">
-      {!hideImage && (
-        <div className="h-48 overflow-hidden relative bg-gray-100">
-          <img 
-            src={post.image} 
-            alt={post.title} 
-            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-          />
-        </div>
-      )}
-      <div className="p-6 flex flex-col flex-grow">
-        <div className="flex items-center gap-2 text-xs text-[#4f4398] font-bold mb-3 uppercase tracking-wider">
-          <Calendar size={12} />
-          <span>{post.date}</span>
-        </div>
-        
-        <h3 className="text-lg font-bold text-gray-900 mb-3 uppercase leading-tight group-hover:text-[#4f4398] transition-colors">
-          {post.title}
-        </h3>
-        <p className="text-gray-600 mb-6 flex-grow text-sm leading-relaxed">
-          {post.excerpt}
-        </p>
-        
-        <Link to={withLang(lang, RoutePath.BLOG)} className="inline-block text-gray-900 font-bold text-sm uppercase hover:text-[#4f4398] transition-colors underline decoration-[#4f4398] decoration-2 underline-offset-4">
-          {t('blog.readStory')}
-        </Link>
-      </div>
-    </div>
+    <article lang="en" dir="ltr">
+      <small>
+        {post.date} · {post.author}
+      </small>
+      <h2>{post.title}</h2>
+      <p>{post.excerpt}</p>
+      {post.content?.length ? (
+        <>
+          <button
+            className="cm-link"
+            onClick={() => dialog.current?.showModal()}
+            type="button"
+            aria-haspopup="dialog"
+          >
+            {t('blog.readStory')}
+            <ArrowUpRight size={16} />
+          </button>
+          <dialog
+            className="cm-dialog"
+            ref={dialog}
+            aria-label={post.title}
+            onClick={(e) => {
+              if (e.target === dialog.current) dialog.current.close();
+            }}
+          >
+            <div>
+              <button
+                className="cm-icon"
+                type="button"
+                aria-label={t('brand.close')}
+                onClick={() => dialog.current?.close()}
+              >
+                <X />
+              </button>
+              <small>
+                {post.date} · {post.author}
+              </small>
+              <h2>{post.title}</h2>
+              {post.content.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </div>
+          </dialog>
+        </>
+      ) : null}
+    </article>
   );
-};
-
-export default BlogCard;
+}

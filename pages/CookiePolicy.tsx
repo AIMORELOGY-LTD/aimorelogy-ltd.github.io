@@ -7,7 +7,7 @@ const CookiePolicy: React.FC = () => {
   const { t } = useTranslation();
   const seoTitle = t('cookies.metaTitle');
   const seoDescription = t('cookies.metaDescription');
-  const seoKeywords = 'AIMORELOGY, cookie policy, Cookie 政策, cookies, site preferences';
+  const seoKeywords = 'Coremorelogy, cookie policy, Cookie 政策, cookies, site preferences';
 
   useEffect(() => {
     window.scrollTo(0, 0);

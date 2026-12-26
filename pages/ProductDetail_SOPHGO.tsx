@@ -1,25 +1,7 @@
+import { TopicHero } from '../components/TopicHero';
 import React, { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { 
-  CheckCircle, 
-  ArrowRight, 
-  Cpu, 
-  Zap,
-  Activity,
-  ShieldCheck,
-  Maximize2,
-  Box,
-  Settings,
-  BarChart3,
-  Aperture,
-  Code,
-  Globe,
-  Database,
-  Smartphone,
-  Check,
-  HelpCircle,
-  ChevronRight
-} from 'lucide-react';
+import { CheckCircle, Cpu, Zap } from 'lucide-react';
 import { SOPHGO_CHIPS, ChipData, ChipDetailSection } from '../data/sophgoData';
 import { RoutePath } from '../types';
 import { useLang, withLang } from '../i18n-routing';
@@ -77,8 +59,8 @@ const expandHyphenVariants = (variants: string[]) => {
 const buildChipKeywords = (brand: string, displayName: string, variants: string[]) => {
   const expandedVariants = expandHyphenVariants(variants);
   return [
-    'AIMORELOGY',
-    '爱谋科技',
+    'Coremorelogy',
+    '芯谋科技',
     brand,
     `${brand} ${displayName}`,
     displayName,
@@ -112,13 +94,6 @@ const ProductDetail_SOPHGO: React.FC = () => {
     const resolvedId = MODEL_ALIASES[cleanId] || cleanId;
     return SOPHGO_CHIPS[resolvedId] || null;
   }, [modelId]);
-
-  const scrollToFooter = () => {
-    const footer = document.getElementById('footer');
-    if (footer) {
-      footer.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -241,7 +216,7 @@ const ProductDetail_SOPHGO: React.FC = () => {
       ctaButton: t('products.sophgo.ui.ctaButton', { defaultValue: 'Get Technical Docs' })
     };
   }, [t, displayName, localizedProduct?.series]);
-  
+
   // Extract specific sections for rich layout
   const cvRichDetailSections = localizedProduct?.detailSections || [];
   const cvRichSectionMap = cvRichDetailSections.reduce((acc, section) => {
@@ -259,7 +234,7 @@ const ProductDetail_SOPHGO: React.FC = () => {
   }
 
   return (
-    <div className="bg-white text-gray-900 min-h-screen font-sans selection:bg-[#4f4398] selection:text-white overflow-x-hidden">
+    <div className="cm-content bg-white text-gray-900 min-h-screen font-sans selection:bg-[#4f4398] selection:text-white overflow-x-hidden">
       {seo && (
         <Seo
           title={seo.metaTitle}
@@ -315,41 +290,14 @@ const ProductDetail_SOPHGO: React.FC = () => {
       )}
 
       <div className={`sophgo-detail bg-white text-gray-900 ${isRu ? 'lang-ru' : ''}`} lang={lang}>
-        
-        {/* 1. GLOBAL SOPHGO HERO SECTION - High Visibility */}
-        <section className="relative min-h-[70vh] flex items-center pt-24 overflow-hidden bg-white">
-          <div className="absolute inset-0 z-0">
-            <img 
-              src="/CV/cvitek-banner.webp" 
-              className="w-full h-full object-cover opacity-70"
-              alt="Sophgo banner"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-white via-white/70 to-transparent"></div>
-          </div>
-          
-          <div className="container mx-auto px-6 relative z-10">
-            <div className="max-w-4xl">
-              <div className="flex flex-wrap items-center gap-3 mb-8">
-                <div className="bg-[#4f4398] text-white px-4 py-1 text-[10px] font-black uppercase tracking-[0.2em]">SOPHGO</div>
-                <div className="text-gray-500 font-bold uppercase text-[10px] tracking-[0.2em]">{ui.seriesLabel}</div>
-              </div>
-              <h1 className="text-7xl md:text-9xl font-black uppercase mb-8 tracking-tighter text-gray-900 leading-[0.85] break-words">
-                {displayName}
-              </h1>
-              <h2 className="text-2xl md:text-4xl font-bold text-[#4f4398] mb-10 leading-tight tracking-tight max-w-3xl">
-                {localizedProduct.tagline}
-              </h2>
-              <div className="flex flex-wrap gap-6">
-                <button 
-                  onClick={scrollToFooter}
-                  className="bg-[#4f4398] text-white px-8 sm:px-12 py-5 font-black uppercase tracking-[0.15em] sm:tracking-widest hover:bg-[#3e3479] transition-all flex flex-wrap items-center gap-3 shadow-2xl text-center"
-                >
-                  {ui.getDocs} <ArrowRight size={20} />
-                </button>
-              </div>
-            </div>
-          </div>
-        </section>
+
+        <TopicHero
+          label={'SOPHGO  ·  ' + ui.seriesLabel}
+          title={displayName}
+          description={localizedProduct.tagline}
+          action={ui.getDocs}
+          image="/CV/cvitek-banner.webp"
+        />
 
         {isRichLayout ? (
           <>
@@ -390,9 +338,9 @@ const ProductDetail_SOPHGO: React.FC = () => {
                       <div className="w-20 h-2 bg-[#4f4398]"></div>
                     </div>
                     {isCv184 ? (
-                      <img 
-                        src="/CV/CV184-ARCH.svg" 
-                        alt="CV184x Architecture Diagram" 
+                      <img
+                        src="/CV/CV184-ARCH.svg"
+                        alt="CV184x Architecture Diagram"
                         className="w-full h-auto"
                       />
                     ) : (
@@ -445,12 +393,12 @@ const ProductDetail_SOPHGO: React.FC = () => {
                               <span className="text-3xl font-black text-[#4f4398]">{stat.value}</span>
                             </div>
                             <div className="h-1 w-full bg-white/10">
-                              <div 
-                                className="h-full bg-[#4f4398]" 
-                                style={{ 
-                                  width: stat.value.includes('32') || stat.value.includes('16') ? '100%' : 
-                                         stat.value.includes('7.2') ? '70%' : 
-                                         stat.value.includes('1.5') || stat.value.includes('1.0') ? '30%' : '15%' 
+                              <div
+                                className="h-full bg-[#4f4398]"
+                                style={{
+                                  width: stat.value.includes('32') || stat.value.includes('16') ? '100%' :
+                                         stat.value.includes('7.2') ? '70%' :
+                                         stat.value.includes('1.5') || stat.value.includes('1.0') ? '30%' : '15%'
                                 }}
                               ></div>
                             </div>
@@ -474,7 +422,7 @@ const ProductDetail_SOPHGO: React.FC = () => {
                       {cvRichSectionMap['isp-v4'].description}
                     </p>
                   </div>
-                  
+
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-16">
                     {cvRichSectionMap['isp-v4'].bullets?.map((bullet, idx) => {
                       const [title, desc] = bullet.split(':');
@@ -563,9 +511,9 @@ const ProductDetail_SOPHGO: React.FC = () => {
                   {localizedProduct.applications.map((app, idx) => (
                     <div key={idx} className="flex flex-col">
                       <div className="aspect-[4/5] overflow-hidden mb-6">
-                        <img 
-                          src={app.image} 
-                          alt={app.title} 
+                        <img
+                          src={app.image}
+                          alt={app.title}
                           className="w-full h-full object-cover"
                         />
                       </div>
@@ -622,12 +570,7 @@ const ProductDetail_SOPHGO: React.FC = () => {
               <h2 className="text-4xl sm:text-5xl md:text-7xl font-black text-white mb-12 uppercase tracking-tighter leading-none">
                 {ui.ctaTitle} <span className="text-[#4f4398]">{displayName}</span>
               </h2>
-              <button
-                onClick={scrollToFooter}
-                className="inline-block bg-white text-gray-900 px-8 sm:px-16 py-5 font-black uppercase tracking-[0.15em] hover:bg-[#4f4398] hover:text-white transition-all text-sm shadow-2xl text-center"
-              >
-                {ui.ctaButton}
-              </button>
+              <Link to={withLang(lang, RoutePath.CONTACT)} className="cm-pill mx-auto">{ui.ctaButton}</Link>
             </div>
           </section>
         </>

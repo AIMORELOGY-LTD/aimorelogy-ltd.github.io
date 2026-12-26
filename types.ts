@@ -11,6 +11,7 @@ export interface BlogPost {
 
 export enum RoutePath {
   HOME = '/',
+  PRODUCT_F4A = '/products/flight-controller/f4a/',
   PRODUCT_OVIS = '/products/ovis/ovis-camera-module/',
   SOLUTION_AI_CAMERA = '/solutions/ai-camera/',
   SOLUTION_CAMERA_CUSTOMIZATION = '/solutions/camera-customization/',

@@ -28,7 +28,7 @@
       "solutionsAiTrackingDesc": "面向 FPV/UAV 任务与吊舱的低延迟视觉跟踪算法。",
       "solutionsDshot": "自适应 DShot",
       "solutionsDshotDesc": "双向 DShot 电调控制协议，提升 FPV/UAV 电机控制稳定性。",
-      "cloudAiCamera": "云AI相机",
+      "cloudAiCamera": "云端 AI 相机",
       "solutionsCloudAiCameraDesc": "云端 + 边缘一体的智能相机方案，适用于消费级视觉部署。",
       "solutionsCameraModuleDesc": "面向从成本敏感项目到高端产品落地的专业摄像头模组定制方案。",
       "coreComponents": "核心组件",
@@ -81,7 +81,7 @@
     },
     "links": {
       "company": "公司概况",
-      "contact": "联系方式 AIMORELOGY",
+      "contact": "联系方式 Coremorelogy",
       "careers": "职业机会",
       "community": "社区"
     },
@@ -109,11 +109,11 @@
       "cookies": "Cookies",
       "privacy": "关于隐私"
     },
-    "disclaimer": "AIMORELOGY 技术可能需要启用硬件、软件或服务。// 没有任何产品或组件是绝对安全的。// 成本与结果可能因人而异。// 性能取决于使用方式、配置和其他因素。// 请参阅完整的法律声明与免责声明。// AIMORELOGY 致力于尊重人权，避免造成或促成不利影响。"
+    "disclaimer": "Coremorelogy 技术可能需要启用硬件、软件或服务。// 没有任何产品或组件是绝对安全的。// 成本与结果可能因人而异。// 性能取决于使用方式、配置和其他因素。// 请参阅完整的法律声明与免责声明。// Coremorelogy 致力于尊重人权，避免造成或促成不利影响。"
   },
   "home": {
-    "metaTitle": "爱谋科技 AIMORELOGY | FPV/无人机 飞行控制与边缘视觉",
-    "metaDescription": "爱谋科技 AIMORELOGY 提供 FPV/无人机 飞控、边缘 AI 视觉芯片、AI 跟踪与自适应 DShot 控制框架，面向无人机与云台系统。同时提供定制化SOLUTION服务与系统集成。爱谋科技（AIMORELOGY）是算能（SOPHGO）、RT-Thread、RISC-V 的合作伙伴。",
+    "metaTitle": "芯谋科技 Coremorelogy | FPV/无人机 飞行控制与边缘视觉",
+    "metaDescription": "芯谋科技 Coremorelogy 提供 FPV/无人机 飞控、边缘 AI 视觉芯片、AI 跟踪与自适应 DShot 控制框架，面向无人机与云台系统。同时提供定制化SOLUTION服务与系统集成。芯谋科技（Coremorelogy）是算能（SOPHGO）、RT-Thread、RISC-V 的合作伙伴。",
     "hero": {
       "slides": {
         "0": {
@@ -136,7 +136,7 @@
           "category": "框架",
           "title": "通用自适应 DShot",
           "description": "DMA-Free、双向 DShot 300/150，适配任意芯片平台，动态误差消除，稳定可靠。",
-          "navTitle": "自适应动态拍摄",
+          "navTitle": "自适应 DShot",
           "navDesc": "通用控制框架。",
           "buttonText": "查看规格"
         },
@@ -185,7 +185,7 @@
     },
     "dshot": {
       "kicker": "通用框架",
-      "title": "自适应动态拍摄",
+      "title": "自适应 DShot",
       "subtitle": "DMA-Free。双向。自适应。为任意 MCU 提供专业级 DShot 300/150 支持。",
       "features": {
         "0": {
@@ -207,22 +207,22 @@
     "partners": "战略合作伙伴"
   },
   "blog": {
-    "metaTitle": "博客 | AIMORELOGY",
-    "metaDescription": "AIMORELOGY 关于 FPV/无人机 飞控、边缘 AI 视觉与自主系统的洞察。",
+    "metaTitle": "博客 | Coremorelogy",
+    "metaDescription": "Coremorelogy 关于 FPV/无人机 飞控、边缘 AI 视觉与自主系统的洞察。",
     "kicker": "Nexus Blog",
     "titleLine1": "Technology",
     "titleLine2": "Insights",
     "subtitle": "Deep dives into AI, graphics, and the future of computing.",
     "loadMore": "Load More Stories",
-    "readStory": "Read Story"
+    "readStory": "阅读全文"
   },
   "careers": {
-    "metaTitle": "加入我们 | AIMORELOGY",
-    "metaDescription": "加入 AIMORELOGY，共同打造 FPV/无人机 飞控、边缘 AI 视觉与自主飞行技术。",
+    "metaTitle": "加入我们 | Coremorelogy",
+    "metaDescription": "加入 Coremorelogy，共同打造 FPV/无人机 飞控、边缘 AI 视觉与自主飞行技术。",
     "hero": {
       "kicker": "加入我们的团队",
       "titleLine1": "职业机会",
-      "titleLine2": "AIMORELOGY",
+      "titleLine2": "Coremorelogy",
       "subtitle": "与我们一起构建自主飞行和边缘智能的未来。"
     },
     "openPositions": "开放职位",
@@ -302,25 +302,18 @@
     "ctaLink": "我们一直在寻找人才。"
   },
   "contact": {
-    "metaTitle": "联系我们 | AIMORELOGY",
-    "metaDescription": "联系 AIMORELOGY 获取 FPV/无人机 飞控、边缘 AI 视觉与系统集成服务。",
+    "metaTitle": "联系我们 | Coremorelogy",
+    "metaDescription": "联系芯谋科技，咨询开发板选型、相机模组定制和边缘 AI 项目集成。",
     "title": "深圳市芯谋科技有限公司",
-    "subtitle": "关于企业方案有疑问？欢迎通过电话、微信、WhatsApp 或邮件与我们联系。",
+    "subtitle": "需要选型建议、技术支持或批量采购报价？可以直接联系团队，也可以留下项目需求。",
     "salesSupport": "销售与支持",
     "channels": "手机/微信/WhatsApp",
     "corporateEmail": "企业邮箱",
     "locations": {
       "shenzhen": {
-        "title": "HQ（深圳）",
+        "title": "深圳总部",
         "company": "深圳市芯谋科技有限公司",
         "address": "深圳市宝安区西乡街道朗骏广场T2栋A区603-12室"
-      },
-      "hk": {
-        "title": "香港",
-        "company": "AIMORELOGY LIMITED",
-        "addressLine1": "世纪工业中心H2 4/F室",
-        "addressLine2": "33-35 坳背湾街火炭",
-        "addressLine3": "香港沙田"
       }
     },
     "form": {
@@ -329,8 +322,14 @@
       "lastName": "姓",
       "email": "电子邮件",
       "phone": "电话（可选）",
-      "message": "信息",
-      "send": "发送消息"
+      "message": "项目需求",
+      "send": "发送消息",
+      "sending": "正在发送…",
+      "success": "已收到你的留言，我们会尽快回复。",
+      "error": "发送失败，请重试或通过邮箱联系我们。",
+      "invalidEmail": "请输入有效的邮箱地址。",
+      "required": "请填写所有必填项。",
+      "missingEndpoint": "留言服务暂不可用，请通过邮箱联系我们。"
     }
   },
   "about": {
@@ -421,7 +420,7 @@
     }
   },
   "aiTracking": {
-    "metaTitle": "自研 AI 跟踪 | AIMORELOGY",
+    "metaTitle": "自研 AI 跟踪 | Coremorelogy",
     "metaDescription": "面向 FPV/无人机 的低时延视觉跟踪与云台稳定，支持复杂场景目标锁定。",
     "breadcrumb": "AI 追踪算法",
     "hero": {
@@ -429,9 +428,9 @@
       "badge": "自研算法",
       "titleLine1": "超快",
       "titleLine2": "视觉追踪",
-      "subtitle": "鲁棒的单目标跟踪 (SOT) 具有适用于复杂环境的 Re-ID 功能。",
-      "desc": "针对低功耗边缘检测平台进行了优化。",
-      "cta": "在标准嵌入式 SDK 硬件上实现 2ms-5ms 推理延迟，同时在遮挡期间保持锁定鲁棒性。",
+      "subtitle": "通过目标重识别（Re-ID），在短暂遮挡后继续跟踪同一目标。",
+      "desc": "算法针对低功耗边缘平台优化。",
+      "cta": "咨询算法 SDK",
       "imageAlt": "AI 跟踪横幅"
     },
     "performance": {
@@ -499,14 +498,14 @@
     }
   },
   "dshot": {
-    "metaTitle": "自适应 DShot 控制协议 | AIMORELOGY",
+    "metaTitle": "自适应 DShot 控制协议 | Coremorelogy",
     "metaDescription": "面向 FPV/无人机 ESC 的自适应 DShot 控制协议，双向通信、稳定输出、无需 DMA。",
-    "breadcrumb": "自适应动态拍摄",
+    "breadcrumb": "自适应 DShot",
     "hero": {
-      "badge": "自适应动态拍摄",
+      "badge": "自适应 DShot",
       "titleLine1": "普遍的",
       "titleLine2": "拍摄控制",
-      "subtitle": "DMA-免费，双向DShot 300/150，适应任何MCU，定时稳定，抖动低。",
+      "subtitle": "支持双向 DShot 300 和 DShot 150，无需占用 DMA 通道，适用于多种微控制器。",
       "stats": {
         "0": "需要零 DMA",
         "1": {
@@ -519,7 +518,7 @@
     },
     "core": {
       "title": "核心创新",
-      "subtitle": "AIMORELOGY Adaptive DShot 为任何芯片平台带来专业级 ESC 控制，无需特殊硬件。",
+      "subtitle": "Coremorelogy Adaptive DShot 为任何芯片平台带来专业级 ESC 控制，无需特殊硬件。",
       "cards": {
         "0": {
           "title": "通用便携性",
@@ -545,7 +544,7 @@
         "feature": "特征",
         "pwm": "PWM",
         "hardware": "硬件数码相机",
-        "adaptive": "自适应动态拍摄"
+        "adaptive": "自适应 DShot"
       },
       "rows": {
         "0": {
@@ -612,7 +611,7 @@
     "discuss": "讨论你的项目",
     "download": "下载手册",
     "cameraCustomization": {
-      "metaTitle": "摄像头模组定制开发 | MIPI CSI-2、低照度与工业视觉 | AIMORELOGY",
+      "metaTitle": "摄像头模组定制开发 | MIPI CSI-2、低照度与工业视觉 | Coremorelogy",
       "metaDescription": "面向无人机、FPV、机器人、安防与工业视觉的摄像头模组定制开发服务，覆盖 MIPI CSI-2 摄像头模组、FPV 摄像头模组、低照度调校、HDR 支持、镜头匹配与量产导入。",
       "seoKeywords": "摄像头模组定制, 摄像头模组开发, MIPI 摄像头模组, MIPI CSI-2 摄像头模组, FPV 摄像头模组, 低照度 FPV 摄像头, 无人机摄像头模组, 低照度摄像头模组, HDR 摄像头模组, 工业视觉摄像头模组, 机器人视觉模组, 定制视觉模组",
       "heroCategory": "摄像头模组定制开发",
@@ -702,7 +701,7 @@
     }
   },
   "solutionDemo": {
-    "metaTitle": "自主巡检 | AIMORELOGY",
+    "metaTitle": "自主巡检 | Coremorelogy",
     "metaDescription": "面向 FPV/无人机 的自主巡检方案，覆盖能源与工业场景。",
     "title": "自主检验",
     "subtitle": "AI- 驱动 UAV/FPV 进行能源和工业巡检。",
@@ -753,7 +752,7 @@
     }
   },
   "aiCamera": {
-    "metaTitle": "云端 AI 摄像机方案 | AIMORELOGY",
+    "metaTitle": "云端 AI 摄像机方案 | Coremorelogy",
     "metaDescription": "云端 AI 摄像机方案，结合边缘 AI 与云平台，实现远程监控与规模化部署。",
     "breadcrumb": "云AI相机",
     "hero": {
@@ -761,7 +760,7 @@
       "badge": "边缘 + 云端",
       "titleLine1": "云 AI",
       "titleLine2": "相机平台",
-      "desc": "端到端智能相机堆栈将边缘推理与云编排相结合，以实现实时监控和可扩展部署。",
+      "desc": "相机在本地运行视觉模型，云平台统一管理设备配置、模型更新和实时画面。",
       "cta": "请求演示",
       "ready": "SDK 已准备好用于 CV18xx 平台。",
       "uiVersion": "UI 版本 1.0",
@@ -891,7 +890,7 @@
   },
   "products": {
     "ac001": {
-      "metaTitle": "AC-001-OS04A10 MIPI 摄像头模组 | 4MP 低照度、HDR 与 NIR | AIMORELOGY",
+      "metaTitle": "AC-001-OS04A10 MIPI 摄像头模组 | 4MP 低照度、HDR 与 NIR | Coremorelogy",
       "metaDescription": "AC-001-OS04A10 是一款基于 OmniVision OS04A10 的 4MP MIPI 摄像头模组，具备 2.9 μm 像素、1/1.79 英寸光学尺寸、F1.0 镜头、HDR RAW 与近红外增强能力，适用于低照度、FPV、无人机与工业视觉。",
       "seoKeywords": "AC-001-OS04A10, MIPI 摄像头模组, 4MP 摄像头模组, FPV 摄像头模组, 低照度 FPV 摄像头, 无人机摄像头模组, 低照度摄像头模组, HDR 摄像头模组, NIR 摄像头模组, 工业视觉摄像头模组, 嵌入式视觉摄像头模组, 安防摄像头模组, 机器人视觉模组, OS04A10 摄像头模组",
       "hero": {
@@ -1145,11 +1144,11 @@
       },
       "cta": {
         "title": "需要 4MP 低照度 MIPI 摄像头模组？",
-        "subtitle": "欢迎联系 AIMORELOGY 获取规格书、评估支持与面向安防、机器人、无人机和工业视觉项目的集成建议。"
+        "subtitle": "欢迎联系 Coremorelogy 获取规格书、评估支持与面向安防、机器人、无人机和工业视觉项目的集成建议。"
       }
     },
     "common": {
-      "metaTitle": "{{name}} {{tagline}} | AIMORELOGY",
+      "metaTitle": "{{name}} {{tagline}} | Coremorelogy",
       "notFound": "404",
       "returnHome": "返回主页",
       "requestQuote": "请求报价",
@@ -1194,7 +1193,7 @@
         "ctaButton": "获取技术资料"
       },
       "bm1688": {
-        "metaTitle": "SOPHGO BM1688 边缘 TPU SoC（无人机/FPV 视觉）- 16 TOPS、8 核、8K | AIMORELOGY",
+        "metaTitle": "SOPHGO BM1688 边缘 TPU SoC（无人机/FPV 视觉）- 16 TOPS、8 核、8K | Coremorelogy",
         "metaDescription": "SOPHGO BM1688 边缘 TPU SoC 采用 8 核 ARM 与 16 TOPS（INT8/32 TOPS INT4）算力，支持 8K 成像与多路 ISP，适用于无人机/FPV 视觉、吊舱跟踪、AI NVR、机器人与边缘服务器。 Datasheet",
         "tagline": "智能边缘 16T 计算平台",
         "description": "高集成度边缘 TPU 处理器，提供 16 TOPS INT8 算力与八核架构。",
@@ -1391,7 +1390,7 @@
         ]
       },
       "cv186": {
-        "metaTitle": "SOPHGO CV186x（CV186AH）视觉 AI SoC（无人机/FPV/吊舱）- 7.2 TOPS、DPU、8MP | AIMORELOGY",
+        "metaTitle": "SOPHGO CV186x（CV186AH）视觉 AI SoC（无人机/FPV/吊舱）- 7.2 TOPS、DPU、8MP | Coremorelogy",
         "metaDescription": "SOPHGO CV186x/CV186AH 提供 7.2 TOPS AI 算力、双目深度 DPU 与 8MP@75fps 编码，适用于多镜头 IPC、无人机/FPV、吊舱视觉与机器人平台。 Datasheet",
         "tagline": "7.2T 终端级视觉 AI 处理器",
         "description": "具备 7.2 TOPS AI 算力和双目深度引擎的高性能视觉处理器。",
@@ -1563,7 +1562,7 @@
         ]
       },
       "cv184": {
-        "metaTitle": "SOPHGO CV184x 视觉 SoC（FPV/UAV）（CV1841C-P/CV1842C-P/CV1842H-P/CV1842HP/CV1843H-P）- ISP V4.0、智能编码 | AIMORELOGY",
+        "metaTitle": "SOPHGO CV184x 视觉 SoC（FPV/UAV）（CV1841C-P/CV1842C-P/CV1842H-P/CV1842HP/CV1843H-P）- ISP V4.0、智能编码 | Coremorelogy",
         "metaDescription": "SOPHGO CV184x 系列（CV1841C-P、CV1842C-P、CV1842H-P/CV1842HP、CV1843H-P）提供 1.5 TOPS TPU、ISP V4.0 与智能编码（H.265/H.264/MJPEG），面向 FPV/UAV 视觉、吊舱跟踪、智能摄像机与门禁。 Datasheet",
         "tagline": "1.5T 双核视觉 SoC，搭载 ISP V4.0 与智能编码",
         "description": "新一代边缘视觉 SoC，具备 ISP V4.0、智能编码与大模型 SDK 支持。",
@@ -1836,7 +1835,7 @@
         ]
       },
       "cv181": {
-        "metaTitle": "SOPHGO CV181x RISC-V 视觉 SoC（FPV/UAV）（CV1813H/CV1812H/CV1811H/CV1812C-P/CV1811C/CV1810C/CV1813H-A/CV1812H-A/CV1811H-A/CV1812C-PA/CV1811C-A）| AIMORELOGY",
+        "metaTitle": "SOPHGO CV181x RISC-V 视觉 SoC（FPV/UAV）（CV1813H/CV1812H/CV1811H/CV1812C-P/CV1811C/CV1810C/CV1813H-A/CV1812H-A/CV1811H-A/CV1812C-PA/CV1811C-A）| Coremorelogy",
         "metaDescription": "SOPHGO CV181x 系列（CV1813H、CV1812H、CV1811H、CV1812C-P、CV1811C、CV1810C、CV1813H-A、CV1812H-A、CV1811H-A、CV1812C-PA、CV1811C-A）提供 0.5~1.0 TOPS AI，适用于智能门铃、门禁、轻量 FPV/UAV 摄像头与低功耗 AIoT 设备。 Datasheet",
         "tagline": "面向轻量智能场景的 RISC-V 视觉 SoC",
         "description": "支持显示输出的高性能 RISC-V SoC，AI 算力最高 1.0 TOPS。",
@@ -2135,7 +2134,7 @@
         ]
       },
       "cv180": {
-        "metaTitle": "SOPHGO CV180x RISC-V 视觉 SoC（入门 FPV/UAV）（CV1801B/CV180ZB）- 0.2 TOPS | AIMORELOGY",
+        "metaTitle": "SOPHGO CV180x RISC-V 视觉 SoC（入门 FPV/UAV）（CV1801B/CV180ZB）- 0.2 TOPS | Coremorelogy",
         "metaDescription": "SOPHGO CV180x 系列（CV1801B、CV180ZB）是入门级 0.2 TOPS RISC-V 视觉 SoC，面向 FPV/UAV 入门相机、轻量 AIoT 与电池设备。 Datasheet",
         "tagline": "消费级轻量智能视觉 SoC",
         "description": "面向消费 IoT 与轻量智能应用的高性价比 RISC-V 视觉芯片。",
@@ -2364,12 +2363,14 @@
     },
     "espressif": {
       "esp32s3": {
-        "metaTitle": "Espressif ESP32-S3-WROOM-1 Wi-Fi/蓝牙 模组 | AIMORELOGY",
+        "metaTitle": "Espressif ESP32-S3-WROOM-1 Wi-Fi/蓝牙模组 | Coremorelogy",
+        "tagline": "支持 2.4 GHz Wi-Fi 和低功耗蓝牙 5 的微控制器模组",
+        "description": "基于 ESP32-S3 系列芯片，集成 AI 加速功能和丰富的外设接口，适合智能家居、语音交互及边缘设备开发。",
         "metaDescription": "ESP32-S3-WROOM-1 双核 Wi-Fi + Bluetooth LE 模组，支持 AI 加速，适用于智能家居、语音与边缘 AI 设备。 Datasheet"
       }
     },
     "sm9": {
-      "metaTitle": "SM9 计算模组 | 16路高清视频智能分析 | NVIDIA Jetson 引脚兼容 | AIMORELOGY",
+      "metaTitle": "SM9 计算模组 | 16路高清视频智能分析 | NVIDIA Jetson 引脚兼容 | Coremorelogy",
       "metaDescription": "SM9 计算模组采用 8 核 ARM CA53 架构，支持 16 路高清视频智能分析，并与 NVIDIA Jetson 模组引脚兼容。",
       "categoryLabel": "工业级 AI 计算模组",
       "heroTitleMain": "SM9",
@@ -2563,7 +2564,7 @@
       },
       "stm32f405": {
         "tagline": "面向高阶边缘控制的高性能基础",
-        "metaTitle": "STM32F405 高性能 Arm Cortex-M4 MCU | AIMORELOGY",
+        "metaTitle": "STM32F405 高性能 Arm Cortex-M4 MCU | Coremorelogy",
         "metaDescription": "STM32F405xx Arm Cortex-M4 MCU，集成 FPU、DSP，主频 168 MHz、1 MB Flash，并具备丰富连接能力，适用于实时控制应用。 Datasheet",
         "description": "高性能 Arm Cortex-M4 微控制器，主频最高 168 MHz，集成 FPU 与 DSP。",
         "longDescription": [
@@ -2816,7 +2817,7 @@
       },
       "stm32f722": {
         "tagline": "高性能 Cortex-M7，接口丰富",
-        "metaTitle": "STM32F722 高性能 Arm Cortex-M7 MCU | AIMORELOGY",
+        "metaTitle": "STM32F722 高性能 Arm Cortex-M7 MCU | Coremorelogy",
         "metaDescription": "STM32F722xx Arm Cortex-M7 MCU，单精度 FPU、DSP，216 MHz，512 KB Flash，双模式 QSPI。 Datasheet",
         "description": "高性能 Arm Cortex-M7 微控制器，主频最高 216 MHz，内置 L1 Cache。",
         "longDescription": [
@@ -3047,7 +3048,7 @@
       },
       "stm32f767": {
         "tagline": "旗舰级 Cortex-M7，增强图形与以太网",
-        "metaTitle": "STM32F767 高端 Arm Cortex-M7 MCU | AIMORELOGY",
+        "metaTitle": "STM32F767 高端 Arm Cortex-M7 MCU | Coremorelogy",
         "metaDescription": "STM32F767xx 高端 Arm Cortex-M7 MCU，双精度 FPU，最高 2 MB Flash，512 KB SRAM，以太网与 Chrom-ART 图形。 Datasheet",
         "description": "高端 Arm Cortex-M7 微控制器，集成双精度 FPU 与全面连接能力。",
         "longDescription": [

@@ -1,10 +1,11 @@
+import { TopicHero } from '../components/TopicHero';
 import React from 'react';
 import Seo from '../components/Seo';
 import { useTranslation } from 'react-i18next';
 import { useLang, withLang } from '../i18n-routing';
 import { RoutePath } from '../types';
 import { Link } from 'react-router-dom';
-import { CheckCircle, Zap, Shield, Eye, Layers, DollarSign, Settings, Aperture, Activity, Cpu } from 'lucide-react';
+import { CheckCircle, Zap, Shield, Eye, Layers, DollarSign, Settings, Aperture, Cpu } from 'lucide-react';
 
 const SolutionDetail_CameraCustomization: React.FC = () => {
   const { t } = useTranslation();
@@ -43,42 +44,20 @@ const SolutionDetail_CameraCustomization: React.FC = () => {
   ];
 
   return (
-    <div className="bg-white">
-      <Seo 
+    <div className="cm-content bg-white">
+      <Seo
         title={t('solution.cameraCustomization.metaTitle')}
         description={t('solution.cameraCustomization.metaDescription')}
         keywords={t('solution.cameraCustomization.seoKeywords')}
       />
 
-      {/* Hero Section */}
-      <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden bg-gray-900">
-        <div 
-          className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: 'url(/Cam/Cam_post.webp)' }}
-        >
-          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent"></div>
-        </div>
-        
-        <div className="container mx-auto px-6 relative z-10">
-          <div className={`max-w-3xl animate-fadeIn ${isAr ? 'text-right ml-auto' : ''}`}>
-            <span className="text-[#a094e3] font-bold uppercase tracking-widest text-xs md:text-sm mb-4 block">
-              {t('solution.cameraCustomization.heroCategory')}
-            </span>
-            <h1 className="text-2xl md:text-6xl font-black text-white mb-6 leading-tight uppercase">
-              {t('solution.cameraCustomization.title')}
-            </h1>
-            <p className="text-base md:text-xl text-gray-200 mb-8 max-w-2xl font-light">
-              {t('solution.cameraCustomization.subtitle')}
-            </p>
-            <Link 
-              to={withLang(lang, RoutePath.CONTACT)}
-              className="inline-block bg-[#4f4398] text-white hover:bg-[#3e3479] px-6 py-3 md:px-8 md:py-4 font-bold text-xs md:text-sm uppercase tracking-wide transition-colors"
-            >
-              {t('common.contactSales')}
-            </Link>
-          </div>
-        </div>
-      </section>
+      <TopicHero
+        label={t('solution.cameraCustomization.heroCategory')}
+        title={t('solution.cameraCustomization.title')}
+        description={t('solution.cameraCustomization.subtitle')}
+        action={t('common.contactSales')}
+        image="/Cam/Cam_post.webp"
+      />
 
       {/* Introduction Philosophy */}
       <section className="py-12 md:py-24 bg-white">
@@ -191,7 +170,7 @@ const SolutionDetail_CameraCustomization: React.FC = () => {
              <h2 className="text-2xl md:text-3xl font-black text-white uppercase">{t('solution.cameraCustomization.features.title')}</h2>
              <p className="text-gray-400 mt-4 max-w-2xl mx-auto text-sm md:text-base">{t('solution.cameraCustomization.features.subtitle')}</p>
            </div>
-           
+
            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {features.map((feature, idx) => (
                 <div key={idx} className="bg-[#252525] p-8 border-t-4 border-[#4f4398] hover:bg-[#303030] transition-colors">
@@ -237,7 +216,7 @@ const SolutionDetail_CameraCustomization: React.FC = () => {
            <p className="text-base md:text-xl text-white/80 mb-10 max-w-2xl mx-auto">
              {t('solution.cameraCustomization.cta.subtitle')}
            </p>
-           <Link 
+           <Link
              to={withLang(lang, RoutePath.CONTACT)}
              className="inline-block bg-white text-[#4f4398] px-8 py-3 md:px-10 md:py-4 font-bold text-xs md:text-sm uppercase hover:bg-gray-100 transition-colors shadow-lg"
            >

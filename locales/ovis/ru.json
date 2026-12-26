@@ -251,9 +251,5 @@
       "title": "Автономно или с Raspberry Pi",
       "text": "Интеграция с одноплатными компьютерами, SDK, документация и инструменты разработки."
     }
-  },
-  "kickstarter": {
-    "available": "Now available on Kickstarter",
-    "action": "Открыть Kickstarter"
   }
 }

@@ -1,0 +1,109 @@
+{
+  "intro": "F4A 将实时飞控、2 TOPS 神经网络处理器、硬件 ISP 与 OSD 集成在一块板上，支持 1080p60 图像采集与机载 AI 推理。",
+  "architecture": "AI 与飞控核心硬件隔离",
+  "compute": "Linux 核心负责图像处理、模型推理和视频编码。独立的 RISC-V 实时核心运行 Betaflight 或 PX4，读取传感器数据并管理接收机和电调。两个核心通过共享内存每秒交换 100–200 次数据，支持微秒级同步。",
+  "sdk": "开源 SDK",
+  "imaging": "星光夜视与双路视频输出",
+  "night": "星光级可见光相机通过 MIPI CSI 直连片上 ISP，支持 1080p60 采集。自动曝光、白平衡、时空降噪和宽动态处理保留暗部细节。AI 推理与图传共享处理后的画面，RTSP 数字视频与 CVBS 模拟视频可同步输出。",
+  "sample": "低照度环境下的机载画面，含 OSD 信息",
+  "nav": {
+    "guidance": "视觉制导",
+    "ai-isp": "AI-ISP",
+    "fusion": "双光融合",
+    "architecture": "硬件架构",
+    "sdk": "开源 SDK",
+    "specs": "技术规格"
+  },
+  "guidance": {
+    "heading": "60 FPS 机载视觉跟踪",
+    "ground": "对地制导",
+    "groundText": "航拍林道时，F4A 可识别行驶中的车辆，持续跟踪其在画面中的位置。YOLOv8n 识别和 FEARTrack、NanoTrack 跟踪均可达到 60 FPS。",
+    "groundAlt": "航拍林间小路，红框标出正在行驶的车辆",
+    "air": "对空制导",
+    "airText": "拍摄竞速飞行时，相机以 1080p60 采集画面，AI 核心实时识别并跟踪竞速机。开发者可根据机型和拍摄环境自定义识别模型。",
+    "airAlt": "两架竞速机在空中飞行的轨迹与跟拍示意",
+    "note": "场景与跟踪框仅作功能示意。识别和跟踪帧率分别测得，实际表现随相机、环境、模型和系统配置而变化。"
+  },
+  "isp": {
+    "heading": "AI-ISP 智能降噪",
+    "description": "在弱光下，AI-BNR 可减少暗部的彩色噪点，让树丛边缘和小路的轮廓更清晰。",
+    "slider": "左右拖动分隔线，对比降噪前后的画面",
+    "before": "基础 ISP",
+    "ratio": "基础 ISP {{before}}%，AI-BNR {{after}}%",
+    "source": "画面取自 OVIS 低照度降噪演示的同一帧，仅用于说明处理效果。"
+  },
+  "fusion": {
+    "heading": "双光融合",
+    "description": "通过画中画同时查看可见光与红外图像。接入兼容的 USB 红外模组后，红外视频可按 640 × 512 分辨率、50 FPS 帧率独立推流，并支持 AI 检测与跟踪。",
+    "examples": "开源实验示例涵盖图像对齐、双光融合和镜头标定。",
+    "accessory": "红外模组需自备。F4A 不含红外模组，芯谋科技也不单独销售。",
+    "alt": "可见光建筑画面中叠加同一建筑的红外热成像",
+    "caption": "双光画中画示意，图片按版面裁切。"
+  },
+  "integration": "一块板，集成飞控与视觉",
+  "onboard": "F4A 板载 2 TOPS NPU、硬件 ISP 和 OSD，无需外接机载电脑、采集卡或独立 OSD 板。裸板重 20 g，典型功耗为 1–1.5 W。",
+  "tools": {
+    "models": {
+      "heading": "自定义视觉模型",
+      "text": "开放 AI 核心源码和算法模板，支持将 PyTorch 或 ONNX 模型量化后部署到板载 NPU。"
+    },
+    "telemetry": {
+      "heading": "跨核遥测",
+      "text": "通过开放的跨核接口，以 100–200 Hz 读取 IMU 数据和电机状态。"
+    },
+    "overlay": {
+      "heading": "自定义 OSD",
+      "text": "将模型输出和遥测数据绘制到自定义图层，由片上硬件与视频画面合成。"
+    }
+  },
+  "values": {
+    "processor": "Linux AI 核心 + 独立 RISC-V 实时飞控核心",
+    "flash": "256 MB SPI-NAND，支持 A/B 双分区升级",
+    "capture": "默认 1 路星光级 1080p60，最高支持 8 MP @ 30 FPS",
+    "infrared": "兼容 USB 红外模组，640 × 512 @ 50 FPS，模组需自备",
+    "overlay": "硬件 OSD 合成，支持自定义 AI 图层",
+    "sensors": "六轴 IMU（陀螺仪与加速度计）、气压计、电压及电流双路 ADC",
+    "esc": "DShot150 / DShot300 / DShot600，支持电调蜂鸣器",
+    "receiver": "CRSF / ELRS（全遥测）、iBUS",
+    "peripherals": "GPS、外置磁罗盘、SmartAudio / Tramp / VTX MSP"
+  },
+  "specs": "F4A 技术规格",
+  "groups": [
+    "计算与存储",
+    "视觉与视频",
+    "飞控与外设",
+    "尺寸与供电"
+  ],
+  "labels": {
+    "npu": "AI 算力",
+    "ram": "内存",
+    "flash": "闪存",
+    "models": "模型部署",
+    "detect": "视觉识别",
+    "track": "视觉跟踪",
+    "input": "相机接口",
+    "capture": "可见光采集",
+    "rtsp": "数字视频",
+    "cvbs": "模拟视频",
+    "overlay": "画面叠加",
+    "firmware": "飞控固件",
+    "gyro": "陀螺仪采样率",
+    "esc": "电调协议",
+    "ground": "地面站",
+    "usb": "扩展接口",
+    "base": "底板尺寸",
+    "core": "核心板尺寸",
+    "holes": "安装孔距",
+    "weight": "裸板重量",
+    "supply": "供电",
+    "power": "典型功耗",
+    "processor": "处理器架构",
+    "infrared": "红外热成像",
+    "sensors": "板载传感器",
+    "receiver": "接收机协议",
+    "peripherals": "外设支持"
+  },
+  "note": "识别与跟踪帧率分别测得，实际表现取决于模型、输入分辨率与运行配置。底板尺寸不含突出板框的连接器，孔距按安装孔中心测量。",
+  "scope": "仅限民用。",
+  "credits": "Betaflight 及其标志为 Betaflight LLC 的商标。Betaflight 和 PX4 标志仅用于说明固件兼容性，不代表项目方为 F4A 背书。"
+}

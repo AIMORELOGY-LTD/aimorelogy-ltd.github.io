@@ -1,3 +1,4 @@
+import { TopicHero } from '../components/TopicHero';
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRight, Target, Zap, Layers, RefreshCcw, Activity } from 'lucide-react';
@@ -15,7 +16,7 @@ const Technology_AITracking: React.FC = () => {
   }, []);
   const seoTitle = t('aiTracking.metaTitle');
   const seoDescription = t('aiTracking.metaDescription');
-  const seoKeywords = 'AIMORELOGY, 爱谋科技, AI Tracking, visual tracking, target tracking, Re-ID, gimbal tracking, FPV, UAV, drone, low latency';
+  const seoKeywords = 'Coremorelogy, 芯谋科技, AI Tracking, visual tracking, target tracking, Re-ID, gimbal tracking, FPV, UAV, drone, low latency';
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
@@ -24,7 +25,7 @@ const Technology_AITracking: React.FC = () => {
   };
 
   return (
-    <div className="bg-white text-gray-900 min-h-screen font-sans selection:bg-[#4f4398] selection:text-white">
+    <div className="cm-content bg-white text-gray-900 min-h-screen font-sans selection:bg-[#4f4398] selection:text-white">
       <Seo
         title={seoTitle}
         description={seoDescription}
@@ -33,58 +34,14 @@ const Technology_AITracking: React.FC = () => {
         type="article"
         jsonLd={jsonLd}
       />
-      
-      {/* 1. HERO SECTION */}
-      <section className="pt-16 pb-12 bg-gray-50 border-b border-gray-200">
-        <div className="container mx-auto px-6">
-           {/* Breadcrumbs */}
-           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gray-500 mb-8">
-              <Link to={withLang(lang, RoutePath.HOME)} className="hover:text-[#4f4398]">{t('common.home')}</Link>
-              <ChevronRight size={12} />
-              <span>{t('common.technology')}</span>
-              <ChevronRight size={12} />
-              <span className="text-[#4f4398]">{t('aiTracking.breadcrumb')}</span>
-           </div>
 
-           <div className="flex flex-col lg:flex-row gap-16 items-center">
-              <div className="lg:w-1/2">
-                  <div className="flex items-center gap-3 mb-4">
-                      <div className="bg-[#4f4398] text-white px-2 py-1 text-xs font-bold uppercase">{t('aiTracking.hero.kicker')}</div>
-                      <div className="text-gray-500 font-bold tracking-widest text-sm uppercase">{t('aiTracking.hero.badge')}</div>
-                  </div>
-                  
-                  <h1 className="text-4xl md:text-6xl font-black text-gray-900 tracking-tighter uppercase mb-6 leading-none">
-                    {t('aiTracking.hero.titleLine1')} <br/><span className="text-[#4f4398]">{t('aiTracking.hero.titleLine2')}</span>
-                  </h1>
-                  
-                  <h2 className="text-xl text-gray-700 font-bold mb-6 leading-tight">
-                    {t('aiTracking.hero.subtitle')}
-                  </h2>
-                  
-                  <p className="text-gray-600 text-lg mb-8 max-w-xl leading-relaxed">
-                     {t('aiTracking.hero.desc')}
-                  </p>
-
-                  <div className="flex flex-wrap gap-4">
-                    <Link to={withLang(lang, RoutePath.CONTACT)} className="bg-[#4f4398] text-white px-8 py-3 font-bold text-sm uppercase hover:bg-[#3e3479] transition-all flex items-center gap-2 shadow-sm">
-                        {t('aiTracking.hero.cta')}
-                    </Link>
-                  </div>
-              </div>
-              
-              {/* Visual Representation */}
-              <div className="lg:w-1/2 flex justify-center">
-                   <div className="relative w-full aspect-video bg-gray-900 rounded-sm overflow-hidden border border-gray-200 shadow-2xl">
-                       <img 
-                         src="/AI-TRACKING/TRACK-AI.webp" 
-                         alt={t('aiTracking.hero.imageAlt')}
-                         className="w-full h-full object-cover"
-                       />
-                   </div>
-              </div>
-           </div>
-        </div>
-      </section>
+      <TopicHero
+        label={t('aiTracking.hero.kicker')}
+        title={t('header.menu.solutionsAiTracking')}
+        description={t('aiTracking.hero.subtitle') + ' ' + t('aiTracking.hero.desc')}
+        action={t('aiTracking.hero.cta')}
+        image="/AI-TRACKING/TRACK-AI.webp"
+      />
 
       {/* 2. PERFORMANCE METRICS */}
       <section className="py-20 bg-white">

@@ -251,9 +251,5 @@
       "title": "独立运行与树莓派接入",
       "text": "支持单板计算机集成，提供 SDK、技术文档与开发工具入口。"
     }
-  },
-  "kickstarter": {
-    "available": "Now available on Kickstarter",
-    "action": "前往 Kickstarter"
   }
 }

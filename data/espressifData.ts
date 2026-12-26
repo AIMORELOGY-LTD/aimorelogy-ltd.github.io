@@ -7,7 +7,7 @@ export const ESPRESSIF_CHIPS: Record<string, ChipData> = {
     name: 'ESP32-S3-WROOM-1',
     series: 'WROOM',
     tagline: '2.4 GHz Wi-Fi & Bluetooth 5 (LE) Module',
-    metaTitle: 'Espressif ESP32-S3-WROOM-1 Wi-Fi & Bluetooth Module for AIoT | AIMORELOGY',
+    metaTitle: 'Espressif ESP32-S3-WROOM-1 Wi-Fi & Bluetooth Module for AIoT | Coremorelogy',
     metaDescription: 'ESP32-S3-WROOM-1 is a dual-core Wi-Fi + Bluetooth LE module with AI acceleration for smart home, voice, and edge AI devices. Datasheet',
     description: 'A powerful, generic Wi-Fi + Bluetooth LE MCU module built around the ESP32-S3 series of SoCs, featuring AI acceleration and rich peripherals.',
     longDescription: [

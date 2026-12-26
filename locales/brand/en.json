@@ -1,0 +1,90 @@
+{
+  "title": "Coremorelogy | Edge AI boards and vision modules",
+  "intro": "Explore Coremorelogy hardware including the F4A AI vision flight controller, OVIS edge AI camera, SM9 compute module and AC-001 low-light camera.",
+  "explore": "Explore products",
+  "docs": "Documentation",
+  "developers": "Developers",
+  "about": "About",
+  "contact": "Contact us",
+  "menu": "Menu",
+  "close": "Close",
+  "all": "All products",
+  "find": "Search products, interfaces or resources",
+  "none": "No matches. Try OVIS, SM9 or SDK.",
+  "views": {
+    "board": "3D view",
+    "front": "Front",
+    "back": "Back",
+    "layers": "Exploded view",
+    "module": "Camera",
+    "core": "Core board",
+    "assembly": "Assembly",
+    "connector": "Edge connector",
+    "camera": "Camera",
+    "lens": "Lens and sensor"
+  },
+  "zoom": "Enlarge image",
+  "gallery": "{{model}} views",
+  "ecosystem": "Architectures & ecosystem",
+  "ovis": "Edge AI camera module",
+  "sm9": "AI compute module",
+  "ac001": "Low-light camera module",
+  "uses": {
+    "f4a": "Combine onboard vision and flight control for aerial imaging projects.",
+    "ovis": "Capture images and run vision models directly on the camera.",
+    "sm9": "Decode multiple video streams and run inference at the edge.",
+    "ac001": "Capture details in low light and near infrared with a wide-aperture lens."
+  },
+  "look": "OVIS in action",
+  "films": [
+    "Vehicle tracking",
+    "People & vehicles",
+    "Low light"
+  ],
+  "hdk": "Use the open hardware development kit to design an expansion board and stack it with the sensor and core boards.",
+  "hardware": "Boards & interfaces",
+  "start": "Developer resources",
+  "links": [
+    "Wiring, setup and development guides",
+    "Get the source for the OVIS SDK",
+    "Discover devices and configure models",
+    "Discuss projects with other developers"
+  ],
+  "help": "Find the right board for your project",
+  "up": "Back to top",
+  "custom": "Custom hardware",
+  "profile": "Coremorelogy builds integrated flight controllers, camera modules, compute modules and development tools for embedded systems and edge vision.",
+  "blog": "Blog",
+  "team": "Company & support",
+  "range": "Flight control, imaging and computing",
+  "guideLink": "View specs",
+  "expanded": "Three-board kit",
+  "search": "Search",
+  "download": "Download brief",
+  "tec": "Components",
+  "case": "Demos",
+  "discover": "Explore {{model}}",
+  "specLabels": {
+    "f4a": [
+      "NPU performance",
+      "Detection",
+      "Board weight"
+    ],
+    "ovis": [
+      "INT8 compute",
+      "Capture",
+      "Open hardware"
+    ],
+    "sm9": [
+      "AI compute",
+      "Processor",
+      "Max memory"
+    ],
+    "ac001": [
+      "Resolution",
+      "Aperture",
+      "Image sensor"
+    ]
+  },
+  "f4a": "All-in-one AI vision flight controller"
+}

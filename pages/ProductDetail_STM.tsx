@@ -1,28 +1,10 @@
+import { TopicHero } from '../components/TopicHero';
 
 import React, { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { 
-  CheckCircle, 
-  ArrowRight, 
-  Cpu, 
-  Zap,
-  Activity,
-  ShieldCheck,
-  Maximize2,
-  Box,
-  Settings,
-  BarChart3,
-  Aperture,
-  Code,
-  Globe,
-  Database,
-  Smartphone,
-  Check,
-  HelpCircle,
-  ChevronRight
-} from 'lucide-react';
+import { Zap } from 'lucide-react';
 import { STM32_CHIPS } from '../data/stData';
-import { ChipData, ChipDetailSection } from '../data/sophgoData';
+import { ChipDetailSection } from '../data/sophgoData';
 import { RoutePath } from '../types';
 import { useLang, withLang } from '../i18n-routing';
 import { useTranslation } from 'react-i18next';
@@ -54,8 +36,8 @@ const expandHyphenVariants = (variants: string[]) => {
 const buildMcuKeywords = (displayName: string, variants: string[], core: string) => {
   const expandedVariants = expandHyphenVariants(variants);
   return [
-    'AIMORELOGY',
-    '爱谋科技',
+    'Coremorelogy',
+    '芯谋科技',
     'STMicroelectronics',
     'STM32',
     displayName,
@@ -79,13 +61,6 @@ const ProductDetail_STM: React.FC = () => {
     const cleanId = modelId.toLowerCase().replace(/\/+$/, '');
     return STM32_CHIPS[cleanId] || null;
   }, [modelId]);
-
-  const scrollToFooter = () => {
-    const footer = document.getElementById('footer');
-    if (footer) {
-      footer.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -138,7 +113,7 @@ const ProductDetail_STM: React.FC = () => {
 
   const displayName = localizedProduct?.name || '';
   const coreLabel = localizedProduct ? (STM_CORE_LABELS[localizedProduct.id] || 'ARM Cortex-M') : 'ARM Cortex-M';
-  
+
   const archDiagramMap: Record<string, string> = {
     'stm32f405': '/STM/en.bd-stm32f405xx.avif',
     'stm32f722': '/STM/en.bd_stm32f722xe_512k.avif',
@@ -163,7 +138,7 @@ const ProductDetail_STM: React.FC = () => {
   }
 
   return (
-    <div className="bg-white text-gray-900 min-h-screen font-sans selection:bg-[#4f4398] selection:text-white overflow-x-hidden">
+    <div className="cm-content bg-white text-gray-900 min-h-screen font-sans selection:bg-[#4f4398] selection:text-white overflow-x-hidden">
       {seo && (
         <Seo
           title={seo.metaTitle}
@@ -213,43 +188,14 @@ const ProductDetail_STM: React.FC = () => {
       `}</style>
 
       <div className={`stm-detail bg-white text-gray-900 ${isRu ? 'lang-ru' : ''}`} lang={lang}>
-        
-        {/* 1. HERO SECTION */}
-        <section className="relative min-h-[70vh] flex items-center pt-24 overflow-hidden bg-white">
-          <div className="absolute inset-0 z-0">
-            <img 
-              src="/STM/3.webp" 
-              className="w-full h-full object-cover opacity-70"
-              alt="STM32 banner"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-white via-white/70 to-transparent"></div>
-          </div>
-          
-          <div className="container mx-auto px-6 relative z-10">
-            <div className="max-w-4xl">
-              <div className="flex flex-wrap items-center gap-3 mb-8">
-                <div className="bg-[#4f4398] text-white px-4 py-1.5 text-[10px] font-black uppercase tracking-[0.2em]">STMICROELECTRONICS</div>
-                <div className="text-gray-500 font-bold uppercase text-[10px] tracking-[0.2em]">
-                  {t('products.stm32.ui.heroLabel', { defaultValue: 'High Performance ARM Cortex-M' })}
-                </div>
-              </div>
-              <h1 className="text-7xl md:text-9xl font-black uppercase mb-8 tracking-tighter text-gray-900 leading-[0.85] break-words">
-                {displayName}
-              </h1>
-              <h2 className="text-2xl md:text-4xl font-bold text-[#4f4398] mb-10 leading-tight tracking-tight max-w-3xl">
-                {localizedProduct.tagline}
-              </h2>
-              <div className="flex flex-wrap gap-6">
-                <button 
-                  onClick={scrollToFooter}
-                  className="bg-[#4f4398] text-white px-8 sm:px-12 py-5 font-black uppercase tracking-[0.15em] sm:tracking-widest hover:bg-[#3e3479] transition-all flex flex-wrap items-center gap-3 shadow-2xl text-center"
-                >
-                  {t('products.stm32.ui.getDocs', { defaultValue: 'Get Technical Docs' })} <ArrowRight size={20} />
-                </button>
-              </div>
-            </div>
-          </div>
-        </section>
+
+        <TopicHero
+          label="STMicroelectronics"
+          title={displayName}
+          description={localizedProduct.tagline}
+          action={t('products.stm32.ui.getDocs')}
+          image="/STM/3.webp"
+        />
 
         {/* 2. OVERVIEW & QUICK FEATURES */}
         <section className="py-24 bg-white border-b border-gray-100">
@@ -292,9 +238,9 @@ const ProductDetail_STM: React.FC = () => {
                   <div className="w-20 h-2 bg-[#4f4398]"></div>
                 </div>
                 {currentArchDiagram ? (
-                  <img 
-                    src={currentArchDiagram} 
-                    alt={`${displayName} Architecture Diagram`} 
+                  <img
+                    src={currentArchDiagram}
+                    alt={`${displayName} Architecture Diagram`}
                     className="w-full h-auto bg-white p-8 rounded-sm shadow-sm"
                   />
                 ) : (
@@ -364,8 +310,8 @@ const ProductDetail_STM: React.FC = () => {
                           <span className="text-3xl font-black text-[#4f4398]">{stat.value}</span>
                         </div>
                         <div className="h-1 w-full bg-white/10">
-                          <div 
-                            className="h-full bg-[#4f4398]" 
+                          <div
+                            className="h-full bg-[#4f4398]"
                             style={{ width: idx < 2 ? '100%' : '60%' }}
                           ></div>
                         </div>
@@ -393,7 +339,7 @@ const ProductDetail_STM: React.FC = () => {
                   {sectionMap['analog-timers'].description}
                 </p>
               </div>
-              
+
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-16">
                 {sectionMap['analog-timers'].bullets?.map((bullet, idx) => {
                   const [title, desc] = bullet.split(':');
@@ -459,9 +405,9 @@ const ProductDetail_STM: React.FC = () => {
               {localizedProduct.applications.map((app, idx) => (
                 <div key={idx} className="flex flex-col">
                   <div className="aspect-[4/5] overflow-hidden mb-6 border border-gray-100">
-                    <img 
-                      src={app.image} 
-                      alt={app.title} 
+                    <img
+                      src={app.image}
+                      alt={app.title}
                       className="w-full h-full object-cover"
                     />
                   </div>
@@ -522,12 +468,7 @@ const ProductDetail_STM: React.FC = () => {
               {t('products.stm32.ui.ctaPrefix', { defaultValue: 'Build with' })}{' '}
               <span className="text-[#4f4398]">{displayName}</span>
             </h2>
-            <button
-              onClick={scrollToFooter}
-              className="inline-block bg-white text-gray-900 px-8 sm:px-16 py-6 font-black uppercase tracking-[0.15em] sm:tracking-[0.3em] hover:bg-[#4f4398] hover:text-white transition-all text-sm shadow-2xl text-center"
-            >
-              {t('products.stm32.ui.getDocs', { defaultValue: 'Get Technical Docs' })}
-            </button>
+            <Link to={withLang(lang, RoutePath.CONTACT)} className="cm-pill mx-auto">{t('products.stm32.ui.getDocs', { defaultValue: 'Get Technical Docs' })}</Link>
           </div>
         </section>
 

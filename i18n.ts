@@ -8,18 +8,29 @@ import ovisEn from './locales/ovis/en.json';
 import ovisZh from './locales/ovis/zh.json';
 import ovisRu from './locales/ovis/ru.json';
 import ovisAr from './locales/ovis/ar.json';
+import brandZh from './locales/brand/zh.json';
+import brandEn from './locales/brand/en.json';
+import brandRu from './locales/brand/ru.json';
+import brandAr from './locales/brand/ar.json';
+
+import f4aZh from './locales/f4a/zh.json';
+import f4aEn from './locales/f4a/en.json';
+import f4aRu from './locales/f4a/ru.json';
+import f4aAr from './locales/f4a/ar.json';
 
 const resources = {
-  en: { translation: { ...en, ovis: ovisEn } },
-  zh: { translation: { ...zh, ovis: ovisZh } },
-  ru: { translation: { ...ru, ovis: ovisRu } },
-  ar: { translation: { ...ar, ovis: ovisAr } },
+  en: { translation: { ...en, ovis: ovisEn, brand: brandEn, f4a: f4aEn } },
+  zh: { translation: { ...zh, ovis: ovisZh, brand: brandZh, f4a: f4aZh } },
+  ru: { translation: { ...ru, ovis: ovisRu, brand: brandRu, f4a: f4aRu } },
+  ar: { translation: { ...ar, ovis: ovisAr, brand: brandAr, f4a: f4aAr } },
 };
 
 const getInitialLang = () => {
   if (typeof window === 'undefined') {
     return 'en';
   }
+  const pathLang = window.location.pathname.split('/')[1];
+  if (Object.prototype.hasOwnProperty.call(resources, pathLang)) return pathLang;
   const stored = window.localStorage.getItem('lang');
   if (stored === 'en' || stored === 'zh' || stored === 'ru' || stored === 'ar') {
     return stored;

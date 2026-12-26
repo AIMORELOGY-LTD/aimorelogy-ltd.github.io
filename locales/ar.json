@@ -86,7 +86,7 @@
     },
     "links": {
       "company": "نبذة عن الشركة",
-      "contact": "اتصل بـ AIMORELOGY",
+      "contact": "اتصل بـ Coremorelogy",
       "careers": "الوظائف",
       "community": "المجتمع"
     },
@@ -109,16 +109,16 @@
       }
     },
     "legal": {
-      "copyright": "© AIMORELOGY Limited",
+      "copyright": "© Shenzhen Coremorelogy Co., Ltd.",
       "terms": "شروط الاستخدام",
       "cookies": "ملفات تعريف الارتباط",
       "privacy": "الخصوصية"
     },
-    "disclaimer": "قد تتطلب تقنيات AIMORELOGY أجهزة أو برامج أو خدمات مفعلة. تختلف النتائج والأداء وفقًا للاستخدام والتكوين والعوامل الأخرى."
+    "disclaimer": "قد تتطلب تقنيات Coremorelogy أجهزة أو برامج أو خدمات مفعلة. تختلف النتائج والأداء وفقًا للاستخدام والتكوين والعوامل الأخرى."
   },
   "home": {
-    "metaTitle": "AIMORELOGY | تحكم طيران FPV/UAV ورؤية طرفية ذكية",
-    "metaDescription": "تطوّر AIMORELOGY وحدات تحكم الطيران للطائرات بدون طيار، ووحدات الرؤية الطرفية، وخوارزميات التتبع، وحلول DShot التكيفية مع خدمات تكامل وتخصيص احترافية.",
+    "metaTitle": "Coremorelogy | تحكم طيران FPV/UAV ورؤية طرفية ذكية",
+    "metaDescription": "تطوّر Coremorelogy وحدات تحكم الطيران للطائرات بدون طيار، ووحدات الرؤية الطرفية، وخوارزميات التتبع، وحلول DShot التكيفية مع خدمات تكامل وتخصيص احترافية.",
     "hero": {
       "slides": {
         "0": {
@@ -212,22 +212,22 @@
     "partners": "الشركاء الاستراتيجيون"
   },
   "blog": {
-    "metaTitle": "Blog | AIMORELOGY",
-    "metaDescription": "Insights on FPV/UAV flight control, edge AI vision, and autonomous systems from AIMORELOGY.",
+    "metaTitle": "Blog | Coremorelogy",
+    "metaDescription": "Insights on FPV/UAV flight control, edge AI vision, and autonomous systems from Coremorelogy.",
     "kicker": "Nexus Blog",
     "titleLine1": "Technology",
     "titleLine2": "Insights",
     "subtitle": "Deep dives into AI, graphics, and the future of computing.",
     "loadMore": "Load More Stories",
-    "readStory": "Read Story"
+    "readStory": "اقرأ المقال"
   },
   "careers": {
-    "metaTitle": "Careers | AIMORELOGY",
-    "metaDescription": "Join AIMORELOGY to build FPV/UAV flight control, edge AI vision, and autonomous drone technology.",
+    "metaTitle": "Careers | Coremorelogy",
+    "metaDescription": "Join Coremorelogy to build FPV/UAV flight control, edge AI vision, and autonomous drone technology.",
     "hero": {
       "kicker": "Join Our Team",
       "titleLine1": "Careers at",
-      "titleLine2": "AIMORELOGY",
+      "titleLine2": "Coremorelogy",
       "subtitle": "Build the future of autonomous flight and edge intelligence with us."
     },
     "openPositions": "Open Positions",
@@ -307,41 +307,34 @@
     "ctaLink": "Contact Us for General Inquiry"
   },
   "contact": {
-    "metaTitle": "Contact | AIMORELOGY",
-    "metaDescription": "Contact AIMORELOGY for FPV/UAV flight control, edge AI vision, and system integration services.",
-    "title": "Contact Us",
-    "subtitle": "Have questions about our enterprise solutions? Reach out to our dedicated team via phone, WeChat, WhatsApp, or email.",
-    "salesSupport": "Sales & Support",
-    "channels": "Mobile / WeChat / WhatsApp",
-    "corporateEmail": "Corporate Email",
+    "metaTitle": "اتصل بنا | Coremorelogy",
+    "metaDescription": "تواصل مع فريق Coremorelogy لاختيار الأجهزة وتطوير وحدات الكاميرا.",
+    "title": "اتصل بنا",
+    "subtitle": "لاختيار الأجهزة أو طلب عرض سعر أو الحصول على دعم فني، تواصل مع فريقنا أو أرسل تفاصيل مشروعك.",
+    "salesSupport": "المبيعات والدعم",
+    "channels": "الهاتف / WeChat / WhatsApp",
+    "corporateEmail": "البريد الإلكتروني",
     "locations": {
       "shenzhen": {
-        "title": "HQ (Shenzhen)",
+        "title": "المقر الرئيسي في شنتشن",
         "company": "Shenzhen Coremorelogy Co., Ltd.",
         "address": "Room 603-12, Zone A, Building T2, Langjun Square, Bao'an, Shenzhen"
-      },
-      "hk": {
-        "title": "Hong Kong",
-        "company": "AIMORELOGY LIMITED",
-        "addressLine1": "Room H2 4/F, Century Industrial Centre,",
-        "addressLine2": "33-35 Au Pui Wan Street Fotan,",
-        "addressLine3": "Sha Tin, Hong Kong"
       }
     },
     "form": {
-      "title": "Send us a message",
-      "firstName": "First Name",
-      "lastName": "Last Name",
-      "email": "Email Address",
-      "phone": "Phone (Optional)",
-      "message": "Message",
-      "send": "Send Message",
-      "sending": "Sending...",
-      "success": "Message sent. We'll reply soon.",
-      "error": "Failed to send. Please try again.",
-      "invalidEmail": "Please enter a valid email.",
-      "required": "Please fill in all required fields.",
-      "missingEndpoint": "Form service is not configured."
+      "title": "أرسل لنا رسالة",
+      "firstName": "الاسم الأول",
+      "lastName": "اسم العائلة",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف (اختياري)",
+      "message": "تفاصيل المشروع",
+      "send": "إرسال",
+      "sending": "جارٍ الإرسال…",
+      "success": "تم إرسال رسالتك. سنرد عليك قريبًا.",
+      "error": "تعذّر الإرسال. حاول مرة أخرى.",
+      "invalidEmail": "أدخل بريدًا إلكترونيًا صالحًا.",
+      "required": "يرجى ملء الحقول المطلوبة.",
+      "missingEndpoint": "الخدمة غير متوفرة. يرجى التواصل عبر البريد الإلكتروني."
     }
   },
   "about": {
@@ -432,7 +425,7 @@
     }
   },
   "aiTracking": {
-    "metaTitle": "Self-Developed AI Tracking | AIMORELOGY",
+    "metaTitle": "Self-Developed AI Tracking | Coremorelogy",
     "metaDescription": "Low-latency visual tracking for FPV/UAV missions, gimbal stabilization, and autonomous target following.",
     "breadcrumb": "AI Tracking Algorithm",
     "hero": {
@@ -510,7 +503,7 @@
     }
   },
   "dshot": {
-    "metaTitle": "Adaptive DShot Control Protocol | AIMORELOGY",
+    "metaTitle": "Adaptive DShot Control Protocol | Coremorelogy",
     "metaDescription": "Adaptive DShot control protocol for FPV/UAV ESCs with stable bidirectional motor control and DMA-free implementation.",
     "breadcrumb": "Adaptive DShot",
     "hero": {
@@ -530,7 +523,7 @@
     },
     "core": {
       "title": "Core Innovations",
-      "subtitle": "AIMORELOGY Adaptive DShot brings professional-grade ESC control to any chip platform without special hardware.",
+      "subtitle": "Coremorelogy Adaptive DShot brings professional-grade ESC control to any chip platform without special hardware.",
       "cards": {
         "0": {
           "title": "Universal Portability",
@@ -623,7 +616,7 @@
     "discuss": "Discuss Your Project",
     "download": "Download Brochure",
     "cameraCustomization": {
-      "metaTitle": "تطوير وحدات كاميرا مخصصة | MIPI CSI-2 والرؤية الصناعية والإضاءة المنخفضة | AIMORELOGY",
+      "metaTitle": "تطوير وحدات كاميرا مخصصة | MIPI CSI-2 والرؤية الصناعية والإضاءة المنخفضة | Coremorelogy",
       "metaDescription": "تطوير وحدات كاميرا مخصصة لمشاريع UAV وFPV والروبوتات والأمن والرؤية الصناعية، مع وحدات MIPI CSI-2 ووحدات FPV camera module ودعم low-light وHDR ومواءمة العدسات والاستعداد للإنتاج.",
       "seoKeywords": "تطوير وحدات الكاميرا, وحدة كاميرا مخصصة, وحدة كاميرا MIPI, وحدة كاميرا MIPI CSI-2, FPV camera module, low-light FPV camera, drone camera module, كاميرا للضوء المنخفض, وحدة HDR, كاميرا للرؤية الصناعية, وحدة رؤية للروبوتات, كاميرا للطائرات بدون طيار, custom vision module",
       "heroCategory": "تطوير وحدات كاميرا مخصصة",
@@ -713,7 +706,7 @@
     }
   },
   "solutionDemo": {
-    "metaTitle": "Autonomous Inspection | AIMORELOGY",
+    "metaTitle": "Autonomous Inspection | Coremorelogy",
     "metaDescription": "Autonomous inspection for FPV/UAV missions across energy and industrial assets.",
     "title": "Autonomous Inspection",
     "subtitle": "AI-driven UAV inspection for energy and industrial assets.",
@@ -764,7 +757,7 @@
     }
   },
   "aiCamera": {
-    "metaTitle": "Cloud AI Camera Solution | AIMORELOGY",
+    "metaTitle": "Cloud AI Camera Solution | Coremorelogy",
     "metaDescription": "Cloud AI camera stack combining edge AI vision with scalable cloud orchestration and monitoring.",
     "breadcrumb": "Cloud AI Camera",
     "hero": {
@@ -902,7 +895,7 @@
   },
   "products": {
     "ac001": {
-      "metaTitle": "AC-001-OS04A10 MIPI Camera Module | 4MP للضوء المنخفض وHDR وNIR | AIMORELOGY",
+      "metaTitle": "AC-001-OS04A10 MIPI Camera Module | 4MP للضوء المنخفض وHDR وNIR | Coremorelogy",
       "metaDescription": "AC-001-OS04A10 هي وحدة كاميرا MIPI بدقة 4MP مبنية على OmniVision OS04A10 مع بكسلات 2.9 μm وصيغة بصرية 1/1.79 وعدسة F1.0 وHDR RAW وتعزيز NIR لتطبيقات low-light وFPV وUAV والرؤية الصناعية.",
       "seoKeywords": "AC-001-OS04A10, MIPI camera module, وحدة كاميرا 4MP, FPV camera module, low-light FPV camera, drone camera module, كاميرا للضوء المنخفض, HDR camera module, NIR camera module, industrial camera module, embedded vision camera module, security camera module, robot vision camera module, UAV camera module",
       "hero": {
@@ -1156,11 +1149,11 @@
       },
       "cta": {
         "title": "هل تحتاج إلى وحدة MIPI 4MP للضوء المنخفض؟",
-        "subtitle": "تواصل مع AIMORELOGY للحصول على ورقة البيانات وتقييم الوحدة ودعم الدمج لمشاريع الأمن والروبوتات والطائرات بدون طيار والرؤية الصناعية."
+        "subtitle": "تواصل مع Coremorelogy للحصول على ورقة البيانات وتقييم الوحدة ودعم الدمج لمشاريع الأمن والروبوتات والطائرات بدون طيار والرؤية الصناعية."
       }
     },
     "common": {
-      "metaTitle": "{{name}} {{tagline}} | AIMORELOGY",
+      "metaTitle": "{{name}} {{tagline}} | Coremorelogy",
       "notFound": "Product Not Found",
       "returnHome": "Return Home",
       "requestQuote": "Request Quote",
@@ -1240,12 +1233,12 @@
       }
     },
     "sm9": {
-      "metaTitle": "SM9 Computing Module | 16-CH HD AI Analysis | NVIDIA Jetson Pin-Compatible | AIMORELOGY",
+      "metaTitle": "SM9 Computing Module | 16-CH HD AI Analysis | NVIDIA Jetson Pin-Compatible | Coremorelogy",
       "metaDescription": "SM9 computing module with 8-core ARM CA53 architecture, 16-channel HD intelligent video analysis, and pin compatibility with NVIDIA Jetson.",
       "categoryLabel": "Industrial AI Module",
       "heroTitleMain": "SM9",
       "heroTitleAccent": "SERIES",
-      "tagline": "Pin-to-pin compatible with NVIDIA Jetson modules, designed for high-density edge AI deployment.",
+      "tagline": "متوافقة مع ترتيب أطراف وحدات NVIDIA Jetson ومصممة لتطبيقات الذكاء الاصطناعي على الحافة.",
       "primaryCta": "Contact Support",
       "overviewTitle": "Enterprise Computing Performance",
       "longDescription": [

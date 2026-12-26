@@ -1,4 +1,4 @@
-# AIMORELOGY ? FAQ
+# Coremorelogy ? FAQ
 
 ## BM1688
 - Q: Can BM1688 run LLM models?

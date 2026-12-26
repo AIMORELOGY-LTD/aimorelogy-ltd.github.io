@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import { Mail, Phone, MapPin, Send, MessageCircle } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { sendContactEmail } from '../utils/emailjs';
@@ -13,17 +13,18 @@ const Contact: React.FC = () => {
     lastName: '',
     email: '',
     phone: '',
-    message: ''
+    message: '',
   });
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
   const [errorMessage, setErrorMessage] = useState('');
   const seoTitle = t('contact.metaTitle');
   const seoDescription = t('contact.metaDescription');
-  const seoKeywords = 'AIMORELOGY, 爱谋科技, contact, sales, support, email, WeChat, WhatsApp, system integration, FPV, UAV, drone';
+  const seoKeywords =
+    'Coremorelogy, 芯谋科技, contact, sales, support, email, WeChat, WhatsApp, system integration, FPV, UAV, drone';
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
-    setFormData(prev => ({ ...prev, [name]: value }));
+    setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -52,12 +53,14 @@ const Contact: React.FC = () => {
       phone,
       message,
       source: 'contact',
-      lang
+      lang,
     });
 
     if (!result.ok) {
       setStatus('error');
-      setErrorMessage(result.error === 'missing_endpoint' ? t('contact.form.missingEndpoint') : t('contact.form.error'));
+      setErrorMessage(
+        result.error === 'missing_endpoint' ? t('contact.form.missingEndpoint') : t('contact.form.error')
+      );
       return;
     }
 
@@ -67,32 +70,33 @@ const Contact: React.FC = () => {
       lastName: '',
       email: '',
       phone: '',
-      message: ''
+      message: '',
     });
   };
 
   return (
-    <div className="bg-white min-h-screen py-20">
+    <div className="cm-contact py-8 md:py-14">
       <Seo title={seoTitle} description={seoDescription} keywords={seoKeywords} />
-      <div className="container mx-auto px-6">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-0 shadow-2xl">
-          
+      <div className="cm-bound">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-4">
           {/* Info Section */}
-          <div className="bg-gray-900 p-10 md:p-14 flex flex-col justify-between">
+          <div className="cm-studio rounded-lg p-6 md:p-12 flex flex-col justify-between">
             <div>
-              <div className="w-12 h-1 bg-[#4f4398] mb-8"></div>
-              <h2 className="text-4xl font-black text-white uppercase mb-6">{t('contact.title')}</h2>
-              <p className="text-gray-300 mb-10 text-lg leading-relaxed">
-                {t('contact.subtitle')}
-              </p>
-              
+              <div className="w-12 h-1 bg-white mb-8"></div>
+              <h1 className="text-3xl md:text-4xl font-semibold text-white mb-6">
+                {t('brand.contact')}
+              </h1>
+              <p className="text-gray-300 mb-10 text-lg leading-relaxed">{t('contact.subtitle')}</p>
+
               <div className="space-y-8">
                 {/* Sales Contacts */}
                 <div className="flex items-start gap-5 group border-b border-gray-800 pb-6">
                   <Phone size={24} className="text-[#4f4398] mt-1 shrink-0" />
                   <div className="w-full">
-                    <h3 className="font-bold text-white text-lg uppercase mb-4">{t('contact.salesSupport')}</h3>
-                    
+                    <h3 className="font-bold text-white text-lg uppercase mb-4">
+                      {t('contact.salesSupport')}
+                    </h3>
+
                     <div className="grid grid-cols-1 gap-4">
                       <div>
                         <p className="text-white font-bold">Yiran Ke</p>
@@ -101,7 +105,7 @@ const Contact: React.FC = () => {
                           <MessageCircle size={12} /> {t('contact.channels')}
                         </div>
                       </div>
-                      
+
                       <div>
                         <p className="text-white font-bold">Jeff Xie</p>
                         <p className="text-gray-400 font-mono text-sm mb-1">+86 189 3306 3380</p>
@@ -112,35 +116,36 @@ const Contact: React.FC = () => {
                     </div>
                   </div>
                 </div>
-                
+
                 {/* Email */}
                 <div className="flex items-start gap-5 group border-b border-gray-800 pb-6">
                   <Mail size={24} className="text-[#4f4398] mt-1 shrink-0" />
                   <div>
-                    <h3 className="font-bold text-white text-lg uppercase mb-1">{t('contact.corporateEmail')}</h3>
-                    <a href="mailto:info@aimorelogy.com" className="text-gray-300 hover:text-white transition-colors">info@aimorelogy.com</a>
+                    <h3 className="font-bold text-white text-lg uppercase mb-1">
+                      {t('contact.corporateEmail')}
+                    </h3>
+                    <a
+                      href="mailto:info@aimorelogy.com"
+                      className="text-gray-300 hover:text-white transition-colors"
+                    >
+                      info@aimorelogy.com
+                    </a>
                   </div>
                 </div>
-                
+
                 {/* Locations */}
                 <div className="flex items-start gap-5 group">
                   <MapPin size={24} className="text-[#4f4398] mt-1 shrink-0" />
                   <div className="space-y-6">
                     <div>
-                      <h3 className="font-bold text-white text-lg uppercase mb-2">{t('contact.locations.shenzhen.title')}</h3>
-                      <p className="text-white text-sm font-bold mb-1">{t('contact.locations.shenzhen.company')}</p>
+                      <h3 className="font-bold text-white text-lg uppercase mb-2">
+                        {t('contact.locations.shenzhen.title')}
+                      </h3>
+                      <p className="text-white text-sm font-bold mb-1">
+                        {t('contact.locations.shenzhen.company')}
+                      </p>
                       <p className="text-gray-400 text-sm leading-relaxed">
                         {t('contact.locations.shenzhen.address')}
-                      </p>
-                    </div>
-                    
-                    <div>
-                      <h3 className="font-bold text-white text-lg uppercase mb-2">{t('contact.locations.hk.title')}</h3>
-                      <p className="text-white text-sm font-bold mb-1">{t('contact.locations.hk.company')}</p>
-                      <p className="text-gray-400 text-sm leading-relaxed uppercase">
-                        {t('contact.locations.hk.addressLine1')}<br/>
-                        {t('contact.locations.hk.addressLine2')}<br/>
-                        {t('contact.locations.hk.addressLine3')}
                       </p>
                     </div>
                   </div>
@@ -148,16 +153,24 @@ const Contact: React.FC = () => {
               </div>
             </div>
           </div>
-          
+
           {/* Form Section */}
-          <div className="bg-gray-50 p-10 md:p-14 border border-gray-100 flex flex-col justify-center">
-            <h3 className="text-2xl font-bold text-gray-900 uppercase mb-8">{t('contact.form.title')}</h3>
+          <div className="bg-[#f3f3f4] rounded-lg p-6 md:p-12 flex flex-col justify-center">
+            <h3 className="text-2xl font-bold text-gray-900 uppercase mb-8">
+              {t('contact.form.title')}
+            </h3>
             <form className="space-y-6" onSubmit={handleSubmit}>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div className="space-y-2">
-                  <label className="text-xs font-bold text-gray-500 uppercase tracking-wider">{t('contact.form.firstName')}</label>
-                  <input 
-                    type="text" 
+                  <label
+                    htmlFor="contact-firstName"
+                    className="text-xs font-bold text-gray-500 uppercase tracking-wider"
+                  >
+                    {t('contact.form.firstName')}
+                  </label>
+                  <input
+                    id="contact-firstName"
+                    type="text"
                     name="firstName"
                     value={formData.firstName}
                     onChange={handleChange}
@@ -166,9 +179,15 @@ const Contact: React.FC = () => {
                   />
                 </div>
                 <div className="space-y-2">
-                  <label className="text-xs font-bold text-gray-500 uppercase tracking-wider">{t('contact.form.lastName')}</label>
-                  <input 
-                    type="text" 
+                  <label
+                    htmlFor="contact-lastName"
+                    className="text-xs font-bold text-gray-500 uppercase tracking-wider"
+                  >
+                    {t('contact.form.lastName')}
+                  </label>
+                  <input
+                    id="contact-lastName"
+                    type="text"
                     name="lastName"
                     value={formData.lastName}
                     onChange={handleChange}
@@ -177,11 +196,17 @@ const Contact: React.FC = () => {
                   />
                 </div>
               </div>
-              
+
               <div className="space-y-2">
-                <label className="text-xs font-bold text-gray-500 uppercase tracking-wider">{t('contact.form.email')}</label>
-                <input 
-                  type="email" 
+                <label
+                  htmlFor="contact-email"
+                  className="text-xs font-bold text-gray-500 uppercase tracking-wider"
+                >
+                  {t('contact.form.email')}
+                </label>
+                <input
+                  id="contact-email"
+                  type="email"
                   name="email"
                   value={formData.email}
                   onChange={handleChange}
@@ -190,20 +215,32 @@ const Contact: React.FC = () => {
                 />
               </div>
 
-               <div className="space-y-2">
-                <label className="text-xs font-bold text-gray-500 uppercase tracking-wider">{t('contact.form.phone')}</label>
-                <input 
-                  type="tel" 
+              <div className="space-y-2">
+                <label
+                  htmlFor="contact-phone"
+                  className="text-xs font-bold text-gray-500 uppercase tracking-wider"
+                >
+                  {t('contact.form.phone')}
+                </label>
+                <input
+                  id="contact-phone"
+                  type="tel"
                   name="phone"
                   value={formData.phone}
                   onChange={handleChange}
                   className="w-full bg-white border border-gray-300 text-gray-900 px-4 py-3 focus:outline-none focus:border-[#4f4398] focus:ring-1 focus:ring-[#4f4398] transition-all"
                 />
               </div>
-              
+
               <div className="space-y-2">
-                <label className="text-xs font-bold text-gray-500 uppercase tracking-wider">{t('contact.form.message')}</label>
-                <textarea 
+                <label
+                  htmlFor="contact-message"
+                  className="text-xs font-bold text-gray-500 uppercase tracking-wider"
+                >
+                  {t('contact.form.message')}
+                </label>
+                <textarea
+                  id="contact-message"
                   rows={5}
                   name="message"
                   value={formData.message}
@@ -212,19 +249,24 @@ const Contact: React.FC = () => {
                   className="w-full bg-white border border-gray-300 text-gray-900 px-4 py-3 focus:outline-none focus:border-[#4f4398] focus:ring-1 focus:ring-[#4f4398] transition-all resize-none"
                 ></textarea>
               </div>
-              
-              <button 
+
+              <button
                 type="submit"
                 disabled={status === 'sending'}
-                className="w-full bg-[#4f4398] hover:bg-[#3e3479] text-white font-bold uppercase py-4 tracking-wider transition-colors flex justify-center items-center gap-2 shadow-lg disabled:opacity-70 disabled:cursor-not-allowed"
+                className="w-full rounded bg-[var(--action)] hover:bg-[var(--action-hover)] text-white font-semibold py-4 tracking-wider transition-colors flex justify-center items-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed"
               >
-                {status === 'sending' ? t('contact.form.sending') : t('contact.form.send')} <Send size={18} />
+                {status === 'sending' ? t('contact.form.sending') : t('contact.form.send')}{' '}
+                <Send size={18} />
               </button>
               {status === 'success' && (
-                <p className="text-xs text-[#76b900] font-bold uppercase text-center">{t('contact.form.success')}</p>
+                <p className="text-xs text-[#76b900] font-bold uppercase text-center">
+                  {t('contact.form.success')}
+                </p>
               )}
               {status === 'error' && (
-                <p className="text-xs text-red-500 font-bold uppercase text-center">{errorMessage || t('contact.form.error')}</p>
+                <p className="text-xs text-red-500 font-bold uppercase text-center">
+                  {errorMessage || t('contact.form.error')}
+                </p>
               )}
             </form>
           </div>

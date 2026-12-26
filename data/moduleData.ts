@@ -10,7 +10,7 @@ export const MODULE_DATA: Record<string, ModuleData> = {
     name: 'SM9 Computing Module',
     series: 'COMPUTING MODULE',
     tagline: 'Pin-to-Pin Compatible with NVIDIA Jetson Modules, Best-in-Class Value',
-    metaTitle: 'SM9 Computing Module | 16-CH HD AI Analysis | NVIDIA Jetson Pin-Compatible | AIMORELOGY',
+    metaTitle: 'SM9 Computing Module | 16-CH HD AI Analysis | NVIDIA Jetson Pin-Compatible | Coremorelogy',
     metaDescription: 'High-performance 8-core ARM CA53 computing module with 16T AI performance, supports 16-channel HD video analysis, and is pin-to-pin compatible with NVIDIA Jetson.',
     description: 'High-performance computing module designed for intelligent video analytics, featuring 8-core ARM architecture and broad multimedia capabilities.',
     longDescription: [

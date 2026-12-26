@@ -7,7 +7,7 @@ const PrivacyPolicy: React.FC = () => {
   const { t } = useTranslation();
   const seoTitle = t('privacy.metaTitle');
   const seoDescription = t('privacy.metaDescription');
-  const seoKeywords = 'AIMORELOGY, 爱谋科技, privacy policy, 隐私政策, data protection, personal information';
+  const seoKeywords = 'Coremorelogy, 芯谋科技, privacy policy, 隐私政策, data protection, personal information';
 
   useEffect(() => {
     window.scrollTo(0, 0);

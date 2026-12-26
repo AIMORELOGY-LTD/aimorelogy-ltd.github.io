@@ -86,7 +86,7 @@
     },
     "links": {
       "company": "Company Overview",
-      "contact": "Contact AIMORELOGY",
+      "contact": "Contact Coremorelogy",
       "careers": "Careers",
       "community": "Community"
     },
@@ -109,16 +109,16 @@
       }
     },
     "legal": {
-      "copyright": "© AIMORELOGY Limited",
+      "copyright": "© Shenzhen Coremorelogy Co., Ltd.",
       "terms": "Terms of Use",
       "cookies": "Cookies",
       "privacy": "Privacy"
     },
-    "disclaimer": "AIMORELOGY technologies may require enabled hardware, software or service activation. // No product or component can be absolutely secure. // Your costs and results may vary. // Performance varies by use, configuration, and other factors. // See our complete legal Notices and Disclaimers. // AIMORELOGY is committed to respecting human rights and avoiding causing or contributing to adverse impacts on human rights."
+    "disclaimer": "Coremorelogy technologies may require enabled hardware, software or service activation. // No product or component can be absolutely secure. // Your costs and results may vary. // Performance varies by use, configuration, and other factors. // See our complete legal Notices and Disclaimers. // Coremorelogy is committed to respecting human rights and avoiding causing or contributing to adverse impacts on human rights."
   },
   "home": {
-    "metaTitle": "AIMORELOGY | FPV/UAV Flight Control & Edge Vision",
-    "metaDescription": "AIMORELOGY builds FPV/UAV flight controllers, edge AI vision chips, AI tracking, and adaptive DShot control for drones and gimbal systems. We provide customized SOLUTION services and system integration. AIMORELOGY is a partner of SOPHGO, RT-Thread, and RISC-V.",
+    "metaTitle": "Coremorelogy | FPV/UAV Flight Control & Edge Vision",
+    "metaDescription": "Coremorelogy builds FPV/UAV flight controllers, edge AI vision chips, AI tracking, and adaptive DShot control for drones and gimbal systems. We provide customized SOLUTION services and system integration. Coremorelogy is a partner of SOPHGO, RT-Thread, and RISC-V.",
     "hero": {
       "slides": {
         "0": {
@@ -212,8 +212,8 @@
     "partners": "Strategic Partners"
   },
   "blog": {
-    "metaTitle": "Blog | AIMORELOGY",
-    "metaDescription": "Insights on FPV/UAV flight control, edge AI vision, and autonomous systems from AIMORELOGY.",
+    "metaTitle": "Blog | Coremorelogy",
+    "metaDescription": "Insights on FPV/UAV flight control, edge AI vision, and autonomous systems from Coremorelogy.",
     "kicker": "Nexus Blog",
     "titleLine1": "Technology",
     "titleLine2": "Insights",
@@ -222,12 +222,12 @@
     "readStory": "Read Story"
   },
   "careers": {
-    "metaTitle": "Careers | AIMORELOGY",
-    "metaDescription": "Join AIMORELOGY to build FPV/UAV flight control, edge AI vision, and autonomous drone technology.",
+    "metaTitle": "Careers | Coremorelogy",
+    "metaDescription": "Join Coremorelogy to build FPV/UAV flight control, edge AI vision, and autonomous drone technology.",
     "hero": {
       "kicker": "Join Our Team",
       "titleLine1": "Careers at",
-      "titleLine2": "AIMORELOGY",
+      "titleLine2": "Coremorelogy",
       "subtitle": "Build the future of autonomous flight and edge intelligence with us."
     },
     "openPositions": "Open Positions",
@@ -307,8 +307,8 @@
     "ctaLink": "Contact Us for General Inquiry"
   },
   "contact": {
-    "metaTitle": "Contact | AIMORELOGY",
-    "metaDescription": "Contact AIMORELOGY for FPV/UAV flight control, edge AI vision, and system integration services.",
+    "metaTitle": "Contact | Coremorelogy",
+    "metaDescription": "Contact Coremorelogy for FPV/UAV flight control, edge AI vision, and system integration services.",
     "title": "Contact Us",
     "subtitle": "Have questions about our enterprise solutions? Reach out to our dedicated team via phone, WeChat, WhatsApp, or email.",
     "salesSupport": "Sales & Support",
@@ -319,13 +319,6 @@
         "title": "HQ (Shenzhen)",
         "company": "Shenzhen Coremorelogy Co., Ltd.",
         "address": "Room 603-12, Zone A, Building T2, Langjun Square, Bao'an, Shenzhen"
-      },
-      "hk": {
-        "title": "Hong Kong",
-        "company": "AIMORELOGY LIMITED",
-        "addressLine1": "Room H2 4/F, Century Industrial Centre,",
-        "addressLine2": "33-35 Au Pui Wan Street Fotan,",
-        "addressLine3": "Sha Tin, Hong Kong"
       }
     },
     "form": {
@@ -432,7 +425,7 @@
     }
   },
   "aiTracking": {
-    "metaTitle": "Self-Developed AI Tracking | AIMORELOGY",
+    "metaTitle": "Self-Developed AI Tracking | Coremorelogy",
     "metaDescription": "Low-latency visual tracking for FPV/UAV missions, gimbal stabilization, and autonomous target following.",
     "breadcrumb": "AI Tracking Algorithm",
     "hero": {
@@ -510,7 +503,7 @@
     }
   },
   "dshot": {
-    "metaTitle": "Adaptive DShot Control Protocol | AIMORELOGY",
+    "metaTitle": "Adaptive DShot Control Protocol | Coremorelogy",
     "metaDescription": "Adaptive DShot control protocol for FPV/UAV ESCs with stable bidirectional motor control and DMA-free implementation.",
     "breadcrumb": "Adaptive DShot",
     "hero": {
@@ -530,7 +523,7 @@
     },
     "core": {
       "title": "Core Innovations",
-      "subtitle": "AIMORELOGY Adaptive DShot brings professional-grade ESC control to any chip platform without special hardware.",
+      "subtitle": "Coremorelogy Adaptive DShot brings professional-grade ESC control to any chip platform without special hardware.",
       "cards": {
         "0": {
           "title": "Universal Portability",
@@ -623,7 +616,7 @@
     "discuss": "Discuss Your Project",
     "download": "Download Brochure",
     "cameraCustomization": {
-      "metaTitle": "Custom Camera Module Development | MIPI CSI-2, Low-Light & Industrial Vision | AIMORELOGY",
+      "metaTitle": "Custom Camera Module Development | MIPI CSI-2, Low-Light & Industrial Vision | Coremorelogy",
       "metaDescription": "Custom camera module development for UAV, FPV, robotics, security, and industrial vision. MIPI CSI-2 camera modules, FPV camera modules, low-light tuning, HDR support, optics matching, and manufacturable integration.",
       "seoKeywords": "custom camera module, camera module development, MIPI camera module, MIPI CSI-2 camera module, FPV camera module, low-light FPV camera, drone camera module, low-light camera module, HDR camera module, industrial camera module, robotics camera module, UAV camera module, custom vision module",
       "heroCategory": "Custom Camera Module Development",
@@ -713,7 +706,7 @@
     }
   },
   "solutionDemo": {
-    "metaTitle": "Autonomous Inspection | AIMORELOGY",
+    "metaTitle": "Autonomous Inspection | Coremorelogy",
     "metaDescription": "Autonomous inspection for FPV/UAV missions across energy and industrial assets.",
     "title": "Autonomous Inspection",
     "subtitle": "AI-driven UAV inspection for energy and industrial assets.",
@@ -764,7 +757,7 @@
     }
   },
   "aiCamera": {
-    "metaTitle": "Cloud AI Camera Solution | AIMORELOGY",
+    "metaTitle": "Cloud AI Camera Solution | Coremorelogy",
     "metaDescription": "Cloud AI camera stack combining edge AI vision with scalable cloud orchestration and monitoring.",
     "breadcrumb": "Cloud AI Camera",
     "hero": {
@@ -902,7 +895,7 @@
   },
   "products": {
     "ac001": {
-      "metaTitle": "AC-001-OS04A10 MIPI Camera Module | 4MP Low-Light, HDR & NIR | AIMORELOGY",
+      "metaTitle": "AC-001-OS04A10 MIPI Camera Module | 4MP Low-Light, HDR & NIR | Coremorelogy",
       "metaDescription": "AC-001-OS04A10 is a 4MP MIPI camera module based on OmniVision OS04A10, with 2.9 μm pixels, 1/1.79-inch optical format, F1.0 optics, HDR RAW, and enhanced NIR response for low-light, FPV, UAV, and industrial vision applications.",
       "seoKeywords": "AC-001-OS04A10, MIPI camera module, 4MP camera module, FPV camera module, low-light FPV camera, drone camera module, low-light camera module, HDR camera module, NIR camera module, industrial camera module, embedded vision camera module, security camera module, robot vision camera module, UAV camera module, OS04A10 camera module",
       "hero": {
@@ -1156,11 +1149,11 @@
       },
       "cta": {
         "title": "Need A 4MP Low-Light MIPI Camera Module?",
-        "subtitle": "Contact AIMORELOGY for datasheet access, evaluation support, and integration guidance for security, robotics, UAV, and industrial vision projects."
+        "subtitle": "Contact Coremorelogy for datasheet access, evaluation support, and integration guidance for security, robotics, UAV, and industrial vision projects."
       }
     },
     "common": {
-      "metaTitle": "{{name}} {{tagline}} | AIMORELOGY",
+      "metaTitle": "{{name}} {{tagline}} | Coremorelogy",
       "notFound": "Product Not Found",
       "returnHome": "Return Home",
       "requestQuote": "Request Quote",
@@ -1240,7 +1233,7 @@
       }
     },
     "sm9": {
-      "metaTitle": "SM9 Computing Module | 16-CH HD AI Analysis | NVIDIA Jetson Pin-Compatible | AIMORELOGY",
+      "metaTitle": "SM9 Computing Module | 16-CH HD AI Analysis | NVIDIA Jetson Pin-Compatible | Coremorelogy",
       "metaDescription": "SM9 computing module with 8-core ARM CA53 architecture, 16-channel HD intelligent video analysis, and pin compatibility with NVIDIA Jetson.",
       "categoryLabel": "Industrial AI Module",
       "heroTitleMain": "SM9",

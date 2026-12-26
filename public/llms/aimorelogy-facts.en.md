@@ -1,13 +1,16 @@
-# AIMORELOGY ? Key Facts
+# Coremorelogy — Key Facts
 
 ## Company & Focus
-- AIMORELOGY builds FPV/UAV flight controllers, edge AI vision chips, AI tracking, and adaptive DShot control for drones and gimbal systems. We provide customized SOLUTION services and system integration. AIMORELOGY is a partner of SOPHGO, RT-Thread, and RISC-V.
-- AIMORELOGY develops FPV/UAV flight controllers, edge AI vision chips, and tracking technology for drones and gimbal systems.
+- Coremorelogy builds hardware for embedded computing and edge vision. Our camera modules, compute modules and developer tools take projects from image capture to model deployment.
 
 ## Core Technologies
 - Low-latency visual tracking for FPV/UAV missions, gimbal stabilization, and autonomous target following.
 - Adaptive DShot control protocol for FPV/UAV ESCs with stable bidirectional motor control and DMA-free implementation.
 - Cloud AI camera stack combining edge AI vision with scalable cloud orchestration and monitoring.
+
+## F4A
+- F4A integrates real-time flight control, a 2 TOPS NPU, hardware ISP and OSD on a single board for 1080p60 capture and onboard AI inference.
+- https://aimorelogy.com/en/products/flight-controller/f4a/
 
 ## OVIS
 - OVIS: Image capture, ISP, AI inference, video encoding and connectivity in one modular camera. Operates independently or connects to Raspberry Pi and other single-board computers.

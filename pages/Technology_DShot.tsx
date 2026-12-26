@@ -1,6 +1,7 @@
+import { TopicHero } from '../components/TopicHero';
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRight, Zap, Activity, Cpu, Sliders, Layers, CheckCircle } from 'lucide-react';
+import { Activity, Cpu, Sliders, Layers, CheckCircle } from 'lucide-react';
 import { RoutePath } from '../types';
 import { useTranslation } from 'react-i18next';
 import { useLang, withLang } from '../i18n-routing';
@@ -15,7 +16,7 @@ const Technology_DShot: React.FC = () => {
   }, []);
   const seoTitle = t('dshot.metaTitle');
   const seoDescription = t('dshot.metaDescription');
-  const seoKeywords = 'AIMORELOGY, 爱谋科技, Adaptive DShot, DShot protocol, ESC, motor control, bidirectional, DMA-free, FPV, UAV, drone';
+  const seoKeywords = 'Coremorelogy, 芯谋科技, Adaptive DShot, DShot protocol, ESC, motor control, bidirectional, DMA-free, FPV, UAV, drone';
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
@@ -24,7 +25,7 @@ const Technology_DShot: React.FC = () => {
   };
 
   return (
-    <div className="bg-white text-gray-900 min-h-screen font-sans selection:bg-[#4f4398] selection:text-white">
+    <div className="cm-content bg-white text-gray-900 min-h-screen font-sans selection:bg-[#4f4398] selection:text-white">
       <Seo
         title={seoTitle}
         description={seoDescription}
@@ -33,66 +34,14 @@ const Technology_DShot: React.FC = () => {
         type="article"
         jsonLd={jsonLd}
       />
-      
-      {/* 1. HERO SECTION (Dark Tech Theme) */}
-      <section className="bg-[#050505] text-white pt-24 pb-20 border-b border-gray-900 overflow-hidden relative">
-         {/* Tech Background Grid */}
-         <div className="absolute inset-0 opacity-10" 
-             style={{ 
-               backgroundImage: `linear-gradient(#333 1px, transparent 1px), linear-gradient(90deg, #333 1px, transparent 1px)`,
-               backgroundSize: '40px 40px' 
-             }}>
-         </div>
-         
-         <div className="container mx-auto px-6 relative z-10">
-           {/* Breadcrumbs */}
-           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gray-500 mb-12">
-              <Link to={withLang(lang, RoutePath.HOME)} className="hover:text-white transition-colors">{t('common.home')}</Link>
-              <ChevronRight size={12} />
-              <span>{t('common.technology')}</span>
-              <ChevronRight size={12} />
-              <span className="text-[#4f4398]">{t('dshot.breadcrumb')}</span>
-           </div>
 
-           <div className="flex flex-col lg:flex-row items-center gap-16">
-              <div className="lg:w-1/2">
-                  <div className="inline-flex items-center gap-2 border border-[#4f4398] rounded-full px-4 py-1 mb-6">
-                      <Zap size={14} className="text-[#4f4398]" />
-                      <span className="text-[#4f4398] font-bold text-xs uppercase tracking-widest">{t('dshot.hero.badge')}</span>
-                  </div>
-                  
-                  <h1 className="text-5xl md:text-7xl font-black tracking-tighter uppercase mb-6 leading-none">
-                    {t('dshot.hero.titleLine1')} <br/> <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4f4398] to-[#8075cc]">{t('dshot.hero.titleLine2')}</span>
-                  </h1>
-                  
-                  <h2 className="text-xl text-gray-400 font-medium mb-8 max-w-lg leading-relaxed">
-                    {t('dshot.hero.subtitle')}
-                  </h2>
-
-                  <div className="grid grid-cols-2 gap-6 mb-10">
-                      <div>
-                          <div className="text-3xl font-black text-white mb-1">0<span className="text-sm text-gray-500"> DMA</span></div>
-                          <div className="text-xs font-bold text-[#4f4398] uppercase">{t('dshot.hero.stats.0')}</div>
-                      </div>
-                      <div>
-                          <div className="text-3xl font-black text-white mb-1">{t('dshot.hero.stats.1.value')}<span className="text-sm text-gray-500">{t('dshot.hero.stats.1.unit')}</span></div>
-                          <div className="text-xs font-bold text-[#4f4398] uppercase">{t('dshot.hero.stats.1.label')}</div>
-                      </div>
-                  </div>
-              </div>
-
-              {/* Visualization: Static Diagram (Direct Image) */}
-              <div className="lg:w-1/2 w-full flex justify-center">
-                  <img 
-                     src="/DSHOT-WAVE.webp" 
-                     alt={t('dshot.hero.imageAlt')} 
-                     className="w-full h-auto object-contain max-h-[300px]" 
-                     style={{ filter: 'invert(1) brightness(1.05)' }}
-                  />
-              </div>
-           </div>
-         </div>
-      </section>
+      <TopicHero
+        label={t('common.technology')}
+        title={t('header.menu.solutionsDshot')}
+        description={t('dshot.hero.subtitle')}
+        image="/DSHOT-WAVE.webp"
+        caption="DShot 300 / 150"
+      />
 
       {/* 2. CORE INNOVATIONS */}
       <section className="py-24 bg-white">
@@ -144,7 +93,7 @@ const Technology_DShot: React.FC = () => {
       <section className="py-20 bg-gray-50 border-y border-gray-200">
           <div className="container mx-auto px-6">
               <h3 className="text-2xl font-black text-gray-900 uppercase mb-10 text-center">{t('dshot.comparison.title')}</h3>
-              
+
               <div className="max-w-5xl mx-auto overflow-hidden bg-white shadow-sm border border-gray-200 rounded-sm">
                   <table className="w-full text-left border-collapse">
                       <thead>
@@ -218,7 +167,7 @@ const Technology_DShot: React.FC = () => {
                   </div>
                </div>
             </div>
-            
+
             <div className="lg:w-1/2">
                <h3 className="text-3xl font-black text-gray-900 uppercase mb-6">{t('dshot.deepDive.title')}</h3>
                <p className="text-gray-600 mb-6 leading-relaxed">

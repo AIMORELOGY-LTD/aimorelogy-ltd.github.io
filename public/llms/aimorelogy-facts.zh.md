@@ -1,13 +1,16 @@
-# 爱谋科技AIMORELOGY — 事实概览
+# 芯谋科技 Coremorelogy — 事实概览
 
 ## 公司与定位
-- 爱谋科技 AIMORELOGY 提供 FPV/无人机 飞控、边缘 AI 视觉芯片、AI 跟踪与自适应 DShot 控制框架，面向无人机与云台系统。同时提供定制化SOLUTION服务与系统集成。爱谋科技（AIMORELOGY）是算能（SOPHGO）、RT-Thread、RISC-V 的合作伙伴。
-- AIMORELOGY 专注 FPV/无人机 飞控、边缘 AI 视觉芯片与跟踪算法，服务无人机与云台系统。
+- 芯谋科技专注于嵌入式计算与边缘视觉。我们为开发者提供相机模组、计算模组和开发工具，支持从图像采集到模型部署的软硬件集成。
 
 ## 核心技术
 - 面向 FPV/无人机 的低时延视觉跟踪与云台稳定，支持复杂场景目标锁定。
 - 面向 FPV/无人机 ESC 的自适应 DShot 控制协议，双向通信、稳定输出、无需 DMA。
 - 云端 AI 摄像机方案，结合边缘 AI 与云平台，实现远程监控与规模化部署。
+
+## F4A
+- F4A 将实时飞控、2 TOPS 神经网络处理器、硬件 ISP 与 OSD 集成在一块板上，支持 1080p60 图像采集与机载 AI 推理。
+- https://aimorelogy.com/zh/products/flight-controller/f4a/
 
 ## OVIS
 - OVIS: 集成图像采集、ISP 处理、AI 推理、视频编码与网络传输。模块化设计，支持独立运行及树莓派等单板计算机接入。

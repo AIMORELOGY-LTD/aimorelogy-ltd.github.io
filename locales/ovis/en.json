@@ -251,9 +251,5 @@
       "title": "Standalone or Raspberry Pi connected",
       "text": "Integrate with single-board computers and access the SDK, documentation and development tools."
     }
-  },
-  "kickstarter": {
-    "available": "Now available on Kickstarter",
-    "action": "View on Kickstarter"
   }
 }

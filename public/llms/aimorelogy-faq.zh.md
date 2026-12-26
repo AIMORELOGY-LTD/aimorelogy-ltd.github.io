@@ -1,4 +1,4 @@
-# 爱谋科技AIMORELOGY — 常见问题
+# 芯谋科技 Coremorelogy — 常见问题
 
 ## BM1688
 - Q: BM1688 是否可以运行 LLM 模型？

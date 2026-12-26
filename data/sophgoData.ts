@@ -64,7 +64,7 @@ export const SOPHGO_CHIPS: Record<string, ChipData> = {
       name: 'BM1688',
       series: 'TPU',
       tagline: 'Intelligent Edge 16T Compute Platform',
-      metaTitle: 'SOPHGO BM1688 Edge TPU SoC for Drone/FPV Vision - 16 TOPS, 8-Core, 8K | AIMORELOGY',
+      metaTitle: 'SOPHGO BM1688 Edge TPU SoC for Drone/FPV Vision - 16 TOPS, 8-Core, 8K | Coremorelogy',
       metaDescription: 'SOPHGO BM1688 edge TPU SoC combines an 8-core ARM CPU and 16 TOPS (32 TOPS INT4) with 8K imaging and multi-sensor ISP for drone/FPV vision, gimbal tracking, AI NVRs, robotics, and edge servers. Datasheet',
       description: 'High-integration edge TPU processor featuring 16 TOPS INT8 compute and octa-core architecture.',
       longDescription: [
@@ -163,7 +163,7 @@ export const SOPHGO_CHIPS: Record<string, ChipData> = {
       name: 'CV186',
       series: 'VISION',
       tagline: '7.2T Terminal AI Vision Processor',
-      metaTitle: 'SOPHGO CV186x (CV186AH) AI Vision SoC for Drone/FPV & Gimbal - 7.2 TOPS, DPU, 8MP | AIMORELOGY',
+      metaTitle: 'SOPHGO CV186x (CV186AH) AI Vision SoC for Drone/FPV & Gimbal - 7.2 TOPS, DPU, 8MP | Coremorelogy',
       metaDescription: 'SOPHGO CV186x/CV186AH delivers 7.2 TOPS AI compute, binocular depth DPU, and 8MP@75fps encoding for multi-lens IPC, drones/FPV, gimbal vision, and robotics platforms. Datasheet',
       description: 'High-performance vision processor with 7.2 TOPS AI compute and integrated binocular depth engine.',
       longDescription: [
@@ -247,7 +247,7 @@ export const SOPHGO_CHIPS: Record<string, ChipData> = {
       name: 'CV184',
       series: 'VISION',
       tagline: '1.5T Dual-Core Vision SoC with ISP V4.0 & Smart Encoding',
-      metaTitle: 'SOPHGO CV184x Vision SoC for FPV/UAV (CV1841C-P/CV1842C-P/CV1842H-P/CV1842HP/CV1843H-P) - ISP V4.0, Smart Encoding | AIMORELOGY',
+      metaTitle: 'SOPHGO CV184x Vision SoC for FPV/UAV (CV1841C-P/CV1842C-P/CV1842H-P/CV1842HP/CV1843H-P) - ISP V4.0, Smart Encoding | Coremorelogy',
       metaDescription: 'SOPHGO CV184x series (CV1841C-P, CV1842C-P, CV1842H-P/CV1842HP, CV1843H-P) delivers 1.5 TOPS TPU, ISP V4.0, and Smart Encoding (H.265/H.264/MJPEG) for FPV/UAV vision, gimbal tracking, smart cameras, and access control. Datasheet',
       description: 'Edge vision SoC featuring ISP V4.0, Smart Encoding, and edge large-model SDK support.',
       longDescription: [
@@ -370,7 +370,7 @@ export const SOPHGO_CHIPS: Record<string, ChipData> = {
       name: 'CV181',
       series: 'VISION',
       tagline: 'RISC-V Vision SoC for Lightweight Intelligent Scenarios',
-      metaTitle: 'SOPHGO CV181x RISC-V Vision SoC for FPV/UAV Cameras (CV1813H/CV1812H/CV1811H/CV1812C-P/CV1811C/CV1810C/CV1813H-A/CV1812H-A/CV1811H-A/CV1812C-PA/CV1811C-A) | AIMORELOGY',
+      metaTitle: 'SOPHGO CV181x RISC-V Vision SoC for FPV/UAV Cameras (CV1813H/CV1812H/CV1811H/CV1812C-P/CV1811C/CV1810C/CV1813H-A/CV1812H-A/CV1811H-A/CV1812C-PA/CV1811C-A) | Coremorelogy',
       metaDescription: 'SOPHGO CV181x series (CV1813H, CV1812H, CV1811H, CV1812C-P, CV1811C, CV1810C, CV1813H-A, CV1812H-A, CV1811H-A, CV1812C-PA, CV1811C-A) delivers 0.5-1.0 TOPS AI for smart doorbells, access control, lightweight FPV/UAV cameras, and low-power AIoT. Datasheet',
       description: 'High-performance RISC-V SoC with integrated screen display support and up to 1.0 TOPS AI compute.',
       longDescription: [
@@ -489,7 +489,7 @@ export const SOPHGO_CHIPS: Record<string, ChipData> = {
       name: 'CV180',
       series: 'VISION',
       tagline: 'Consumer-Grade Lite Intelligent Vision SoC',
-      metaTitle: 'SOPHGO CV180x RISC-V Vision SoC for Entry FPV/UAV (CV1801B/CV180ZB) - 0.2 TOPS | AIMORELOGY',
+      metaTitle: 'SOPHGO CV180x RISC-V Vision SoC for Entry FPV/UAV (CV1801B/CV180ZB) - 0.2 TOPS | Coremorelogy',
       metaDescription: 'SOPHGO CV180x series (CV1801B, CV180ZB) is a cost-effective 0.2 TOPS RISC-V vision SoC for entry FPV/UAV cameras, battery devices, and lightweight AIoT. Datasheet',
       description: 'Cost-effective RISC-V vision chip for consumer IoT and lightweight intelligent applications.',
       longDescription: [

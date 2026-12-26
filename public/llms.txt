@@ -1,13 +1,16 @@
-# AIMORELOGY LLM Index
+# Coremorelogy LLM Index
 
 Site: https://aimorelogy.com
-Languages: en, zh, ru
+Languages: en, zh, ru, ar
 
 Company Names:
-- EN/RU: AIMORELOGY
-- ZH: ????AIMORELOGY
+- EN/RU: Coremorelogy
+- ZH: 芯谋科技 Coremorelogy
 
 Primary Topics:
+- F4A integrated AI vision flight controller for civilian aerial imaging
+- OVIS edge AI camera module and open hardware development kit
+- SM9 computing modules and AC-001 low-light camera modules
 - FPV/UAV flight controllers and control systems
 - Edge AI vision chips and embedded processors
 - AI Tracking algorithms for drones and gimbals

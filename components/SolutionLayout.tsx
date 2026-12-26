@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { CheckCircle, ArrowRight, BarChart3, Layers, Zap } from 'lucide-react';
+import { CheckCircle, ArrowRight, Layers } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useLang, withLang } from '../i18n-routing';

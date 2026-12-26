@@ -7,7 +7,7 @@ const TermsOfService: React.FC = () => {
   const { t } = useTranslation();
   const seoTitle = t('terms.metaTitle');
   const seoDescription = t('terms.metaDescription');
-  const seoKeywords = 'AIMORELOGY, terms of service, 服务条款, legal, website terms';
+  const seoKeywords = 'Coremorelogy, terms of service, 服务条款, legal, website terms';
 
   useEffect(() => {
     window.scrollTo(0, 0);

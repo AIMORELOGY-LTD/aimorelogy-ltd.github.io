@@ -1,4 +1,7 @@
 import React from 'react';
+import '@fontsource-variable/inter';
+import './components/base.css';
+import './components/brand.css';
 import ReactDOM from 'react-dom/client';
 import App from './App';
 import './i18n';

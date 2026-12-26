@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import {
   ArrowUpRight,
   ArrowRight,
@@ -16,7 +16,9 @@ import {
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import Seo from '../components/Seo';
-import { OvisHero } from '../components/OvisHero';
+import { developer } from '../data/catalog';
+import { HardwareStage } from '../components/HardwareStage';
+import '../components/ovis.css';
 import {
   OVIS_ASSETS,
   ovisSpecs,
@@ -29,7 +31,6 @@ import { RoutePath } from '../types';
 const ProductDetail_OVIS: React.FC = () => {
   const { t } = useTranslation();
   const lang = useLang();
-  const location = useLocation();
   const [manager, setManager] = useState('discovery');
   const [boardIndex, setBoardIndex] = useState(0);
   const [zoom, setZoom] = useState<{ src: string; alt: string } | null>(null);
@@ -39,11 +40,6 @@ const ProductDetail_OVIS: React.FC = () => {
   const lastFocus = useRef<HTMLElement | null>(null);
   const board = ovisBoards[boardIndex];
   const icons = [Cpu, Aperture, Cable, Layers3];
-
-  useEffect(() => {
-    if (location.hash)
-      document.getElementById(location.hash.slice(1))?.scrollIntoView();
-  }, [location.hash]);
 
   useEffect(() => {
     if (!zoom || !dialog.current) return;
@@ -110,23 +106,23 @@ const ProductDetail_OVIS: React.FC = () => {
   return (
     <div className="ovis-page" ref={page}>
       <Seo
-        title={`OVIS ${t('ovis.name')} | AIMORELOGY`}
+        title={`OVIS ${t('ovis.name')} | Coremorelogy`}
         description={t('ovis.intro')}
-        image={`${OVIS_ASSETS}banner.webp`}
+        image={`${OVIS_ASSETS}product.webp`}
         type="product"
         keywords="OVIS, CV1842H-P, SC235HAI, edge AI camera, 1.5 TOPS, USB UVC, AI ISP"
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'Product',
-          name: 'AIMORELOGY OVIS',
+          name: 'Coremorelogy OVIS',
           description: t('ovis.intro'),
           image: `https://aimorelogy.com${OVIS_ASSETS}product.webp`,
-          brand: { '@type': 'Brand', name: 'AIMORELOGY' },
+          brand: { '@type': 'Brand', name: 'Coremorelogy' },
           model: 'OVIS',
           category: t('ovis.name'),
         }}
       />
-      <OvisHero />
+      <HardwareStage product="ovis" />
       <div className="ovis-statbar">
         <div className="ovis-wrap">
           {[
@@ -332,7 +328,7 @@ const ProductDetail_OVIS: React.FC = () => {
         </div>
       </section>
 
-      <section className="ovis-section">
+      <section id="interfaces" className="ovis-section">
         <div className="ovis-wrap">
           {heading('05', 'interfaces')}
           <div className="ovis-board-layout">
@@ -437,25 +433,25 @@ const ProductDetail_OVIS: React.FC = () => {
               {
                 key: 'sdk',
                 icon: Code2,
-                href: 'https://github.com/aimorelogy-ovis/aimorelogy-ovis-sdk',
+                href: developer.sdk,
                 external: true,
               },
               {
                 key: 'docs',
                 icon: BookOpen,
-                href: 'https://docs.aimorelogy.com/',
+                href: developer.docs,
                 external: true,
               },
               {
                 key: 'manager',
                 icon: Monitor,
-                href: 'https://ovis.aimorelogy.com/',
+                href: developer.manager,
                 external: true,
               },
               {
                 key: 'forum',
                 icon: MessagesSquare,
-                href: 'https://forum.aimorelogy.com/',
+                href: developer.forum,
                 external: true,
               },
             ].map(({ key, icon: Icon, href, external }) => (

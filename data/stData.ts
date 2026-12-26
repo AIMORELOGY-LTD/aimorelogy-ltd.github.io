@@ -7,7 +7,7 @@ export const STM32_CHIPS: Record<string, ChipData> = {
       name: 'STM32F405',
       series: 'VISION', // Reusing series tag for layout, though it's an MCU
       tagline: 'High-Performance Foundation for Advanced Edge Control',
-      metaTitle: 'STM32F405 High-Performance Arm Cortex-M4 MCU | AIMORELOGY',
+      metaTitle: 'STM32F405 High-Performance Arm Cortex-M4 MCU | Coremorelogy',
       metaDescription: 'STM32F405xx Arm Cortex-M4 MCU with FPU, DSP, 168 MHz performance, 1 MB Flash, and rich connectivity for real-time control applications. Datasheet',
       description: 'High-performance Arm Cortex-M4 microcontroller running up to 168 MHz with integrated FPU and DSP.',
       longDescription: [
@@ -122,7 +122,7 @@ export const STM32_CHIPS: Record<string, ChipData> = {
       name: 'STM32F722',
       series: 'VISION',
       tagline: 'High-Performance Cortex-M7 with Rich Connectivity',
-      metaTitle: 'STM32F722 High-Performance Arm Cortex-M7 MCU | AIMORELOGY',
+      metaTitle: 'STM32F722 High-Performance Arm Cortex-M7 MCU | Coremorelogy',
       metaDescription: 'STM32F722xx Arm Cortex-M7 MCU with single-precision FPU, DSP, 216 MHz performance, 512 KB Flash, and dual-mode QSPI. Datasheet',
       description: 'High-performance Arm Cortex-M7 microcontroller running up to 216 MHz with integrated L1 cache.',
       longDescription: [
@@ -224,7 +224,7 @@ export const STM32_CHIPS: Record<string, ChipData> = {
       name: 'STM32F767',
       series: 'VISION',
       tagline: 'Flagship Cortex-M7 with Advanced Graphics & Ethernet',
-      metaTitle: 'STM32F767 High-End Arm Cortex-M7 MCU | AIMORELOGY',
+      metaTitle: 'STM32F767 High-End Arm Cortex-M7 MCU | Coremorelogy',
       metaDescription: 'STM32F767xx High-end Arm Cortex-M7 MCU with double-precision FPU, up to 2 MB Flash, 512 KB SRAM, Ethernet, and Chrom-ART graphics. Datasheet',
       description: 'High-end Arm Cortex-M7 microcontroller with double-precision FPU and comprehensive connectivity.',
       longDescription: [

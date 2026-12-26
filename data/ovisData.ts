@@ -1,8 +1,6 @@
 // Specifications transcribed from the supplied 2026-09-09 OVIS handoff.
 // TOPS is the INT8 rating; capture, encoding and inference rates are separate.
 export const OVIS_ASSETS = '/products/ovis/';
-export const OVIS_KICKSTARTER_URL =
-  'https://www.kickstarter.com/projects/aimorelogy/ovis-open-source-15tops-edge-ai-camera-module';
 
 export const ovisSpecs = [
   {

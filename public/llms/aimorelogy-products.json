@@ -1,8 +1,8 @@
 {
   "brand": {
-    "en": "AIMORELOGY",
-    "zh": "爱谋科技AIMORELOGY",
-    "ru": "AIMORELOGY"
+    "en": "Coremorelogy",
+    "zh": "芯谋科技 Coremorelogy",
+    "ru": "Coremorelogy"
   },
   "site": "https://aimorelogy.com",
   "languages": [
@@ -1312,11 +1312,69 @@
         }
       ]
     },
+    "f4a": {
+      "zh": {
+        "id": "f4a",
+        "name": "F4A",
+        "brand": "Coremorelogy",
+        "url": "https://aimorelogy.com/zh/products/flight-controller/f4a/",
+        "description": "F4A 将实时飞控、2 TOPS 神经网络处理器、硬件 ISP 与 OSD 集成在一块板上，支持 1080p60 图像采集与机载 AI 推理。",
+        "specifications": {
+          "ai": "2 TOPS NPU",
+          "capture": "1080p @ 60 FPS",
+          "memory": "256 MB DDR",
+          "storage": "256 MB SPI-NAND",
+          "weight": "20 g"
+        }
+      },
+      "en": {
+        "id": "f4a",
+        "name": "F4A",
+        "brand": "Coremorelogy",
+        "url": "https://aimorelogy.com/en/products/flight-controller/f4a/",
+        "description": "F4A integrates real-time flight control, a 2 TOPS NPU, hardware ISP and OSD on a single board for 1080p60 capture and onboard AI inference.",
+        "specifications": {
+          "ai": "2 TOPS NPU",
+          "capture": "1080p @ 60 FPS",
+          "memory": "256 MB DDR",
+          "storage": "256 MB SPI-NAND",
+          "weight": "20 g"
+        }
+      },
+      "ru": {
+        "id": "f4a",
+        "name": "F4A",
+        "brand": "Coremorelogy",
+        "url": "https://aimorelogy.com/ru/products/flight-controller/f4a/",
+        "description": "F4A объединяет полётный контроллер, нейропроцессор на 2 TOPS, аппаратные ISP и OSD на одной плате. Поддерживает съёмку в 1080p60 и обработку данных нейросетями на борту.",
+        "specifications": {
+          "ai": "2 TOPS NPU",
+          "capture": "1080p @ 60 FPS",
+          "memory": "256 MB DDR",
+          "storage": "256 MB SPI-NAND",
+          "weight": "20 g"
+        }
+      },
+      "ar": {
+        "id": "f4a",
+        "name": "F4A",
+        "brand": "Coremorelogy",
+        "url": "https://aimorelogy.com/ar/products/flight-controller/f4a/",
+        "description": "تجمع F4A في لوحة واحدة بين التحكم في الطيران في الوقت الفعلي ومعالج عصبي بقدرة 2 TOPS ومعالج صور ودارة عرض OSD. تدعم التصوير بدقة 1080p60 وتشغيل نماذج الذكاء الاصطناعي على اللوحة.",
+        "specifications": {
+          "ai": "2 TOPS NPU",
+          "capture": "1080p @ 60 FPS",
+          "memory": "256 MB DDR",
+          "storage": "256 MB SPI-NAND",
+          "weight": "20 g"
+        }
+      }
+    },
     "ovis": {
       "en": {
         "id": "ovis",
         "name": "OVIS",
-        "brand": "AIMORELOGY",
+        "brand": "Coremorelogy",
         "url": "https://aimorelogy.com/en/products/ovis/ovis-camera-module/",
         "description": "Image capture, ISP, AI inference, video encoding and connectivity in one modular camera. Operates independently or connects to Raspberry Pi and other single-board computers.",
         "specifications": {
@@ -1330,7 +1388,7 @@
       "zh": {
         "id": "ovis",
         "name": "OVIS",
-        "brand": "AIMORELOGY",
+        "brand": "Coremorelogy",
         "url": "https://aimorelogy.com/zh/products/ovis/ovis-camera-module/",
         "description": "集成图像采集、ISP 处理、AI 推理、视频编码与网络传输。模块化设计，支持独立运行及树莓派等单板计算机接入。",
         "specifications": {
@@ -1344,7 +1402,7 @@
       "ru": {
         "id": "ovis",
         "name": "OVIS",
-        "brand": "AIMORELOGY",
+        "brand": "Coremorelogy",
         "url": "https://aimorelogy.com/ru/products/ovis/ovis-camera-module/",
         "description": "Захват изображения, ISP, ИИ-вычисления, кодирование видео и передача данных в одной модульной камере. Работает автономно или с Raspberry Pi и другими одноплатными компьютерами.",
         "specifications": {
@@ -1358,7 +1416,7 @@
       "ar": {
         "id": "ovis",
         "name": "OVIS",
-        "brand": "AIMORELOGY",
+        "brand": "Coremorelogy",
         "url": "https://aimorelogy.com/ar/products/ovis/ovis-camera-module/",
         "description": "التقاط الصور ومعالجة ISP والاستدلال بالذكاء الاصطناعي وترميز الفيديو والاتصال في كاميرا معيارية واحدة. تعمل مستقلة أو متصلة بـ Raspberry Pi وحواسيب اللوحة الواحدة الأخرى.",
         "specifications": {
@@ -1374,34 +1432,34 @@
   "technologies": {
     "aiTracking": {
       "en": {
-        "title": "Self-Developed AI Tracking | AIMORELOGY",
+        "title": "Self-Developed AI Tracking | Coremorelogy",
         "description": "Low-latency visual tracking for FPV/UAV missions, gimbal stabilization, and autonomous target following.",
         "url": "https://aimorelogy.com/en/technology/ai-tracking/"
       },
       "zh": {
-        "title": "自研 AI 跟踪 | AIMORELOGY",
+        "title": "自研 AI 跟踪 | Coremorelogy",
         "description": "面向 FPV/无人机 的低时延视觉跟踪与云台稳定，支持复杂场景目标锁定。",
         "url": "https://aimorelogy.com/zh/technology/ai-tracking/"
       },
       "ru": {
-        "title": "Самостоятельная разработка AI Отслеживание | AIMORELOGY",
+        "title": "Самостоятельная разработка AI Отслеживание | Coremorelogy",
         "description": "Визуальное отслеживание с малой задержкой для миссий FPV/UAV, стабилизация подвеса и автономное отслеживание цели.",
         "url": "https://aimorelogy.com/ru/technology/ai-tracking/"
       }
     },
     "dshot": {
       "en": {
-        "title": "Adaptive DShot Control Protocol | AIMORELOGY",
+        "title": "Adaptive DShot Control Protocol | Coremorelogy",
         "description": "Adaptive DShot control protocol for FPV/UAV ESCs with stable bidirectional motor control and DMA-free implementation.",
         "url": "https://aimorelogy.com/en/technology/control-protocol/"
       },
       "zh": {
-        "title": "自适应 DShot 控制协议 | AIMORELOGY",
+        "title": "自适应 DShot 控制协议 | Coremorelogy",
         "description": "面向 FPV/无人机 ESC 的自适应 DShot 控制协议，双向通信、稳定输出、无需 DMA。",
         "url": "https://aimorelogy.com/zh/technology/control-protocol/"
       },
       "ru": {
-        "title": "Adaptive DShot Протокол управления | AIMORELOGY",
+        "title": "Adaptive DShot Протокол управления | Coremorelogy",
         "description": "Adaptive DShot протокол управления для FPV/UAV ESC со стабильным двунаправленным управлением двигателем и реализацией без DMA.",
         "url": "https://aimorelogy.com/ru/technology/control-protocol/"
       }
@@ -1410,17 +1468,17 @@
   "solutions": {
     "aiCamera": {
       "en": {
-        "title": "Cloud AI Camera Solution | AIMORELOGY",
+        "title": "Cloud AI Camera Solution | Coremorelogy",
         "description": "Cloud AI camera stack combining edge AI vision with scalable cloud orchestration and monitoring.",
         "url": "https://aimorelogy.com/en/solutions/ai-camera/"
       },
       "zh": {
-        "title": "云端 AI 摄像机方案 | AIMORELOGY",
+        "title": "云端 AI 摄像机方案 | Coremorelogy",
         "description": "云端 AI 摄像机方案，结合边缘 AI 与云平台，实现远程监控与规模化部署。",
         "url": "https://aimorelogy.com/zh/solutions/ai-camera/"
       },
       "ru": {
-        "title": "Облачное решение для камер | AIMORELOGY",
+        "title": "Облачное решение для камер | Coremorelogy",
         "description": "Стек облачных камер, сочетающий периферийное зрение с масштабируемой облачной оркестрацией и мониторингом.",
         "url": "https://aimorelogy.com/ru/solutions/ai-camera/"
       }

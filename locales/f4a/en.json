@@ -1,0 +1,109 @@
+{
+  "intro": "F4A integrates real-time flight control, a 2 TOPS NPU, hardware ISP and OSD on a single board for 1080p60 capture and onboard AI inference.",
+  "architecture": "Hardware-isolated cores",
+  "compute": "The Linux core processes images, runs inference and encodes video. A dedicated real-time RISC-V core runs Betaflight or PX4, reads sensors and manages the receiver and ESCs. The cores exchange data through shared memory 100–200 times per second with microsecond-level synchronization.",
+  "sdk": "Open-source SDK",
+  "imaging": "Starlight imaging and dual video outputs",
+  "night": "A starlight camera feeds 1080p60 video directly to the ISP over MIPI CSI. Auto exposure, white balance, spatial and temporal noise reduction and wide dynamic range processing preserve shadow detail. AI inference and video transmission share the processed frames. RTSP and analog CVBS can run simultaneously.",
+  "sample": "Low-light aerial footage with an on-screen display",
+  "nav": {
+    "guidance": "Visual guidance",
+    "ai-isp": "AI-ISP",
+    "fusion": "Dual-spectrum fusion",
+    "architecture": "Hardware",
+    "sdk": "Open-source SDK",
+    "specs": "Specifications"
+  },
+  "guidance": {
+    "heading": "Onboard visual tracking at 60 FPS",
+    "ground": "Air-to-ground guidance",
+    "groundText": "In a vehicle tracking shot, F4A identifies the vehicle and follows its position in the frame. YOLOv8n detection and tracking with FEARTrack or NanoTrack can each run at 60 FPS.",
+    "groundAlt": "A red box marks a vehicle on a forest road in an aerial view",
+    "air": "Air-to-air guidance",
+    "airText": "The camera captures 1080p60 video as the AI core detects and tracks a racing drone in real time. Developers can customize the detection model for different aircraft and filming conditions.",
+    "airAlt": "Illustration of two racing drones and their flight paths",
+    "note": "Scenes and tracking boxes are illustrative. Detection and tracking rates were measured separately and vary with the camera, environment, model and system configuration."
+  },
+  "isp": {
+    "heading": "AI-ISP noise reduction",
+    "description": "AI-BNR reduces color noise in the shadows of low-light footage. Look at the edges of the trees and the outline of the path to see how much detail comes through.",
+    "slider": "Drag the divider to compare noise reduction",
+    "before": "Standard ISP",
+    "ratio": "Standard ISP {{before}}%, AI-BNR {{after}}%",
+    "source": "Both views use the same frame from the OVIS low-light demo to illustrate noise reduction."
+  },
+  "fusion": {
+    "heading": "Dual-spectrum fusion",
+    "description": "View visible and thermal images together in picture-in-picture mode. A compatible USB infrared module supports an independent 640 × 512 stream at 50 FPS with AI detection and tracking.",
+    "examples": "Open-source examples cover image alignment, visible and thermal image fusion, and lens calibration.",
+    "accessory": "A compatible infrared module is required. Coremorelogy does not include or sell this module.",
+    "alt": "Thermal image of a building overlaid on its visible-light photograph",
+    "caption": "Picture-in-picture illustration, cropped for layout."
+  },
+  "integration": "Flight control and vision on one board",
+  "onboard": "A 2 TOPS NPU, hardware ISP and OSD eliminate the need for a separate onboard computer, capture card or OSD board. F4A weighs 20 g and typically draws 1–1.5 W.",
+  "tools": {
+    "models": {
+      "heading": "Custom vision models",
+      "text": "Use the AI core source code and algorithm templates to deploy quantized PyTorch or ONNX models on the NPU."
+    },
+    "telemetry": {
+      "heading": "Inter-core telemetry",
+      "text": "Read IMU data and motor status at 100–200 Hz through the open inter-core interface."
+    },
+    "overlay": {
+      "heading": "Custom OSD layers",
+      "text": "Draw model output and telemetry on your own layers. The onboard hardware composites them onto the video."
+    }
+  },
+  "values": {
+    "processor": "Linux AI core + dedicated real-time RISC-V flight core",
+    "flash": "256 MB SPI-NAND with A/B partition updates",
+    "capture": "One 1080p60 starlight camera by default, up to 8 MP @ 30 FPS",
+    "infrared": "640 × 512 @ 50 FPS with a compatible USB infrared module (not included)",
+    "overlay": "Hardware OSD with custom AI layers",
+    "sensors": "6-axis IMU (gyro and accelerometer), barometer, dual-channel ADC for voltage and current",
+    "esc": "DShot150 / DShot300 / DShot600 with ESC beeper support",
+    "receiver": "CRSF / ELRS (full telemetry), iBUS",
+    "peripherals": "GPS, external compass, SmartAudio / Tramp / VTX MSP"
+  },
+  "specs": "F4A specifications",
+  "groups": [
+    "Compute and memory",
+    "Imaging and video",
+    "Flight control and I/O",
+    "Dimensions and power"
+  ],
+  "labels": {
+    "npu": "AI compute",
+    "ram": "Memory",
+    "flash": "Flash storage",
+    "models": "Model deployment",
+    "detect": "Detection",
+    "track": "Tracking",
+    "input": "Camera inputs",
+    "capture": "Visible-light capture",
+    "rtsp": "Digital video",
+    "cvbs": "Analog video",
+    "overlay": "Overlay",
+    "firmware": "Flight firmware",
+    "gyro": "Gyro sampling rate",
+    "esc": "ESC protocols",
+    "ground": "Ground station",
+    "usb": "Expansion",
+    "base": "Baseboard",
+    "core": "Core board",
+    "holes": "Mounting pitch",
+    "weight": "Board weight",
+    "supply": "Power supply",
+    "power": "Typical power",
+    "processor": "Architecture",
+    "infrared": "Thermal imaging",
+    "sensors": "Onboard sensors",
+    "receiver": "Receiver protocols",
+    "peripherals": "Peripherals"
+  },
+  "note": "Detection and tracking frame rates are measured separately. Results vary by model, input resolution and configuration. Board dimensions exclude overhanging connectors. Mounting pitch is measured center to center.",
+  "scope": "For civilian use only.",
+  "credits": "Betaflight and its logo are trademarks of Betaflight LLC. The Betaflight and PX4 logos identify compatible firmware and do not imply endorsement of F4A by either project."
+}

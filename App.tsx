@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate, useNavigate, useParam
 import Layout from './components/Layout';
 
 const Home = lazy(() => import('./pages/Home'));
+const ProductDetail_F4A = lazy(() => import('./pages/ProductDetail_F4A'));
 const ProductDetail_OVIS = lazy(() => import('./pages/ProductDetail_OVIS'));
 const ProductDetail_SOPHGO = lazy(() => import('./pages/ProductDetail_SOPHGO'));
 const ProductDetail_Espressif = lazy(() => import('./pages/ProductDetail_Espressif'));
@@ -54,6 +55,7 @@ const LanguageRoutes: React.FC = () => {
       >
         <Routes>
           <Route path="" element={<Home />} />
+          <Route path="products/flight-controller/f4a" element={<ProductDetail_F4A />} />
           <Route path="products/ovis/ovis-camera-module" element={<ProductDetail_OVIS />} />
           <Route path="products/camera-module/ovis" element={<Navigate to={`/${normalizeLang(lang)}${RoutePath.PRODUCT_OVIS}${location.search}${location.hash}`} replace />} />
           <Route path="products/afc-v1" element={<Navigate to={`/${normalizeLang(lang)}/#ovis`} replace />} />

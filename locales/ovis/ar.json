@@ -251,9 +251,5 @@
       "title": "تشغيل مستقل أو اتصال بـ Raspberry Pi",
       "text": "تكامل مع حواسيب اللوحة الواحدة وإمكانية الوصول إلى SDK والوثائق وأدوات التطوير."
     }
-  },
-  "kickstarter": {
-    "available": "Now available on Kickstarter",
-    "action": "عرض على Kickstarter"
   }
 }

@@ -12,6 +12,7 @@ const DATA_FILES = {
 
 const STATIC_BASE_PATHS = [
   '/',
+  '/products/flight-controller/f4a',
   '/products/ovis/ovis-camera-module',
   '/products/computing-module/sm9',
   '/products/camera-module/ac-001-os04a10',

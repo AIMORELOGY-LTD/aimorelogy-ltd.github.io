@@ -171,12 +171,12 @@ const run = async () => {
     const destination = `/${lang}/#ovis`;
     const target = toOutputPath(`/${lang}/products/afc-v1/`);
     await fsp.mkdir(path.dirname(target), { recursive: true });
-    await fsp.writeFile(target, `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url=${destination}"><link rel="canonical" href="https://aimorelogy.com/${lang}/"><title>AIMORELOGY</title></head><body><a href="${destination}">AIMORELOGY — OVIS</a></body></html>`, 'utf-8');
+    await fsp.writeFile(target, `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url=${destination}"><link rel="canonical" href="https://aimorelogy.com/${lang}/"><title>Coremorelogy</title></head><body><a href="${destination}">Coremorelogy — OVIS</a></body></html>`, 'utf-8');
 
     const ovisDestination = `/${lang}/products/ovis/ovis-camera-module/`;
     const legacyOvisPath = toOutputPath(`/${lang}/products/camera-module/ovis/`);
     await fsp.mkdir(path.dirname(legacyOvisPath), { recursive: true });
-    await fsp.writeFile(legacyOvisPath, `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow"><script>window.location.replace(${JSON.stringify(ovisDestination)} + window.location.search + window.location.hash);</script><meta http-equiv="refresh" content="0;url=${ovisDestination}"><link rel="canonical" href="https://aimorelogy.com${ovisDestination}"><title>OVIS | AIMORELOGY</title></head><body><a href="${ovisDestination}">OVIS</a></body></html>`, 'utf-8');
+    await fsp.writeFile(legacyOvisPath, `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow"><script>window.location.replace(${JSON.stringify(ovisDestination)} + window.location.search + window.location.hash);</script><meta http-equiv="refresh" content="0;url=${ovisDestination}"><link rel="canonical" href="https://aimorelogy.com${ovisDestination}"><title>OVIS | Coremorelogy</title></head><body><a href="${ovisDestination}">OVIS</a></body></html>`, 'utf-8');
   }
 };
 

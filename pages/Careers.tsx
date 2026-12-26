@@ -1,3 +1,4 @@
+import { TopicHero } from '../components/TopicHero';
 
 import React, { useEffect } from 'react';
 import { MapPin, Briefcase } from 'lucide-react';
@@ -12,7 +13,7 @@ const Careers: React.FC = () => {
   const lang = useLang();
   const seoTitle = t('careers.metaTitle');
   const seoDescription = t('careers.metaDescription');
-  const seoKeywords = 'AIMORELOGY, 爱谋科技, careers, jobs, hiring, engineer, FPV, UAV, drone, edge AI';
+  const seoKeywords = 'Coremorelogy, 芯谋科技, careers, jobs, hiring, engineer, FPV, UAV, drone, edge AI';
   const positions = t('careers.positions', { returnObjects: true, defaultValue: [] }) as Array<{
     title: string;
     location: string;
@@ -25,29 +26,13 @@ const Careers: React.FC = () => {
   }, []);
 
   return (
-    <div className="bg-white min-h-screen flex flex-col font-sans text-gray-900">
+    <div className="cm-content bg-white min-h-screen flex flex-col font-sans text-gray-900">
       <Seo title={seoTitle} description={seoDescription} keywords={seoKeywords} />
-      {/* Hero Section */}
-      <section className="bg-[#111] text-white py-24 relative overflow-hidden">
-         <div className="absolute inset-0 bg-gradient-to-r from-black via-[#111] to-transparent z-10"></div>
-         {/* Abstract background pattern */}
-         <div className="absolute inset-0 opacity-20" 
-             style={{ 
-               backgroundImage: `radial-gradient(#4f4398 1px, transparent 1px)`,
-               backgroundSize: '30px 30px' 
-             }}>
-        </div>
-
-         <div className="container mx-auto px-6 relative z-20">
-            <span className="text-[#4f4398] font-bold uppercase tracking-widest mb-4 block">{t('careers.hero.kicker')}</span>
-            <h1 className="text-5xl md:text-6xl font-black uppercase mb-6 leading-tight">
-              {t('careers.hero.titleLine1')} <br/> {t('careers.hero.titleLine2')}
-            </h1>
-            <p className="text-xl text-gray-300 max-w-2xl leading-relaxed border-l-4 border-[#4f4398] pl-6">
-              {t('careers.hero.subtitle')}
-            </p>
-         </div>
-      </section>
+      <TopicHero
+        label="Coremorelogy"
+        title={t('careers.hero.kicker')}
+        description={t('careers.hero.subtitle')}
+      />
 
       {/* Main Content */}
       <section className="py-20 flex-grow">
@@ -68,7 +53,7 @@ const Careers: React.FC = () => {
                     </div>
                     <h3 className="text-2xl font-bold uppercase mb-2">{t('careers.locations.shenzhen')}</h3>
                     <p className="text-gray-500 text-sm font-bold uppercase tracking-widest mb-8">{t('careers.locations.shenzhenTag')}</p>
-                    
+
                     <div className="bg-white p-6 border border-gray-100 inline-block w-full mt-auto text-left">
                       {positions.length > 0 ? (
                         <div className="space-y-4">
@@ -124,7 +109,7 @@ const Careers: React.FC = () => {
                     </div>
                     <h3 className="text-2xl font-bold uppercase mb-2">{t('careers.locations.hongkong')}</h3>
                     <p className="text-gray-500 text-sm font-bold uppercase tracking-widest mb-8">{t('careers.locations.hongkongTag')}</p>
-                    
+
                     <div className="bg-white p-6 border border-gray-100 inline-block w-full mt-auto">
                        <Briefcase className="mx-auto text-gray-400 mb-3" size={24} />
                        <p className="text-gray-600 font-medium">{t('careers.none')}</p>

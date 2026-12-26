@@ -86,7 +86,7 @@
     },
     "links": {
       "company": "Обзор компании",
-      "contact": "Контакт AIMORELOGY",
+      "contact": "Контакт Coremorelogy",
       "careers": "Карьера",
       "community": "Ð¡Ð¾Ð¾Ð±ÑÐµÑÑÐ²Ð¾"
     },
@@ -109,16 +109,16 @@
       }
     },
     "legal": {
-      "copyright": "© AIMORELOGY Limited",
+      "copyright": "© Shenzhen Coremorelogy Co., Ltd.",
       "terms": "Условия использования",
       "cookies": "Файлы cookie",
       "privacy": "Конфиденциальность"
     },
-    "disclaimer": "AIMORELOGY технологии могут потребовать активации аппаратного, программного обеспечения или услуг. // Ни один продукт или компонент не может быть абсолютно безопасным. // Ваши затраты и результаты могут отличаться. // Производительность зависит от использования, конфигурации и других факторов. // См. наши полные юридические уведомления и заявления об отказе от ответственности. // AIMORELOGY стремится уважать права человека и избегать причинения или содействия неблагоприятному воздействию на права человека."
+    "disclaimer": "Coremorelogy технологии могут потребовать активации аппаратного, программного обеспечения или услуг. // Ни один продукт или компонент не может быть абсолютно безопасным. // Ваши затраты и результаты могут отличаться. // Производительность зависит от использования, конфигурации и других факторов. // См. наши полные юридические уведомления и заявления об отказе от ответственности. // Coremorelogy стремится уважать права человека и избегать причинения или содействия неблагоприятному воздействию на права человека."
   },
   "home": {
-    "metaTitle": "AIMORELOGY | FPV/UAV Управление полетом и Edge Vision",
-    "metaDescription": "AIMORELOGY создает FPV/UAV контроллеры, AI-чипы, AI-трекинг и DShot для дронов. Индивидуальные решения и интеграция. Партнеры SOPHGO, RT-Thread и RISC-V.",
+    "metaTitle": "Coremorelogy | FPV/UAV Управление полетом и Edge Vision",
+    "metaDescription": "Coremorelogy создает FPV/UAV контроллеры, AI-чипы, AI-трекинг и DShot для дронов. Индивидуальные решения и интеграция. Партнеры SOPHGO, RT-Thread и RISC-V.",
     "hero": {
       "slides": {
         "0": {
@@ -212,8 +212,8 @@
     "partners": "Стратегические партнеры"
   },
   "blog": {
-    "metaTitle": "Блог | AIMORELOGY",
-    "metaDescription": "Информация об управлении полетом, краевом зрении и автономных системах от AIMORELOGY.",
+    "metaTitle": "Блог | Coremorelogy",
+    "metaDescription": "Информация об управлении полетом, краевом зрении и автономных системах от Coremorelogy.",
     "kicker": "Блог Нексуса",
     "titleLine1": "Технология",
     "titleLine2": "Информация",
@@ -222,12 +222,12 @@
     "readStory": "Читать историю"
   },
   "careers": {
-    "metaTitle": "Карьера | AIMORELOGY",
-    "metaDescription": "Присоединяйтесь к AIMORELOGY, чтобы создать FPV/UAV систему управления полетом, периферийное зрение и технологию автономных дронов.",
+    "metaTitle": "Карьера | Coremorelogy",
+    "metaDescription": "Присоединяйтесь к Coremorelogy, чтобы создать FPV/UAV систему управления полетом, периферийное зрение и технологию автономных дронов.",
     "hero": {
       "kicker": "Присоединяйтесь к нашей команде",
       "titleLine1": "Карьера в",
-      "titleLine2": "AIMORELOGY",
+      "titleLine2": "Coremorelogy",
       "subtitle": "Постройте вместе с нами будущее автономного полета и периферийного интеллекта."
     },
     "openPositions": "Открытые позиции",
@@ -307,8 +307,8 @@
     "ctaLink": "Свяжитесь с нами для общего запроса"
   },
   "contact": {
-    "metaTitle": "Контакт | AIMORELOGY",
-    "metaDescription": "Свяжитесь с AIMORELOGY для получения услуг по управлению полетом, периферийному зрению и системной интеграции.",
+    "metaTitle": "Контакт | Coremorelogy",
+    "metaDescription": "Свяжитесь с Coremorelogy для получения услуг по управлению полетом, периферийному зрению и системной интеграции.",
     "title": "Связаться с нами",
     "subtitle": "Есть вопросы о наших корпоративных решениях? Свяжитесь с нашей специальной командой по телефону, WeChat, WhatsApp или электронной почте.",
     "salesSupport": "Продажи и поддержка",
@@ -319,13 +319,6 @@
         "title": "Штаб-квартира (Шэньчжэнь)",
         "company": "Shenzhen Coremorelogy Co., Ltd.",
         "address": "Комната 603-12, зона А, здание Т2, площадь Ланцзюнь, Баоань, Шэньчжэнь"
-      },
-      "hk": {
-        "title": "Гонконг",
-        "company": "AIMORELOGY ЛИМИТЕД",
-        "addressLine1": "Комната H2 4/F, Индустриальный центр Century,",
-        "addressLine2": "улица Ау Пуй Ван, 33-35, Фотан,",
-        "addressLine3": "Ша Тин, Гонконг"
       }
     },
     "form": {
@@ -432,7 +425,7 @@
     }
   },
   "aiTracking": {
-    "metaTitle": "Самостоятельная разработка AI Отслеживание | AIMORELOGY",
+    "metaTitle": "Самостоятельная разработка AI Отслеживание | Coremorelogy",
     "metaDescription": "Визуальное отслеживание с малой задержкой для миссий FPV/UAV, стабилизация подвеса и автономное отслеживание цели.",
     "breadcrumb": "AI Алгоритм отслеживания",
     "hero": {
@@ -510,7 +503,7 @@
     }
   },
   "dshot": {
-    "metaTitle": "Adaptive DShot Протокол управления | AIMORELOGY",
+    "metaTitle": "Adaptive DShot Протокол управления | Coremorelogy",
     "metaDescription": "Adaptive DShot протокол управления для FPV/UAV ESC со стабильным двунаправленным управлением двигателем и реализацией без DMA.",
     "breadcrumb": "Adaptive DShot",
     "hero": {
@@ -530,7 +523,7 @@
     },
     "core": {
       "title": "Основные инновации",
-      "subtitle": "AIMORELOGY Adaptive DShot обеспечивает управление ESC профессионального уровня на любой платформе микросхем без специального оборудования.",
+      "subtitle": "Coremorelogy Adaptive DShot обеспечивает управление ESC профессионального уровня на любой платформе микросхем без специального оборудования.",
       "cards": {
         "0": {
           "title": "Универсальная портативность",
@@ -623,7 +616,7 @@
     "discuss": "Обсудите свой проект",
     "download": "Скачать брошюру",
     "cameraCustomization": {
-      "metaTitle": "Разработка модулей камеры на заказ | MIPI CSI-2, low-light и industrial vision | AIMORELOGY",
+      "metaTitle": "Разработка модулей камеры на заказ | MIPI CSI-2, low-light и industrial vision | Coremorelogy",
       "metaDescription": "Разработка модулей камеры для UAV, FPV, робототехники, безопасности и industrial vision: MIPI CSI-2 модули, FPV camera modules, low-light tuning, HDR, подбор оптики и подготовка к серийному внедрению.",
       "seoKeywords": "разработка модулей камеры, модуль камеры на заказ, MIPI камера, MIPI CSI-2 модуль камеры, FPV camera module, low-light FPV camera, drone camera module, low-light модуль камеры, HDR модуль камеры, industrial vision camera module, модуль камеры для робототехники, модуль камеры для UAV, custom vision module",
       "heroCategory": "Разработка модулей камеры",
@@ -713,7 +706,7 @@
     }
   },
   "solutionDemo": {
-    "metaTitle": "Автономная инспекция | AIMORELOGY",
+    "metaTitle": "Автономная инспекция | Coremorelogy",
     "metaDescription": "Автономная инспекция для миссий по энергетическим и промышленным объектам.",
     "title": "Автономная инспекция",
     "subtitle": "AI UAV инспекция энергетических и промышленных объектов.",
@@ -764,7 +757,7 @@
     }
   },
   "aiCamera": {
-    "metaTitle": "Облачное решение для камер | AIMORELOGY",
+    "metaTitle": "Облачное решение для камер | Coremorelogy",
     "metaDescription": "Стек облачных камер, сочетающий периферийное зрение с масштабируемой облачной оркестрацией и мониторингом.",
     "breadcrumb": "Облако AI Камера",
     "hero": {
@@ -902,7 +895,7 @@
   },
   "products": {
     "ac001": {
-      "metaTitle": "AC-001-OS04A10 MIPI Camera Module | 4MP Low-Light, HDR и NIR | AIMORELOGY",
+      "metaTitle": "AC-001-OS04A10 MIPI Camera Module | 4MP Low-Light, HDR и NIR | Coremorelogy",
       "metaDescription": "AC-001-OS04A10 — 4MP MIPI-модуль камеры на базе OmniVision OS04A10 с пикселями 2.9 μm, форматом 1/1.79\", объективом F1.0, HDR RAW и усиленной NIR-чувствительностью для low-light, FPV, UAV и industrial vision.",
       "seoKeywords": "AC-001-OS04A10, MIPI camera module, 4MP модуль камеры, FPV camera module, low-light FPV camera, drone camera module, low-light модуль камеры, HDR модуль камеры, NIR модуль камеры, industrial camera module, embedded vision camera module, security camera module, robot vision camera module, UAV camera module, OS04A10 camera module",
       "hero": {
@@ -1156,11 +1149,11 @@
       },
       "cta": {
         "title": "Нужен 4MP low-light MIPI-модуль камеры?",
-        "subtitle": "Свяжитесь с AIMORELOGY для доступа к даташиту, оценки модуля и интеграции в security, robotics, UAV и industrial vision проекты."
+        "subtitle": "Свяжитесь с Coremorelogy для доступа к даташиту, оценки модуля и интеграции в security, robotics, UAV и industrial vision проекты."
       }
     },
     "common": {
-      "metaTitle": "{{name}} {{tagline}} | AIMORELOGY",
+      "metaTitle": "{{name}} {{tagline}} | Coremorelogy",
       "notFound": "Товар не найден",
       "returnHome": "Вернуться домой",
       "requestQuote": "Запросить цену",
@@ -1205,7 +1198,7 @@
         "ctaButton": "Получить технические материалы"
       },
       "bm1688": {
-        "metaTitle": "SOPHGO BM1688 edge TPU SoC для дронов/FPV — 16 TOPS, 8 ядер, 8K | AIMORELOGY",
+        "metaTitle": "SOPHGO BM1688 edge TPU SoC для дронов/FPV — 16 TOPS, 8 ядер, 8K | Coremorelogy",
         "metaDescription": "SOPHGO BM1688 объединяет 8-ядерный ARM и 16 TOPS (32 TOPS INT4) с 8K-ISP и многосенсорной обработкой для дронов/FPV, подвесов, AI NVR, робототехники и edge-серверов. Datasheet",
         "tagline": "Интеллектуальная edge-платформа 16T",
         "description": "Высокоинтегрированный edge TPU-процессор с 16 TOPS INT8 и восьмиядерной архитектурой.",
@@ -1402,7 +1395,7 @@
         ]
       },
       "cv186": {
-        "metaTitle": "SOPHGO CV186x (CV186AH) AI Vision SoC для дронов/FPV и подвесов — 7.2 TOPS, DPU, 8MP | AIMORELOGY",
+        "metaTitle": "SOPHGO CV186x (CV186AH) AI Vision SoC для дронов/FPV и подвесов — 7.2 TOPS, DPU, 8MP | Coremorelogy",
         "metaDescription": "SOPHGO CV186x/CV186AH обеспечивает 7.2 TOPS AI, стерео-DPU глубины и кодирование 8MP@75fps для многолинзовых IPC, дронов/FPV, подвесов и робототехники. Datasheet",
         "tagline": "7.2T процессор визуального ИИ для терминалов",
         "description": "Высокопроизводительный процессор зрения 7.2 TOPS со встроенным DPU стереоглубины.",
@@ -1574,7 +1567,7 @@
         ]
       },
       "cv184": {
-        "metaTitle": "SOPHGO CV184x vision SoC для FPV/UAV (CV1841C-P/CV1842C-P/CV1842H-P/CV1842HP/CV1843H-P) - ISP V4.0, Smart Encoding | AIMORELOGY",
+        "metaTitle": "SOPHGO CV184x vision SoC для FPV/UAV (CV1841C-P/CV1842C-P/CV1842H-P/CV1842HP/CV1843H-P) - ISP V4.0, Smart Encoding | Coremorelogy",
         "metaDescription": "Серия SOPHGO CV184x (CV1841C-P, CV1842C-P, CV1842H-P/CV1842HP, CV1843H-P) дает 1.5 TOPS TPU, ISP V4.0 и Smart Encoding (H.265/H.264/MJPEG) для FPV/UAV, подвесов, камер и контроля доступа. Datasheet",
         "tagline": "1.5T двухъядерный vision SoC с ISP V4.0 и Smart Encoding",
         "description": "Новое edge-vision SoC с ISP V4.0, Smart Encoding и поддержкой SDK для больших моделей.",
@@ -1847,7 +1840,7 @@
         ]
       },
       "cv181": {
-        "metaTitle": "SOPHGO CV181x RISC-V vision SoC для камер FPV/UAV (CV1813H/CV1812H/CV1811H/CV1812C-P/CV1811C/CV1810C/CV1813H-A/CV1812H-A/CV1811H-A/CV1812C-PA/CV1811C-A) | AIMORELOGY",
+        "metaTitle": "SOPHGO CV181x RISC-V vision SoC для камер FPV/UAV (CV1813H/CV1812H/CV1811H/CV1812C-P/CV1811C/CV1810C/CV1813H-A/CV1812H-A/CV1811H-A/CV1812C-PA/CV1811C-A) | Coremorelogy",
         "metaDescription": "Серия SOPHGO CV181x (CV1813H, CV1812H, CV1811H, CV1812C-P, CV1811C, CV1810C, CV1813H-A, CV1812H-A, CV1811H-A, CV1812C-PA, CV1811C-A) обеспечивает 0.5-1.0 TOPS AI для умных дверных звонков, контроля доступа, легких камер FPV/UAV и энергоэффективного AIoT. Datasheet",
         "tagline": "RISC-V vision SoC для лёгких интеллектуальных сценариев",
         "description": "Высокопроизводительный RISC-V SoC с поддержкой дисплея и до 1.0 TOPS AI.",
@@ -2146,7 +2139,7 @@
         ]
       },
       "cv180": {
-        "metaTitle": "SOPHGO CV180x RISC-V vision SoC для стартовых FPV/UAV (CV1801B/CV180ZB) - 0.2 TOPS | AIMORELOGY",
+        "metaTitle": "SOPHGO CV180x RISC-V vision SoC для стартовых FPV/UAV (CV1801B/CV180ZB) - 0.2 TOPS | Coremorelogy",
         "metaDescription": "SOPHGO CV180x (CV1801B, CV180ZB) — доступный 0.2 TOPS RISC-V vision SoC для стартовых FPV/UAV камер, устройств на батарее и легкого AIoT. Datasheet",
         "tagline": "Потребительский облегчённый vision SoC",
         "description": "Экономичный RISC-V vision SoC для потребительских IoT и лёгких интеллектуальных устройств.",
@@ -2375,12 +2368,12 @@
     },
     "espressif": {
       "esp32s3": {
-        "metaTitle": "Эспрессиф ESP32-S3-WROOM-1 Wi-Fi/Bluetooth Модуль | AIMORELOGY",
+        "metaTitle": "Эспрессиф ESP32-S3-WROOM-1 Wi-Fi/Bluetooth Модуль | Coremorelogy",
         "metaDescription": "ESP32-S3-WROOM-1 — это двухъядерный модуль Wi-Fi + Bluetooth LE с ускорением AI для умного дома, голосовых и периферийных AI устройств. Datasheet"
       }
     },
     "sm9": {
-      "metaTitle": "Вычислительный модуль SM9 | 16-канальный HD AI-анализ | Pin-Compatible с NVIDIA Jetson | AIMORELOGY",
+      "metaTitle": "Вычислительный модуль SM9 | 16-канальный HD AI-анализ | Pin-Compatible с NVIDIA Jetson | Coremorelogy",
       "metaDescription": "SM9 — вычислительный модуль на 8-ядерной архитектуре ARM CA53 с поддержкой 16-канального HD интеллектуального видеоанализа и pin-to-pin совместимостью с NVIDIA Jetson.",
       "categoryLabel": "Промышленный AI-модуль",
       "heroTitleMain": "SM9",
@@ -2574,7 +2567,7 @@
       },
       "stm32f405": {
         "tagline": "Высокопроизводительная основа для продвинутого периферийного управления",
-        "metaTitle": "STM32F405 Высокопроизводительный MCU Arm Cortex-M4 | AIMORELOGY",
+        "metaTitle": "STM32F405 Высокопроизводительный MCU Arm Cortex-M4 | Coremorelogy",
         "metaDescription": "STM32F405xx MCU Arm Cortex-M4 с FPU, DSP, частотой 168 MHz, 1 MB Flash и богатыми интерфейсами для приложений реального времени. Datasheet",
         "description": "Высокопроизводительный микроконтроллер Arm Cortex-M4 до 168 MHz со встроенными FPU и DSP.",
         "longDescription": [
@@ -2827,7 +2820,7 @@
       },
       "stm32f722": {
         "tagline": "Высокопроизводительный Cortex-M7 с богатыми интерфейсами",
-        "metaTitle": "STM32F722 Высокопроизводительный MCU Arm Cortex-M7 | AIMORELOGY",
+        "metaTitle": "STM32F722 Высокопроизводительный MCU Arm Cortex-M7 | Coremorelogy",
         "metaDescription": "STM32F722xx MCU Arm Cortex-M7 с SFPU, DSP, 216 MHz, 512 KB Flash и dual-mode QSPI. Datasheet",
         "description": "Высокопроизводительный микроконтроллер Arm Cortex-M7 до 216 MHz со встроенным L1 cache.",
         "longDescription": [
@@ -3058,7 +3051,7 @@
       },
       "stm32f767": {
         "tagline": "Флагманский Cortex-M7 с продвинутой графикой и Ethernet",
-        "metaTitle": "STM32F767 Высококлассный MCU Arm Cortex-M7 | AIMORELOGY",
+        "metaTitle": "STM32F767 Высококлассный MCU Arm Cortex-M7 | Coremorelogy",
         "metaDescription": "STM32F767xx высококлассный MCU Arm Cortex-M7 с DPFPU, до 2 MB Flash, 512 KB SRAM, Ethernet и графикой Chrom-ART. Datasheet",
         "description": "Высококлассный микроконтроллер Arm Cortex-M7 с DPFPU и расширенной связностью.",
         "longDescription": [
