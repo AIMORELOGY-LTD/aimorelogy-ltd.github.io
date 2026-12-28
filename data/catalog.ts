@@ -98,8 +98,4 @@ export const solutions = {
     ['solutionsCameraModuleItem', RoutePath.SOLUTION_CAMERA_CUSTOMIZATION, 'solutionsCameraModuleDesc'],
     ['cloudAiCamera', RoutePath.SOLUTION_AI_CAMERA, 'solutionsCloudAiCameraDesc'],
   ],
-  control: [
-    ['solutionsAiTracking', RoutePath.TECHNOLOGY_AI_TRACKING, 'solutionsAiTrackingDesc'],
-    ['solutionsDshot', RoutePath.TECHNOLOGY_DSHOT, 'solutionsDshotDesc'],
-  ],
 } as const;
