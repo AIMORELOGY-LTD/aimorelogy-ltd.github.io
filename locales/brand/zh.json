@@ -86,5 +86,29 @@
       "图像传感器"
     ]
   },
-  "f4a": "一体化 AI 视觉飞控"
+  "f4a": "一体化 AI 视觉飞控",
+  "navigation": {
+    "applications": {
+      "flight": "飞行控制",
+      "imaging": "图像采集",
+      "compute": "边缘计算"
+    },
+    "categories": {
+      "flightControl": "AI 飞控",
+      "edgeVision": "边缘 AI 摄像头模组",
+      "computing": "计算板卡",
+      "mipiCameras": "MIPI 摄像头"
+    },
+    "summaries": {
+      "f4a": "集成实时飞控与机载视觉，支持 Betaflight 和 PX4。",
+      "ovis": "采集 1080p60 视频，直接在相机上运行视觉模型。",
+      "sm9": "提供 16 TOPS 算力，支持多路视频解码与边缘推理。",
+      "ac001": "搭载 400 万像素传感器和 F1.0 镜头，适合弱光拍摄。"
+    },
+    "imaging": "相机与成像",
+    "control": "算法与控制",
+    "docs": "文档与下载",
+    "tools": "开发工具",
+    "community": "社区交流"
+  }
 }

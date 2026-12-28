@@ -1,0 +1,229 @@
+.cm-contact-banner {
+  position: relative;
+  isolation: isolate;
+  text-align: center;
+  padding-block: clamp(44px, 4.4vw, 76px);
+  background: linear-gradient(165deg, #e2e7ed, #f4f6f8 52%, #e4e9ef);
+}
+.cm-contact-lines {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: #667698;
+  stroke-width: 0.8;
+  opacity: 0.26;
+  mask-image: linear-gradient(to right, black, transparent 35%, transparent 65%, black);
+}
+.cm-contact-banner h1 {
+  font-size: clamp(34px, 3.5vw, 48px);
+  font-weight: 500;
+  line-height: 1.17;
+  letter-spacing: -0.035em;
+}
+.cm-contact-banner p {
+  margin: 16px auto 0;
+  max-width: 66ch;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #393c41;
+  text-wrap: balance;
+}
+.cm-contact-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1fr);
+  max-width: 1152px;
+  gap: clamp(56px, 8vw, 128px);
+  padding-block: clamp(52px, 4.4vw, 76px) clamp(68px, 6vw, 108px);
+}
+.cm-contact h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: clamp(22px, 1.9vw, 28px);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.3;
+  margin-bottom: 24px;
+}
+.cm-directory h2 svg {
+  flex: none;
+  stroke-width: 1.6;
+}
+.cm-directory section + section {
+  border-top: 1px solid var(--line);
+  margin-top: 32px;
+  padding-top: 32px;
+}
+.cm-directory dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 16px clamp(20px, 3.5vw, 54px);
+}
+.cm-directory dl > div {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-column: 1 / -1;
+  align-items: baseline;
+}
+.cm-directory dt,
+.cm-directory p {
+  color: var(--graphite);
+  font-size: 15px;
+  line-height: 1.6;
+}
+.cm-directory dd {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+}
+.cm-directory a {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  font-weight: 500;
+  min-height: 24px;
+  letter-spacing: -0.01em;
+}
+.cm-directory a svg {
+  flex: none;
+  color: var(--graphite);
+}
+.cm-directory .cm-chat {
+  font-size: 13px;
+  color: var(--graphite);
+  gap: 3px;
+}
+.cm-directory a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.cm-directory dl + p {
+  font-size: 14px;
+  margin-top: 14px;
+}
+.cm-directory address {
+  font-style: normal;
+}
+.cm-directory address p {
+  margin-top: 6px;
+}
+.cm-message fieldset,
+.cm-contact-name {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+.cm-contact-name {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.cm-message label {
+  display: block;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #393c41;
+  font-weight: 500;
+}
+.cm-message input,
+.cm-message textarea {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  padding: 10px 14px;
+  border: 1px solid transparent;
+  background: var(--soft);
+  border-radius: 4px;
+  color: var(--ink);
+  font-weight: 400;
+  font-size: 16px;
+  transition:
+    border-color 0.16s,
+    background-color 0.16s;
+}
+.cm-message textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+.cm-message textarea::placeholder {
+  color: #686b71;
+  font-size: 14px;
+}
+.cm-message :is(input, textarea):focus {
+  outline: none;
+  background: #fff;
+  border-color: var(--action);
+  box-shadow: 0 0 0 1px var(--action);
+}
+.cm-message .cm-pill {
+  margin-top: 4px;
+  width: 100%;
+}
+.cm-message button:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+.cm-message [role='status'] p {
+  margin-top: 12px;
+  font-size: 14px;
+}
+.cm-send-error {
+  color: #b32721;
+}
+@media (max-width: 1100px) {
+  .cm-contact-columns {
+    gap: 6vw;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cm-directory dl {
+    column-gap: 20px;
+  }
+}
+@media (max-width: 900px) {
+  .cm-contact-columns {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 640px;
+    gap: 36px;
+    padding-block: 40px 64px;
+  }
+  .cm-message {
+    border-top: 1px solid var(--line);
+    padding-top: 32px;
+  }
+  .cm-contact-banner p {
+    font-size: 16px;
+    margin-top: 12px;
+  }
+  .cm-contact-lines {
+    mask-image: linear-gradient(to right, #0009, transparent 25%, transparent 75%, #0009);
+  }
+}
+@media (max-width: 520px) {
+  .cm-contact h2 {
+    margin-bottom: 18px;
+  }
+  .cm-directory section + section {
+    margin-top: 24px;
+    padding-top: 24px;
+  }
+  .cm-directory dl {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cm-directory dl > div {
+    row-gap: 4px;
+  }
+  .cm-directory dt {
+    font-size: 14px;
+  }
+  .cm-directory dd {
+    justify-content: space-between;
+  }
+  .cm-directory a {
+    min-height: 32px;
+  }
+  .cm-contact-name {
+    gap: 14px;
+  }
+}

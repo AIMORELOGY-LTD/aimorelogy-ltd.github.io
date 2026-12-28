@@ -1,5 +1,6 @@
 import { useEffect, type FC } from 'react';
 import { useLocation } from 'react-router-dom';
+import { contactEmails } from '../data/contact';
 import { useLang } from '../i18n-routing';
 
 const BASE_URL = 'https://aimorelogy.com';
@@ -231,12 +232,12 @@ const Seo: FC<SeoProps> = ({
           {
             '@type': 'ContactPoint',
             contactType: 'sales',
-            email: 'sales@aimorelogy.com'
+            email: contactEmails.sales
           },
           {
             '@type': 'ContactPoint',
-            contactType: 'support',
-            email: 'supports@aimorelogy.com'
+            contactType: 'customer service',
+            email: contactEmails.info
           }
         ],
         address: {

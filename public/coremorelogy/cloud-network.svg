@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0.35" y2="1">
+      <stop stop-color="#dbe2ec"/><stop offset=".6" stop-color="#f5f7fa"/><stop offset="1" stop-color="#e3e8ef"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#7487ba"/><stop offset=".49" stop-color="#afbdea"/><stop offset=".53" stop-color="#657cbf"/><stop offset="1" stop-color="#a0b4dd"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".85" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#b9cced"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1=".12" x2=".8" y2="1">
+      <stop stop-color="#fff"/><stop offset=".6" stop-color="#f5f8ff"/><stop offset="1" stop-color="#c4d4fa"/>
+    </linearGradient>
+    <pattern id="grid" width="96" height="48" patternUnits="userSpaceOnUse" x="16">
+      <path d="m0 0 96 48M96 0 0 48" stroke="#7188bc" opacity=".16"/>
+    </pattern>
+    <g id="node">
+      <ellipse rx="18" ry="9" fill="#f8faff" stroke="#6682ca"/>
+      <ellipse rx="9" ry="4.5" fill="#476acf"/>
+    </g>
+    <g id="paths">
+      <path d="m400 336 194-97v-54l68-34M400 336l214 107h68M400 336l148 74v71M400 336l118-59h125l164-82M400 336l172 8 85-42h158M400 336l110 55v194" stroke="#829ad1" stroke-width="1.5"/>
+      <use href="#node" x="594" y="229"/>
+      <use href="#node" x="614" y="443"/>
+      <use href="#node" x="643" y="277"/>
+      <use href="#node" x="548" y="481"/>
+      <use href="#node" x="657" y="302"/>
+    </g>
+    <g id="layer">
+      <path d="M242 0h316v10q0 5-9 10L411 89q-11 5-22 0L251 20q-9-5-9-10Z" fill="url(#edge)"/>
+      <path d="m251-10 138-69q11-5 22 0l138 69q18 10 0 20L411 79q-11 5-22 0L251 10q-18-10 0-20Z" fill="url(#glass)" stroke="#fff" stroke-width="2"/>
+    </g>
+    <path id="silhouette" d="M331 243a47 47 0 0 1-5-94 73 73 0 0 1 144 12 41 41 0 0 1-1 82Z"/>
+    <filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="15"/></filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h800v560H0z"/>
+  <path fill="url(#grid)" d="M0 0h800v560H0z"/>
+  <use href="#paths"/><use href="#paths" transform="translate(800) scale(-1 1)"/>
+  <ellipse cx="400" cy="362" rx="139" ry="48" filter="url(#blur)" fill="#405caa" opacity=".28"/>
+  <use href="#layer" y="335"/>
+  <use href="#layer" y="301"/>
+  <use href="#layer" y="267"/>
+  <ellipse cx="400" cy="278" rx="90" ry="23" filter="url(#blur)" fill="#4f6db5" opacity=".36"/>
+  <use href="#silhouette" x="9" y="10" fill="url(#edge)"/>
+  <use href="#silhouette" fill="url(#cloud)" stroke="#fff" stroke-width="2"/>
+  <path d="M400 218v-53m-22 21 22-22 22 22" stroke="#4d66b7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

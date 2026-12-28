@@ -310,31 +310,36 @@
     "metaTitle": "Contact | Coremorelogy",
     "metaDescription": "Contact Coremorelogy for FPV/UAV flight control, edge AI vision, and system integration services.",
     "title": "Contact Us",
-    "subtitle": "Have questions about our enterprise solutions? Reach out to our dedicated team via phone, WeChat, WhatsApp, or email.",
-    "salesSupport": "Sales & Support",
-    "channels": "Mobile / WeChat / WhatsApp",
-    "corporateEmail": "Corporate Email",
+    "subtitle": "Get in touch for help choosing hardware, technical support or volume pricing.",
+    "salesSupport": "Sales and support",
+    "channels": "Both numbers are available on WeChat and WhatsApp.",
+    "corporateEmail": "Email",
     "locations": {
       "shenzhen": {
-        "title": "HQ (Shenzhen)",
+        "title": "Shenzhen headquarters",
         "company": "Shenzhen Coremorelogy Co., Ltd.",
         "address": "Room 603-12, Zone A, Building T2, Langjun Square, Bao'an, Shenzhen"
       }
     },
     "form": {
       "title": "Send us a message",
-      "firstName": "First Name",
-      "lastName": "Last Name",
-      "email": "Email Address",
-      "phone": "Phone (Optional)",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email address",
+      "phone": "Phone (optional)",
       "message": "Message",
-      "send": "Send Message",
-      "sending": "Sending...",
+      "send": "Send message",
+      "sending": "Sending…",
       "success": "Message sent. We'll reply soon.",
       "error": "Failed to send. Please try again.",
       "invalidEmail": "Please enter a valid email.",
       "required": "Please fill in all required fields.",
-      "missingEndpoint": "Form service is not configured."
+      "missingEndpoint": "The form is unavailable. Please contact us by email.",
+      "hint": "Tell us about the model, application or order quantity you have in mind."
+    },
+    "mailboxes": {
+      "info": "General inquiries",
+      "sales": "Sales and quotes"
     }
   },
   "about": {
@@ -1492,8 +1497,7 @@
       "company": "AIMORELOGY LIMITED",
       "addressLine1": "Room H2 4/F, Century Industrial Centre",
       "addressLine2": "33-35 Au Pui Wan Street Fotan, Sha Tin, Hong Kong",
-      "emailLabel": "Email",
-      "email": "info@aimorelogy.com"
+      "emailLabel": "Email"
     }
   },
   "terms": {

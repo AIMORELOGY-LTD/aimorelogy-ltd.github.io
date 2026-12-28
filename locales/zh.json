@@ -305,10 +305,10 @@
     "metaTitle": "联系我们 | Coremorelogy",
     "metaDescription": "联系芯谋科技，咨询开发板选型、相机模组定制和边缘 AI 项目集成。",
     "title": "深圳市芯谋科技有限公司",
-    "subtitle": "需要选型建议、技术支持或批量采购报价？可以直接联系团队，也可以留下项目需求。",
+    "subtitle": "如需选型建议、技术支持或采购报价，欢迎联系芯谋科技。",
     "salesSupport": "销售与支持",
-    "channels": "手机/微信/WhatsApp",
-    "corporateEmail": "企业邮箱",
+    "channels": "以上号码均支持微信和 WhatsApp。",
+    "corporateEmail": "电子邮箱",
     "locations": {
       "shenzhen": {
         "title": "深圳总部",
@@ -317,19 +317,24 @@
       }
     },
     "form": {
-      "title": "给我们留言",
+      "title": "在线留言",
       "firstName": "名",
       "lastName": "姓",
       "email": "电子邮件",
       "phone": "电话（可选）",
-      "message": "项目需求",
-      "send": "发送消息",
+      "message": "留言内容",
+      "send": "发送留言",
       "sending": "正在发送…",
-      "success": "已收到你的留言，我们会尽快回复。",
+      "success": "留言已发送，我们会尽快回复您。",
       "error": "发送失败，请重试或通过邮箱联系我们。",
       "invalidEmail": "请输入有效的邮箱地址。",
       "required": "请填写所有必填项。",
-      "missingEndpoint": "留言服务暂不可用，请通过邮箱联系我们。"
+      "missingEndpoint": "留言服务暂不可用，请通过邮箱联系我们。",
+      "hint": "请说明您关注的型号、应用场景或采购需求。"
+    },
+    "mailboxes": {
+      "info": "综合咨询",
+      "sales": "销售询价"
     }
   },
   "about": {
@@ -3344,8 +3349,7 @@
       "company": "AIMORELOGY LIMITED",
       "addressLine1": "世纪工业中心H2 4/F室",
       "addressLine2": "33-35 香港沙田火炭坳背湾街",
-      "emailLabel": "电子邮件",
-      "email": "info@aimorelogy.com"
+      "emailLabel": "电子邮件"
     }
   },
   "terms": {

@@ -56,7 +56,7 @@ const SolutionDetail_CameraCustomization: React.FC = () => {
         title={t('solution.cameraCustomization.title')}
         description={t('solution.cameraCustomization.subtitle')}
         action={t('common.contactSales')}
-        image="/Cam/Cam_post.webp"
+        image="/coremorelogy/optical-path.svg"
       />
 
       {/* Introduction Philosophy */}

@@ -86,5 +86,29 @@
       "Image sensor"
     ]
   },
-  "f4a": "All-in-one AI vision flight controller"
+  "f4a": "All-in-one AI vision flight controller",
+  "navigation": {
+    "applications": {
+      "flight": "Flight control",
+      "imaging": "Image capture",
+      "compute": "Edge computing"
+    },
+    "categories": {
+      "flightControl": "AI flight controllers",
+      "edgeVision": "Edge AI camera modules",
+      "computing": "Computing boards",
+      "mipiCameras": "MIPI cameras"
+    },
+    "summaries": {
+      "f4a": "Real-time flight control and 2 TOPS of vision processing with Betaflight or PX4.",
+      "ovis": "Capture 1080p60 video and run vision models directly on the camera.",
+      "sm9": "Decode multiple video streams and run edge AI models with 16 TOPS.",
+      "ac001": "A 4 MP sensor and an F1.0 lens capture detail in low light."
+    },
+    "imaging": "Cameras & imaging",
+    "control": "Algorithms & control",
+    "docs": "Docs & downloads",
+    "tools": "Developer tools",
+    "community": "Community"
+  }
 }

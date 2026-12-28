@@ -1,15 +1,90 @@
-import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, ArrowUpRight, Check, ChevronDown, Globe2, Menu, Search, X } from 'lucide-react';
+import { type ReactNode, useEffect, useRef, useState } from 'react';
+import {
+  Aperture,
+  ArrowRight,
+  ArrowUpRight,
+  Check,
+  ChevronDown,
+  Cpu,
+  Drone,
+  Globe2,
+  Menu,
+  Search,
+  X,
+} from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { supportedLangs, useLang, withLang } from '../i18n-routing';
 import { RoutePath } from '../types';
-import { chips, developer, hardware, solutions } from '../data/catalog';
+import { chips, developer, hardware, hardwareGroups, solutions } from '../data/catalog';
 import { Wordmark } from './Brand';
+import './Navigation.css';
 
 const languageNames = { en: 'English', zh: '简体中文', ru: 'Русский', ar: 'العربية' };
 type MenuName = 'products' | 'solutions' | 'dev' | 'language' | 'mobile';
-type Entry = [string, string, string?];
+type Entry = [name: string, path: string, description?: string, keywords?: string];
+
+const applicationIcons = { flight: Drone, imaging: Aperture, compute: Cpu };
+const chipMakers = { sophgo: 'SOPHGO', espressif: 'Espressif', stm: 'STMicroelectronics' };
+
+type FlyoutProps = {
+  active: boolean;
+  label: string;
+  onChange: (open: boolean) => void;
+  button?: ReactNode;
+  children: ReactNode;
+};
+
+function Flyout({ active, label, onChange, button, children }: FlyoutProps) {
+  const timer = useRef<number>(undefined);
+  const openedByHover = useRef(false);
+  const cancel = () => window.clearTimeout(timer.current);
+
+  useEffect(() => () => window.clearTimeout(timer.current), []);
+
+  return (
+    <div
+      className="cm-choice"
+      onPointerEnter={(e) => {
+        if (e.pointerType !== 'mouse') return;
+        cancel();
+        if (!active) {
+          timer.current = window.setTimeout(() => {
+            openedByHover.current = true;
+            onChange(true);
+          }, 80);
+        }
+      }}
+      onPointerLeave={(e) => {
+        if (e.pointerType !== 'mouse') return;
+        cancel();
+        if (active && !e.currentTarget.querySelector(':focus-visible')) {
+          timer.current = window.setTimeout(() => onChange(false), 180);
+        }
+      }}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) {
+          cancel();
+          onChange(false);
+        }
+      }}
+    >
+      <button
+        type="button"
+        aria-label={button ? label : undefined}
+        aria-expanded={active}
+        onClick={(e) => {
+          cancel();
+          onChange(!active || (openedByHover.current && e.detail > 0));
+          openedByHover.current = false;
+        }}
+      >
+        {button ?? label}
+      </button>
+      {active && children}
+    </div>
+  );
+}
 
 function Header() {
   const { t } = useTranslation();
@@ -21,11 +96,16 @@ function Header() {
   const search = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const home = withLang(lang, '/');
+  const select = (name: MenuName) => (open: boolean) => {
+    setMenu((current) => (open ? name : current === name ? null : current));
+  };
   const close = () => {
     setMenu(null);
     search.current?.close();
   };
   useEffect(() => {
+    const mobile = window.matchMedia('(max-width: 980px)');
+    const reset = () => setMenu(null);
     const outside = (e: Event) => {
       if (!header.current?.contains(e.target as Node)) setMenu(null);
     };
@@ -39,10 +119,12 @@ function Header() {
         trigger.current?.click();
       }
     };
+    mobile.addEventListener('change', reset);
     document.addEventListener('keydown', shortcut);
     document.addEventListener('pointerdown', outside);
     document.addEventListener('focusin', outside);
     return () => {
+      mobile.removeEventListener('change', reset);
       document.removeEventListener('keydown', shortcut);
       document.removeEventListener('pointerdown', outside);
       document.removeEventListener('focusin', outside);
@@ -51,47 +133,68 @@ function Header() {
   const productLinks: Entry[] = hardware.map((p) => [
     p.id === 'ovis' ? t('ovis.series') : p.name,
     p.path,
-    t('brand.' + p.id) + ' · ' + p.spec,
+    t('brand.navigation.categories.' + p.category) + ' · ' + p.spec,
+    [
+      p.connections,
+      t('brand.' + p.id),
+      t('brand.navigation.applications.' + p.application),
+      t('brand.navigation.summaries.' + p.id),
+    ].join(' '),
   ]);
-  const solutionLinks: Entry[] = solutions.map(([key, path]) => [t('header.menu.' + key), path]);
-  const chipLinks: Entry[] = Object.entries(chips).flatMap(([maker, ids]) =>
-    ids.map((id): Entry => [id.toUpperCase(), '/products/' + maker + '/' + id + '/'])
-  );
-  const resources: Entry[] = [
-    [t('brand.docs'), developer.docs],
-    ['OVIS SDK · GitHub', developer.sdk],
-    ['Web Manager', developer.manager],
-    [t('header.menu.forum'), developer.forum],
-    ['SM9 · PDF', developer.brief],
+  const solutionGroups = Object.entries(solutions).map(([group, items]) => ({
+    label: t('brand.navigation.' + group),
+    entries: items.map(
+      ([key, path, desc]): Entry => [t('header.menu.' + key), path, t('header.menu.' + desc)]
+    ),
+  }));
+  const chipGroups = Object.entries(chips).map(([maker, ids]) => ({
+    label: chipMakers[maker as keyof typeof chipMakers],
+    entries: ids.map(
+      (id): Entry => [
+        id === 'esp32s3' ? 'ESP32-S3' : id.toUpperCase(),
+        '/products/' + maker + '/' + id + '/',
+      ]
+    ),
+  }));
+  const resourceGroups: { label: string; entries: Entry[] }[] = [
+    {
+      label: t('brand.navigation.docs'),
+      entries: [
+        [t('brand.docs'), developer.docs, t('brand.links.0')],
+        ['SM9 · PDF', developer.brief, t('brand.download')],
+      ],
+    },
+    {
+      label: t('brand.navigation.tools'),
+      entries: [
+        ['OVIS SDK · GitHub', developer.sdk, t('brand.links.1')],
+        ['Web Manager', developer.manager, t('brand.links.2')],
+      ],
+    },
+    {
+      label: t('brand.navigation.community'),
+      entries: [[t('header.menu.forum'), developer.forum, t('brand.links.3')]],
+    },
   ];
   const company: Entry[] = [
     [t('brand.about'), RoutePath.ABOUT],
     [t('brand.contact'), RoutePath.CONTACT],
   ];
-  const grouped = [
-    { name: 'products' as const, label: t('header.menu.productsTitle'), entries: productLinks },
-    { name: 'solutions' as const, label: t('header.menu.solutions'), entries: solutionLinks },
-    { name: 'dev' as const, label: t('brand.developers'), entries: resources },
+  const directories = [
+    { name: 'solutions' as const, label: t('header.menu.solutions'), groups: solutionGroups },
+    { name: 'dev' as const, label: t('brand.developers'), groups: resourceGroups },
   ];
-  const results = [...productLinks, ...resources, ...solutionLinks, ...company, ...chipLinks].filter(
-    ([name, path, desc]) =>
-      (
-        name +
-        ' ' +
-        path +
-        ' ' +
-        (desc || '') +
-        ' ' +
-        (hardware.find((p) => p.path === path)?.connections || '')
-      )
-        .toLowerCase()
-        .includes(query.trim().toLowerCase())
-  );
+  const searchTerm = query.trim().toLowerCase();
+  const results = [
+    ...productLinks,
+    ...[...resourceGroups, ...solutionGroups, ...chipGroups].flatMap(({ entries }) => entries),
+    ...company,
+  ].filter((item) => item.join(' ').toLowerCase().includes(searchTerm));
   function entry([name, path, desc]: Entry) {
     const content = (
       <>
         <span>
-          {name}
+          <span className="cm-nav-name">{name}</span>
           {desc && <small>{desc}</small>}
         </span>
         <ArrowUpRight size={16} />
@@ -107,34 +210,109 @@ function Header() {
       </Link>
     );
   }
-  const langPicker = (
-    <div className="cm-choice">
-      <button
-        type="button"
-        aria-label={t('header.language')}
-        aria-expanded={menu === 'language'}
-        onClick={() => setMenu(menu === 'language' ? null : 'language')}
-      >
-        <Globe2 size={16} />
-        {lang.toUpperCase()}
-        <ChevronDown size={13} />
-      </button>
-      {menu === 'language' && (
-        <div className="cm-drop cm-languages">
-          {supportedLangs.map((l) => (
-            <Link
-              key={l}
-              lang={l}
-              to={'/' + l + loc.pathname.slice(3) + loc.search + loc.hash}
-              onClick={close}
-            >
-              {languageNames[l]}
-              {l === lang && <Check size={15} />}
-            </Link>
-          ))}
-        </div>
-      )}
+  const productList = (
+    <div className="cm-bound cm-nav-grid">
+      {hardwareGroups.map(({ application, products }) => {
+        const Icon = applicationIcons[application];
+        return (
+          <section key={application} className="cm-nav-category">
+            <h2>
+              <Icon aria-hidden="true" size={21} strokeWidth={1.65} />
+              {t('brand.navigation.applications.' + application)}
+            </h2>
+            <div className="cm-nav-products">
+              {products.map(({ id, name, path, thumbnail, category }) => (
+                <Link key={id} to={withLang(lang, path)} onClick={close}>
+                  <span className="cm-nav-photo">
+                    <img src={thumbnail} data-product={id} alt="" />
+                  </span>
+                  <span className="cm-nav-caption">
+                    <span>{t('brand.navigation.categories.' + category)}</span>
+                    <strong className="cm-nav-model">
+                      <bdi>{name}</bdi>
+                      <ArrowRight className="cm-nav-arrow" size={16} aria-hidden="true" />
+                    </strong>
+                  </span>
+                  <small>{t('brand.navigation.summaries.' + id)}</small>
+                </Link>
+              ))}
+            </div>
+          </section>
+        );
+      })}
     </div>
+  );
+  const chipList = (
+    <div className="cm-nav-chips">
+      {chipGroups.map(({ label, entries }) => (
+        <div key={label}>
+          <h3>{label}</h3>
+          <div>
+            {entries.map(([name, path]) => (
+              <Link key={path} to={withLang(lang, path)} onClick={close}>
+                {name}
+              </Link>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+  const catalog = (
+    <div className="cm-nav-catalog">
+      {productList}
+      <div className="cm-nav-more">
+        <div className="cm-bound cm-nav-options">
+          <Link to={home + '#hardware'} onClick={close}>
+            {t('brand.all')} <ArrowRight size={15} />
+          </Link>
+          <details>
+            <summary>
+              {t('brand.tec')} <ChevronDown size={15} />
+            </summary>
+            {chipList}
+          </details>
+        </div>
+      </div>
+    </div>
+  );
+  const directory = ({ groups }: (typeof directories)[number]) => (
+    <div className="cm-bound cm-nav-directory">
+      {groups.map(({ label, entries }) => (
+        <section key={label}>
+          <h2>{label}</h2>
+          {entries.map(entry)}
+        </section>
+      ))}
+    </div>
+  );
+  const langPicker = (
+    <Flyout
+      active={menu === 'language'}
+      label={t('header.language')}
+      onChange={select('language')}
+      button={
+        <>
+          <Globe2 size={16} />
+          {lang.toUpperCase()}
+          <ChevronDown size={13} />
+        </>
+      }
+    >
+      <div className="cm-drop cm-languages">
+        {supportedLangs.map((l) => (
+          <Link
+            key={l}
+            lang={l}
+            to={'/' + l + loc.pathname.slice(3) + loc.search + loc.hash}
+            onClick={close}
+          >
+            {languageNames[l]}
+            {l === lang && <Check size={15} />}
+          </Link>
+        ))}
+      </div>
+    </Flyout>
   );
   return (
     <>
@@ -142,33 +320,22 @@ function Header() {
         <div className="cm-bound cm-header-row">
           <Wordmark />
           <nav className="cm-desktop" aria-label={t('brand.menu')}>
-            {grouped.map(({ name, label, entries }) => (
-              <div key={name} className="cm-choice">
-                <button
-                  type="button"
-                  aria-expanded={menu === name}
-                  onClick={() => setMenu(menu === name ? null : name)}
-                >
-                  {label}
-                </button>
-                {menu === name && (
-                  <div className="cm-drop">
-                    {name === 'products' && (
-                      <Link to={home + '#hardware'} onClick={close}>
-                        {t('brand.all')}
-                        <ArrowRight size={16} />
-                      </Link>
-                    )}
-                    {entries.map(entry)}
-                    {name === 'products' && (
-                      <details>
-                        <summary>{t('brand.tec')}</summary>
-                        <div className="cm-chips">{chipLinks.map(entry)}</div>
-                      </details>
-                    )}
-                  </div>
-                )}
-              </div>
+            <Flyout
+              active={menu === 'products'}
+              label={t('header.menu.productsTitle')}
+              onChange={select('products')}
+            >
+              <div className="cm-mega">{catalog}</div>
+            </Flyout>
+            {directories.map((item) => (
+              <Flyout
+                key={item.name}
+                active={menu === item.name}
+                label={item.label}
+                onChange={select(item.name)}
+              >
+                <div className="cm-mega">{directory(item)}</div>
+              </Flyout>
             ))}
             <Link to={withLang(lang, RoutePath.ABOUT)}>{t('brand.about')}</Link>
           </nav>
@@ -203,21 +370,13 @@ function Header() {
           </div>
           {menu === 'mobile' && (
             <div className="cm-drop cm-mobile-nav">
-              <Link to={home + '#hardware'} onClick={close}>
-                {t('brand.all')}
-                <ArrowRight size={16} />
-              </Link>
-              {productLinks.map(entry)}
-              {grouped.slice(1).map((group) => (
-                <details key={group.name}>
-                  <summary>{group.label}</summary>
-                  {group.entries.map(entry)}
+              {catalog}
+              {directories.map((item) => (
+                <details key={item.name}>
+                  <summary>{item.label}</summary>
+                  {directory(item)}
                 </details>
               ))}
-              <details>
-                <summary>{t('brand.tec')}</summary>
-                {chipLinks.map(entry)}
-              </details>
               {company.map(entry)}
             </div>
           )}

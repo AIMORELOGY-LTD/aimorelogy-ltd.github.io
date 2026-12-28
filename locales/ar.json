@@ -310,9 +310,9 @@
     "metaTitle": "اتصل بنا | Coremorelogy",
     "metaDescription": "تواصل مع فريق Coremorelogy لاختيار الأجهزة وتطوير وحدات الكاميرا.",
     "title": "اتصل بنا",
-    "subtitle": "لاختيار الأجهزة أو طلب عرض سعر أو الحصول على دعم فني، تواصل مع فريقنا أو أرسل تفاصيل مشروعك.",
+    "subtitle": "تواصل معنا لاختيار الأجهزة المناسبة أو طلب الدعم الفني أو الحصول على أسعار الكميات.",
     "salesSupport": "المبيعات والدعم",
-    "channels": "الهاتف / WeChat / WhatsApp",
+    "channels": "كلا الرقمين متاح على WeChat وWhatsApp.",
     "corporateEmail": "البريد الإلكتروني",
     "locations": {
       "shenzhen": {
@@ -334,7 +334,12 @@
       "error": "تعذّر الإرسال. حاول مرة أخرى.",
       "invalidEmail": "أدخل بريدًا إلكترونيًا صالحًا.",
       "required": "يرجى ملء الحقول المطلوبة.",
-      "missingEndpoint": "الخدمة غير متوفرة. يرجى التواصل عبر البريد الإلكتروني."
+      "missingEndpoint": "الخدمة غير متوفرة. يرجى التواصل عبر البريد الإلكتروني.",
+      "hint": "اذكر الطراز الذي يهمك أو طبيعة الاستخدام أو الكمية المطلوبة."
+    },
+    "mailboxes": {
+      "info": "استفسارات عامة",
+      "sales": "المبيعات وعروض الأسعار"
     }
   },
   "about": {
@@ -1492,8 +1497,7 @@
       "company": "AIMORELOGY LIMITED",
       "addressLine1": "Room H2 4/F, Century Industrial Centre",
       "addressLine2": "33-35 Au Pui Wan Street Fotan, Sha Tin, Hong Kong",
-      "emailLabel": "Email",
-      "email": "info@aimorelogy.com"
+      "emailLabel": "Email"
     }
   },
   "terms": {

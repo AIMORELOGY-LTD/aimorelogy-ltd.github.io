@@ -2,6 +2,7 @@
 import React, { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import Seo from '../components/Seo';
+import { contactEmails } from '../data/contact';
 
 const PrivacyPolicy: React.FC = () => {
   const { t } = useTranslation();
@@ -68,7 +69,10 @@ const PrivacyPolicy: React.FC = () => {
             <p className="font-bold text-gray-900">{t('privacy.contact.company')}</p>
             <p>{t('privacy.contact.addressLine1')}</p>
             <p>{t('privacy.contact.addressLine2')}</p>
-            <p className="mt-4"><span className="font-bold">{t('privacy.contact.emailLabel')}:</span> {t('privacy.contact.email')}</p>
+            <p className="mt-4">
+              <span className="font-bold">{t('privacy.contact.emailLabel')}</span>{' '}
+              <a dir="ltr" href={'mailto:' + contactEmails.info}>{contactEmails.info}</a>
+            </p>
           </div>
         </div>
       </div>

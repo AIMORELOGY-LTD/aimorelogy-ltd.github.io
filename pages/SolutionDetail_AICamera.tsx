@@ -28,8 +28,7 @@ const SolutionDetail_AICamera: React.FC = () => {
         title={t('header.menu.cloudAiCamera')}
         description={t('aiCamera.hero.desc')}
         action={t('aiCamera.hero.cta')}
-        image="/Smart Cameras.webp"
-        caption={t('aiCamera.hero.chipLabel') + '  ·  CV1842C-P'}
+        image="/coremorelogy/cloud-network.svg"
       >
         <small>{t('aiCamera.hero.ready')}</small>
       </TopicHero>

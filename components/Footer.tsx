@@ -1,5 +1,5 @@
 import { ArrowUp, ArrowUpRight } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link, useMatch } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useLang, withLang } from '../i18n-routing';
 import { developer, hardware } from '../data/catalog';
@@ -9,16 +9,19 @@ import { Wordmark } from './Brand';
 export default function Footer() {
   const { t } = useTranslation();
   const lang = useLang();
+  const onContactPage = useMatch(withLang(lang, RoutePath.CONTACT));
   return (
     <footer id="footer" className="cm-footer">
       <div className="cm-bound">
-        <div className="cm-outro">
-          <h2>{t('brand.help')}</h2>
-          <Link className="cm-pill" to={withLang(lang, RoutePath.CONTACT)}>
-            {t('brand.contact')}
-            <ArrowUpRight size={19} />
-          </Link>
-        </div>
+        {!onContactPage && (
+          <div className="cm-outro">
+            <h2>{t('brand.help')}</h2>
+            <Link className="cm-pill" to={withLang(lang, RoutePath.CONTACT)}>
+              {t('brand.contact')}
+              <ArrowUpRight size={19} />
+            </Link>
+          </div>
+        )}
         <div className="cm-links">
           <Wordmark />
           <div>
